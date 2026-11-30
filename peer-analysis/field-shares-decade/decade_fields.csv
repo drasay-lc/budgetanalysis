@@ -1,0 +1,28 @@
+field,field_name,cip_codes
+bio,Biology,26.01
+bmb,Biochemistry & molecular biology,"26.0202, 26.0204, 26.0210"
+chem,Chemistry,40.05
+phys,Physics,40.08
+math,Mathematics,27.01
+cs,Computer science,"11.01, 11.07, 11.99"
+csmath,Computer science & mathematics,30.08
+env,Environmental studies,"03.0102, 03.0103, 03.0104"
+eas,East Asian studies,"05.0103, 05.0104"
+eng,English,23.01
+wlang,World languages (general),16.01
+french,French,"16.0901, 05.0124"
+german,German,"16.0501, 05.0125"
+spanish,Hispanic studies (Spanish),16.0905 (L&C also 05.0203 in 2012-2014)
+classics,Classics,16.12
+phil,Philosophy,38.01
+relig,Religious studies,38.02
+psych,Psychology,42 (all)
+econ,Economics,45.06
+hist,History,"45.08, 54.01"
+ia,International affairs,45.09
+polisci,Political science,45.10
+socanth,Sociology & anthropology,"45.02, 45.11, 45.13"
+comm,Communication / rhetoric & media,09.01
+theatre,Theatre,50.05
+art,Art & art history,50.07
+music,Music,50.09

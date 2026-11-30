@@ -1,0 +1,548 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Lewis &amp; Clark's Fields as a Share of Bachelor's Degrees, 1984 to 2024</title>
+<meta name="description" content="Each field Lewis &amp; Clark has offered as a percentage of all bachelor's degrees at L&amp;C, all US institutions, liberal arts colleges and 33 peers, from IPEDS Completions, 1984 to 2024.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../peer.css">
+<link rel="stylesheet" href="../dash-lite.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script>window.DASH = {"datasets": {"summary": "segment_summary.csv", "byfield": "degrees_by_field.csv", "schools": "schools.csv", "fields": "fields.csv"}, "params": {}};</script>
+<script src="../dash-lite.js"></script>
+</head>
+<body>
+<div class="wrap">
+  <p class="crumb"><a href="../">← Peer analysis</a></p>
+  <div class="eyebrow" style="margin-bottom:6px">Lewis &amp; Clark, 33 peers, liberal arts colleges and all US institutions · IPEDS Completions · 1984 to 2024</div>
+<style>
+.dg { font-family: var(--font-anthropic-sans); color: var(--color-fg); display: flex; flex-direction: column; gap: var(--cds-gap-lg); }
+.dg h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0 0 var(--cds-gap-sm); line-height: 1.2; }
+.dg h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-xs); }
+.dg h3 { font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); margin: var(--cds-gap-md) 0 var(--cds-gap-xs); }
+.dg p { margin: 0 0 var(--cds-gap-sm); line-height: 1.5; }
+.dg-dek, .dg-note { color: var(--color-fg-muted); }
+.dg-note { font-size: var(--cds-font-size-caption); }
+.dg-take { font-size: var(--cds-font-size-body); }
+.dg-take b, .dg-tile b { font-variant-numeric: tabular-nums; }
+.dg-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; }
+.dg-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: var(--cds-gap-md); }
+.dg-tile { display: flex; flex-direction: column; gap: var(--cds-gap-xs); }
+.dg-tile-label { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.dg-tile-num { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; min-height: 1.3em; }
+.dg-tile-sub { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); font-variant-numeric: tabular-nums; }
+.dg-controls { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm); align-items: center; margin: var(--cds-gap-sm) 0; }
+.dg-seg { display: inline-flex; border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); overflow: hidden; flex-wrap: wrap; }
+.dg-seg button { font: inherit; font-size: var(--cds-font-size-caption); background: transparent; color: var(--color-fg-muted); border: 0; padding: 6px 10px; cursor: pointer; }
+.dg-seg button[aria-pressed="true"] { background: var(--color-bg); color: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
+.dg-chip { font: inherit; font-size: var(--cds-font-size-caption); border: 1px solid var(--color-border-line); border-radius: 999px; padding: 4px 10px; background: transparent; color: var(--color-fg-muted); cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+.dg-chip[aria-pressed="true"] { color: var(--color-fg); background: var(--color-bg); }
+.dg-chip i { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+.dg-chip[aria-pressed="false"] i { opacity: .25; }
+.dg-chip.c0 i { background: var(--dg-c0); } .dg-chip.c1 i { background: var(--dg-c1); } .dg-chip.c2 i { background: var(--dg-c2); } .dg-chip.c3 i { background: var(--dg-c3); }
+.dg-chip.c4 i { background: var(--dg-c4); } .dg-chip.c5 i { background: var(--dg-c5); } .dg-chip.c6 i { background: var(--dg-c6); }
+.dg-chart { position: relative; min-height: 320px; width: 100%; }
+.dg-chart.tall { min-height: 560px; }
+.dg-chart svg { display: block; overflow: visible; }
+.dg-chart .axis text { fill: var(--cds-text-secondary); font-size: var(--cds-font-size-caption); font-family: var(--font-anthropic-sans); }
+.dg-chart .axis path, .dg-chart .axis line { stroke: var(--cds-chart-axis); }
+.dg-chart .grid line { stroke: var(--cds-chart-grid); }
+.dg-chart .grid path { stroke: none; }
+.dg-chart .ref { stroke: var(--cds-chart-reference); stroke-dasharray: 3 3; }
+.dg-chart .lab { fill: var(--cds-text-secondary); font-size: var(--cds-font-size-caption); }
+.dg-chart .flab { fill: var(--color-fg); font-size: var(--cds-font-size-caption); }
+.dg-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: 8px 10px; font-size: var(--cds-font-size-caption); line-height: 1.45; min-width: 150px; z-index: 5; }
+.dg-tip .r { display: flex; justify-content: space-between; gap: 12px; font-variant-numeric: tabular-nums; }
+.dg-tip .h { color: var(--cds-text-secondary); margin-bottom: 2px; }
+.dg-tablewrap { overflow-x: auto; }
+.dg table { border-collapse: collapse; width: 100%; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+.dg th, .dg td { text-align: right; padding: 6px 8px; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+.dg th:first-child, .dg td:first-child, .dg th.l, .dg td.l { text-align: left; }
+.dg th { color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); cursor: pointer; }
+.dg th[colspan] { text-align: center; cursor: default; }
+.dg tr.lc td { font-weight: var(--cds-font-weight-medium); background: var(--color-bg); }
+.dg-cites ol { margin: 0; padding-left: 1.4em; display: flex; flex-direction: column; gap: var(--cds-gap-sm); line-height: 1.5; }
+.dg-cites a, .dg-notes a { color: inherit; }
+.dg details summary { cursor: pointer; font-weight: var(--cds-font-weight-medium); }
+.dg-notes ul { margin: var(--cds-gap-sm) 0 0; padding-left: 1.2em; line-height: 1.5; display: flex; flex-direction: column; gap: 6px; }
+.dg-err { color: var(--color-bad); font-size: var(--cds-font-size-caption); }
+@media print { .dg-controls { display: none; } }
+</style>
+
+<div class="dg" id="degrees">
+  <header id="top">
+    <h1>Lewis &amp; Clark's fields as a share of bachelor's degrees, 1984 to 2024</h1>
+    <p class="made" role="doc-subtitle">Built with Claude Opus 5.5, November 2026. Source data, analysis and review by Dan Rasay; see the <a href="https://github.com/drasay-lc/budgetanalysis/commits/main">commit history</a>.</p>
+    <p class="dg-dek">Each field of study as a percentage of all bachelor's degrees granted, at Lewis &amp; Clark, at all US colleges and universities, at liberal arts colleges, and across L&amp;C's 33 peers. Federal IPEDS completions data, first majors only, academic years 1983-84 through 2023-24. Periods are five-year pools: 1984-88 and 2020-24.</p>
+    <p class="dg-take" id="takeaway">In 2020-24 the fields Lewis &amp; Clark offers today made up <b class="dg-skeleton" data-draw="t-US" data-source="shares" data-field="cur_recent" data-where="segment=US"></b> of all US bachelor's degrees, <b class="dg-skeleton" data-draw="t-LAC" data-source="shares" data-field="cur_recent" data-where="segment=LAC"></b> at liberal arts colleges and <b class="dg-skeleton" data-draw="t-PEERS" data-source="shares" data-field="cur_recent" data-where="segment=PEERS"></b> at the 33 peers, against <b class="dg-skeleton" data-draw="t0-US" data-source="shares" data-field="cur_early" data-where="segment=US"></b>, <b class="dg-skeleton" data-draw="t0-LAC" data-source="shares" data-field="cur_early" data-where="segment=LAC"></b> and <b class="dg-skeleton" data-draw="t0-PEERS" data-source="shares" data-field="cur_early" data-where="segment=PEERS"></b> in 1984-88. Psychology is L&amp;C's largest field: <b class="dg-skeleton" data-draw="p-LC" data-source="fieldshare" data-field="lc_r" data-where="field=Psychology"></b> of its degrees in 2020-24, against <b class="dg-skeleton" data-draw="p-US" data-source="fieldshare" data-field="us_r" data-where="field=Psychology"></b> nationally and <b class="dg-skeleton" data-draw="p-LAC" data-source="fieldshare" data-field="lac_r" data-where="field=Psychology"></b> at liberal arts colleges.</p>
+  </header>
+
+  <section class="dg-tiles" id="tiles" aria-label="Share of bachelor's degrees in the fields L&amp;C offers today">
+    <div class="dg-card dg-tile" id="tile-us">
+      <span class="dg-tile-label">All US institutions: share of degrees in today's L&amp;C fields, 2020-24</span>
+      <span class="dg-tile-num dg-skeleton" data-draw="k-US" data-source="shares" data-field="cur_recent" data-where="segment=US"></span>
+      <span class="dg-tile-sub">1984-88: <span data-draw="e-US" data-source="shares" data-field="cur_early" data-where="segment=US"></span>, change <span data-draw="d-US" data-source="shares" data-field="cur_pp" data-where="segment=US"></span> points</span>
+    </div>
+    <div class="dg-card dg-tile" id="tile-lac">
+      <span class="dg-tile-label">Liberal arts colleges, 2020-24</span>
+      <span class="dg-tile-num dg-skeleton" data-draw="k-LAC" data-source="shares" data-field="cur_recent" data-where="segment=LAC"></span>
+      <span class="dg-tile-sub">1984-88: <span data-draw="e-LAC" data-source="shares" data-field="cur_early" data-where="segment=LAC"></span>, change <span data-draw="d-LAC" data-source="shares" data-field="cur_pp" data-where="segment=LAC"></span> points</span>
+    </div>
+    <div class="dg-card dg-tile" id="tile-peers">
+      <span class="dg-tile-label">33 peers combined, 2020-24</span>
+      <span class="dg-tile-num dg-skeleton" data-draw="k-PEERS" data-source="shares" data-field="cur_recent" data-where="segment=PEERS"></span>
+      <span class="dg-tile-sub">1984-88: <span data-draw="e-PEERS" data-source="shares" data-field="cur_early" data-where="segment=PEERS"></span>, change <span data-draw="d-PEERS" data-source="shares" data-field="cur_pp" data-where="segment=PEERS"></span> points</span>
+    </div>
+    <div class="dg-card dg-tile" id="tile-lc">
+      <span class="dg-tile-label">Lewis &amp; Clark: fields it no longer offers, share of its degrees in 1984-88</span>
+      <span class="dg-tile-num dg-skeleton" data-draw="k-LC" data-source="shares" data-field="gone_early" data-where="segment=LC"></span>
+      <span class="dg-tile-sub">Business, education, general liberal arts and general physical sciences</span>
+    </div>
+  </section>
+
+  <section class="dg-card" id="share-card">
+    <h2 id="share-h">Share of all bachelor's degrees in L&amp;C's fields, by year</h2>
+    <p class="dg-note">Degrees in L&amp;C's fields as a percentage of every bachelor's degree each group granted that year. "Fields L&amp;C offers today" holds today's set fixed in every year; "Fields L&amp;C offered that year" follows L&amp;C's catalog, so it includes business until 2006-07 and education until 2002-03 (L&amp;C's own line is then 100% by definition and is hidden).</p>
+    <div class="dg-controls">
+      <div class="dg-seg" role="group" aria-label="Which fields" id="measure-ctl">
+        <button type="button" data-measure="lc_current_fields" aria-pressed="true">Fields L&amp;C offers today</button>
+        <button type="button" data-measure="lc_fields" aria-pressed="false">Fields L&amp;C offered that year</button>
+      </div>
+    </div>
+    <div class="dg-controls" role="group" aria-label="Groups shown" id="seg-ctl">
+      <button type="button" class="dg-chip c0" data-seg="LC" aria-pressed="true"><i></i>Lewis &amp; Clark</button>
+      <button type="button" class="dg-chip c1" data-seg="US" aria-pressed="true"><i></i>All US</button>
+      <button type="button" class="dg-chip c2" data-seg="LAC" aria-pressed="true"><i></i>Liberal arts colleges</button>
+      <button type="button" class="dg-chip c3" data-seg="PEERS" aria-pressed="true"><i></i>33 peers</button>
+      <button type="button" class="dg-chip c4" data-seg="G1" aria-pressed="false"><i></i>Group 1: comparison group</button>
+      <button type="button" class="dg-chip c5" data-seg="G2" aria-pressed="false"><i></i>Group 2: Carnegie class</button>
+      <button type="button" class="dg-chip c6" data-seg="G3" aria-pressed="false"><i></i>Group 3: smaller endowment</button>
+    </div>
+    <div class="dg-chart" data-draw="share" data-source="summary"></div>
+  </section>
+
+  <section class="dg-card" id="mix-card">
+    <h2 id="mix-h">Field mix by group</h2>
+    <p class="dg-note">Each field's share of all bachelor's degrees each group granted over the five-year period, for the fields L&amp;C offers today, sorted by L&amp;C. "Change" is the difference in percentage points between 1984-88 and 2020-24. Fields whose CIP codes were created after 1985 (environmental studies, biochemistry, classics, East Asian studies) have no 1984-88 value.</p>
+    <div class="dg-controls">
+      <div class="dg-seg" role="group" aria-label="Period" id="mix-ctl">
+        <button type="button" data-mix="r" aria-pressed="true">2020-24</button>
+        <button type="button" data-mix="e" aria-pressed="false">1984-88</button>
+        <button type="button" data-mix="pp" aria-pressed="false">Change, points</button>
+      </div>
+    </div>
+    <div class="dg-controls" aria-hidden="true">
+      <span class="dg-chip c0" aria-pressed="true"><i></i>Lewis &amp; Clark</span>
+      <span class="dg-chip c1" aria-pressed="true"><i></i>All US</span>
+      <span class="dg-chip c2" aria-pressed="true"><i></i>Liberal arts colleges</span>
+      <span class="dg-chip c3" aria-pressed="true"><i></i>33 peers</span>
+    </div>
+    <div class="dg-chart tall" data-draw="mix" data-source="fieldshare"></div>
+  </section>
+
+  <section class="dg-card" id="field-card">
+    <h2 id="field-h">One field over time</h2>
+    <p class="dg-note">The field's share of each group's bachelor's degrees, as a three-year trailing average (the first two years use what is available). L&amp;C's line is blank in years it did not offer the field. A line that starts at zero in the early 1990s usually marks a new CIP code, not a new field.</p>
+    <div class="dg-controls">
+      <select class="dash-select" data-draw="field-pick" aria-label="Field" data-source="fields"></select>
+    </div>
+    <div class="dg-chart" data-draw="fieldtrend" data-source="byfield"></div>
+  </section>
+
+  <section class="dg-card" id="fields-card">
+    <h2 id="fields-h">Every field, 1984-88 and 2020-24</h2>
+    <p class="dg-note">Share of all bachelor's degrees, in percent, for every field L&amp;C has granted degrees in. Select a column heading to sort. "n/a" marks a period before the field's CIP code existed.</p>
+    <div class="dg-tablewrap">
+      <table data-source="fieldshare" data-row-key="field" id="field-table">
+        <thead>
+          <tr>
+            <th data-field="field" data-sort="field" class="l" rowspan="2">Field</th>
+            <th colspan="2">Lewis &amp; Clark</th><th colspan="2">All US</th><th colspan="2">Liberal arts colleges</th><th colspan="2">33 peers</th>
+          </tr>
+          <tr>
+            <th data-field="lc_e" data-sort="lc_e">1984-88</th><th data-field="lc_r" data-sort="lc_r">2020-24</th>
+            <th data-field="us_e" data-sort="us_e">1984-88</th><th data-field="us_r" data-sort="us_r">2020-24</th>
+            <th data-field="lac_e" data-sort="lac_e">1984-88</th><th data-field="lac_r" data-sort="lac_r">2020-24</th>
+            <th data-field="peer_e" data-sort="peer_e">1984-88</th><th data-field="peer_r" data-sort="peer_r">2020-24</th>
+          </tr>
+        </thead>
+        <tbody data-draw="field-rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="dg-card" id="peers-card">
+    <h2 id="peers-h">Lewis &amp; Clark and each peer</h2>
+    <p class="dg-note">Share of each school's bachelor's degrees in the fields L&amp;C offers today, 1984-88 and 2020-24, and the change in percentage points. Select a column heading to sort. Sarah Lawrence reports every bachelor's degree as liberal arts (CIP 24.0101), so it shows 0%. Willamette's figures include Pacific Northwest College of Art after the 2021 merger.</p>
+    <div class="dg-controls">
+      <div class="dg-seg" role="group" aria-label="Peer group" id="group-ctl">
+        <button type="button" data-group="" aria-pressed="true">All</button>
+        <button type="button" data-group="G1" aria-pressed="false">Group 1</button>
+        <button type="button" data-group="G2" aria-pressed="false">Group 2</button>
+        <button type="button" data-group="G3" aria-pressed="false">Group 3</button>
+      </div>
+    </div>
+    <div class="dg-tablewrap">
+      <table data-source="peers" data-row-key="unitid" id="peer-table">
+        <thead><tr>
+          <th data-field="school" data-sort="school" class="l">School</th>
+          <th data-field="group" data-sort="group" class="l">Group</th>
+          <th data-field="share_e" data-sort="share_e">1984-88</th>
+          <th data-field="share_r" data-sort="share_r">2020-24</th>
+          <th data-field="share_pp" data-sort="share_pp">Change, points</th>
+        </tr></thead>
+        <tbody data-draw="peer-rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="dg-card dg-cites" id="citations">
+    <h2>Citations</h2>
+    <ol>
+      <li>U.S. Department of Education, National Center for Education Statistics. Integrated Postsecondary Education Data System (IPEDS), Completions component (earlier the Completions Survey), academic years 1983-84 through 2023-24. Bachelor's degrees by 6-digit CIP code, first major, all students. <a href="https://nces.ed.gov/ipeds/survey-components/7" rel="noopener">nces.ed.gov/ipeds/survey-components/7</a></li>
+      <li>IPEDS Completions (CIP 6-digit), via Education Data Portal, Urban Institute, accessed November 29, 2026, <a href="https://educationdata.urban.org/documentation/" rel="noopener">educationdata.urban.org/documentation</a>, made available under the Open Data Commons Attribution License (ODC-By) v1.0. Endpoint: college-university/ipeds/completions-cip-6, portal years 1983-2023 (the fall of each academic year), award level bachelor's, sex and race totals. Also the portal's IPEDS directory endpoint (2021) for institution names and Carnegie codes.</li>
+      <li>IPEDS completions data files C2003_A through C2023_A (2002-03 through 2022-23) and directory files HD2002 through HD2023, as published by NCES, read from the public GitHub mirror pbradl42/IPEDSpublic. <a href="https://github.com/pbradl42/IPEDSpublic" rel="noopener">github.com/pbradl42/IPEDSpublic</a></li>
+      <li>Indiana University Center for Postsecondary Research (n.d.). The Carnegie Classification of Institutions of Higher Education, 2021 edition. Basic Classification: Baccalaureate Colleges, Arts &amp; Sciences Focus (code 21), used to define the liberal arts college group. <a href="https://carnegieclassifications.acenet.edu/carnegie-classification/2021-basic-classification" rel="noopener">carnegieclassifications.acenet.edu</a></li>
+      <li>National Center for Education Statistics. Classification of Instructional Programs (CIP), 1985, 1990, 2000, 2010 and 2020 editions, and their crosswalks, used to match fields across editions. <a href="https://nces.ed.gov/ipeds/cipcode/" rel="noopener">nces.ed.gov/ipeds/cipcode</a></li>
+      <li>National Center for Education Statistics. Digest of Education Statistics, Table 322.10, Bachelor's degrees conferred by postsecondary institutions, by field of study, used to check national totals. <a href="https://nces.ed.gov/programs/digest/d18/tables/dt18_322.10.asp" rel="noopener">nces.ed.gov/programs/digest</a></li>
+      <li>Peer groups as defined on the Lewis &amp; Clark budget analysis site: Group 1 is the Office of Institutional Research's College of Arts and Sciences comparison group; Group 2 shares L&amp;C's 2025 Carnegie class (Willamette, in both, is counted once in Group 1); Group 3 has smaller endowments. <a href="https://drasay-lc.github.io/budgetanalysis/peer-analysis/" rel="noopener">drasay-lc.github.io/budgetanalysis/peer-analysis</a></li>
+    </ol>
+  </section>
+
+  <details class="dg-card dg-notes" id="methods">
+    <summary>How the numbers were built</summary>
+    <ul>
+      <li><b>Shares.</b> A share is a group's degrees in a field divided by all bachelor's degrees that group granted (every field, not only L&amp;C's). Five-year shares pool the degrees and the totals of the five years. The 33 peers, the liberal arts colleges and all US institutions are each pooled into one share, so larger schools weigh more.</li>
+      <li><b>Which degrees.</b> Bachelor's degrees, first major only. IPEDS began counting second majors in 2000-01; leaving them out keeps every year on the same basis. Years are academic years named by their ending year (2024 is 2023-24), as IPEDS names its files.</li>
+      <li><b>L&amp;C's fields.</b> Every CIP code in which L&amp;C reported a bachelor's degree from 1984 to 2024 was grouped into a field (the Fields source lists each field's CIP codes and the first and last year L&amp;C granted it). A field counts as offered from L&amp;C's first to its last year with graduates. Fields with a single stray degree (for example one film degree in 2014-15) are left out.</li>
+      <li><b>Today's fields and fields offered that year.</b> L&amp;C stopped granting business (last in 2006-07), education (2002-03), the general liberal arts/student-designed major (2017-18) and general physical sciences (1995-96), and added environmental studies, East Asian studies, biochemistry, classics and computer science and mathematics.</li>
+      <li><b>Matching across CIP editions.</b> Fields are defined by CIP prefixes that hold across the 1985 to 2020 editions; for example history moved from 45.08 to 54.01 in 2000, and psychology counts every 42 code because the 2010 edition split it. Some codes (environmental studies 03.0102/03.0103, biochemistry 26.0202, classics 16.12, East Asian studies 05.0104) first appear in the 1990 edition, so earlier degrees in those subjects sit under other codes. In 2012-2014 L&amp;C reported French, German and Hispanic studies under area studies codes (05.0124, 05.0125, 05.0203); French and German studies codes are counted for every school, the Hispanic studies code (Chicano studies elsewhere) for L&amp;C only.</li>
+      <li><b>Groups.</b> All US institutions means every institution in the 50 states and DC that reported bachelor's degrees, L&amp;C excluded. Liberal arts colleges are the 224 institutions in the 2021 Carnegie Baccalaureate Colleges: Arts &amp; Sciences Focus class, L&amp;C excluded; the set is fixed, so it leaves out colleges that closed before 2021 or later changed class.</li>
+      <li><b>Where each year comes from.</b> The Urban Institute portal supplies 1983-84 to 2003-04, 2009-10 and 2023-24 for every group, and the national counts for most other years. For 2004-05 to 2020-21 the L&amp;C, peer and liberal arts college counts (and national counts for the years the portal download didn't finish) come from the IPEDS completions files themselves (final, revised releases). In the years both were read, the two match exactly for L&amp;C, every peer and the liberal arts colleges, and national field counts differ by under 1%.</li>
+      <li><b>Limits.</b> The 1984 to 1987 files come from the first years of IPEDS and some schools are missing or partial in single years; five-year pools soften this. CIP codes describe how a college classifies a program, not its content, and colleges recode programs over time.</li>
+    </ul>
+  </details>
+</div>
+
+<script>
+window.DG = { measure: 'lc_current_fields', mix: 'r', field: 'Psychology', group: '',
+  sort: { key: 'share_r', dir: -1 }, fsort: { key: 'lc_r', dir: -1 },
+  show: { LC: true, US: true, LAC: true, PEERS: true, G1: false, G2: false, G3: false },
+  segs: ['LC', 'US', 'LAC', 'PEERS', 'G1', 'G2', 'G3'],
+  label: { LC: 'Lewis & Clark', US: 'All US', LAC: 'Liberal arts colleges', PEERS: '33 peers', G1: 'Group 1', G2: 'Group 2', G3: 'Group 3' } };
+(function () {
+  const root = document.getElementById('degrees');
+  if (root) DG.segs.forEach((s, i) => root.style.setProperty('--dg-c' + i, dash.colors[i % dash.colors.length]));
+})();
+window.DG.color = (s) => dash.colors[DG.segs.indexOf(s) % dash.colors.length];
+window.DG.pct = (v, d) => (v == null || !isFinite(v)) ? 'n/a' : d3.format('.' + (d ?? 1) + 'f')(v) + '%';
+window.DG.pts = (v) => (v == null || !isFinite(v)) ? 'n/a' : (v > 0 ? '+' : '') + d3.format('.1f')(v).replace('−', '-');
+
+dash.calc('shares', {
+  title: 'Share of degrees in L&C fields, by group',
+  description: 'Percent of all bachelor\'s degrees (first majors) in 1984-88 and 2020-24 that were in the fields L&C offers today (cur_) and in the fields L&C offered each year (yr_), with the change in percentage points; gone_early is the share in fields L&C no longer offers.',
+  inputs: ['summary'],
+  fn: (summary) => {
+    const out = [];
+    for (const seg of ['LC', 'US', 'LAC', 'PEERS', 'G1', 'G2', 'G3']) {
+      const rows = summary.filter((r) => r.segment === seg);
+      const sum = (a, b, k) => rows.filter((r) => +r.year >= a && +r.year <= b).reduce((x, r) => x + (+r[k] || 0), 0);
+      const share = (a, b, k) => { const t = sum(a, b, 'all_bachelors'); return t > 0 ? Math.round(sum(a, b, k) / t * 1000) / 10 : null; };
+      const ce = share(1984, 1988, 'lc_current_fields'), cr = share(2020, 2024, 'lc_current_fields');
+      const ye = share(1984, 1988, 'lc_fields'), yr = share(2020, 2024, 'lc_fields');
+      out.push({ segment: seg, cur_early: ce, cur_recent: cr, cur_pp: ce == null || cr == null ? null : Math.round((cr - ce) * 10) / 10,
+        yr_early: ye, yr_recent: yr, yr_pp: ye == null || yr == null ? null : Math.round((yr - ye) * 10) / 10,
+        gone_early: ye == null || ce == null ? null : Math.round((ye - ce) * 10) / 10 });
+    }
+    return out;
+  }
+});
+
+dash.calc('fieldshare', {
+  title: 'Field shares, 1984-88 and 2020-24',
+  description: 'For each L&C field, its percent of all bachelor\'s degrees (first majors) each group granted in 1984-88 and 2020-24, pooled over the five years, and the change in points; a period before the field\'s CIP code existed (no national degrees) is left empty.',
+  inputs: ['byfield', 'fields'],
+  fn: (byfield, fields) => {
+    const segs = { LC: 'lc', US: 'us', LAC: 'lac', PEERS: 'peer' };
+    const n = {}, t = {};
+    for (const r of byfield) {
+      const y = +r.year, p = y >= 1984 && y <= 1988 ? 'e' : (y >= 2020 && y <= 2024 ? 'r' : null);
+      if (!p) continue;
+      const k = r.field + '|' + r.segment + '|' + p;
+      n[k] = (n[k] || 0) + (+r.degrees);
+      const tk = r.segment + '|' + p + '|' + y; t[tk] = +r.segment_total;
+    }
+    const T = {}; for (const [k, v] of Object.entries(t)) { const [s, p] = k.split('|'); T[s + '|' + p] = (T[s + '|' + p] || 0) + v; }
+    return fields.map((f) => {
+      const row = { field: f.field_name, offered_now: f.lc_offers_now === '1' ? 1 : 0 };
+      const usE = n[f.field_name + '|US|e'] || 0;
+      for (const [s, c] of Object.entries(segs)) for (const p of ['e', 'r']) {
+        const v = (p === 'e' && usE === 0) ? null : Math.round((n[f.field_name + '|' + s + '|' + p] || 0) / T[s + '|' + p] * 10000) / 100;
+        row[c + '_' + p] = v;
+      }
+      for (const c of Object.values(segs)) row[c + '_pp'] = row[c + '_e'] == null || row[c + '_r'] == null ? null : Math.round((row[c + '_r'] - row[c + '_e']) * 100) / 100;
+      return row;
+    });
+  }
+});
+
+dash.calc('peers', {
+  title: 'L&C and each peer, share of degrees in today\'s L&C fields',
+  description: 'For each school, percent of its bachelor\'s degrees (first majors) in the fields L&C offers today, pooled over 1984-88 and 2020-24, and the change in percentage points.',
+  inputs: ['schools'],
+  fn: (schools) => {
+    const by = {};
+    for (const r of schools) { (by[r.unitid] = by[r.unitid] || []).push(r); }
+    return Object.entries(by).map(([unitid, rows]) => {
+      const sum = (a, b, k) => rows.filter((r) => +r.year >= a && +r.year <= b).reduce((x, r) => x + (+r[k] || 0), 0);
+      const share = (a, b) => { const t = sum(a, b, 'all_bachelors'); return t > 0 ? Math.round(sum(a, b, 'lc_current_fields') / t * 1000) / 10 : null; };
+      const e = share(1984, 1988), r = share(2020, 2024);
+      return { unitid, school: rows[0].school, group: rows[0].group, share_e: e, share_r: r, share_pp: e == null || r == null ? null : Math.round((r - e) * 10) / 10 };
+    });
+  }
+});
+</script>
+
+<script>
+// Figures in the text and tiles
+(function () {
+  const one = (src, key, val, field, fmt) => (el) => {
+    const k = dash.data(src);
+    if (k.status === 'loading') return;
+    el.classList.remove('dg-skeleton');
+    if (k.status !== 'ok') { el.textContent = 'n/a'; return; }
+    const row = (k.data || []).find((r) => r[key] === val);
+    el.textContent = row ? fmt(row[field]) : 'n/a';
+  };
+  for (const s of ['US', 'LAC', 'PEERS']) {
+    dash.draw('t-' + s, one('shares', 'segment', s, 'cur_recent', DG.pct));
+    dash.draw('t0-' + s, one('shares', 'segment', s, 'cur_early', DG.pct));
+    dash.draw('k-' + s, one('shares', 'segment', s, 'cur_recent', DG.pct));
+    dash.draw('e-' + s, one('shares', 'segment', s, 'cur_early', DG.pct));
+    dash.draw('d-' + s, one('shares', 'segment', s, 'cur_pp', DG.pts));
+  }
+  dash.draw('k-LC', one('shares', 'segment', 'LC', 'gone_early', DG.pct));
+  dash.draw('p-LC', one('fieldshare', 'field', 'Psychology', 'lc_r', DG.pct));
+  dash.draw('p-US', one('fieldshare', 'field', 'Psychology', 'us_r', DG.pct));
+  dash.draw('p-LAC', one('fieldshare', 'field', 'Psychology', 'lac_r', DG.pct));
+})();
+
+// Controls
+(function () {
+  const seg = (sel, attr, set, redraw) => document.querySelectorAll(sel).forEach((b) => b.addEventListener('click', () => {
+    set(b.getAttribute(attr));
+    document.querySelectorAll(sel).forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    redraw.forEach((n) => dash.draw(n));
+  }));
+  seg('#measure-ctl button', 'data-measure', (v) => { DG.measure = v; }, ['share']);
+  seg('#mix-ctl button', 'data-mix', (v) => { DG.mix = v; }, ['mix']);
+  seg('#group-ctl button', 'data-group', (v) => { DG.group = v; }, ['peer-rows']);
+  document.querySelectorAll('#seg-ctl button').forEach((b) => b.addEventListener('click', () => {
+    const s = b.getAttribute('data-seg');
+    DG.show[s] = !DG.show[s];
+    b.setAttribute('aria-pressed', String(DG.show[s]));
+    dash.draw('share');
+  }));
+  const sorter = (sel, stateKey, textKeys, draw) => document.querySelectorAll(sel).forEach((th) => th.addEventListener('click', () => {
+    const k = th.getAttribute('data-sort'), cur = DG[stateKey];
+    DG[stateKey] = { key: k, dir: cur.key === k ? -cur.dir : (textKeys.includes(k) ? 1 : -1) };
+    dash.draw(draw);
+  }));
+  sorter('#peer-table th[data-sort]', 'sort', ['school', 'group'], 'peer-rows');
+  sorter('#field-table th[data-sort]', 'fsort', ['field'], 'field-rows');
+})();
+
+window.DG.sortRows = (rows, s) => rows.slice().sort((a, b) => {
+  const va = a[s.key], vb = b[s.key];
+  if (typeof va === 'string' || typeof vb === 'string') return s.dir * String(va).localeCompare(String(vb));
+  if (va == null) return 1; if (vb == null) return -1; return s.dir * (va - vb);
+});
+
+</script>
+
+<script>
+// Generic line chart
+window.DG.lineChart = function (el, series, o) {
+  el.replaceChildren();
+  const W = Math.max(280, el.clientWidth), H = o.height || 320;
+  const all = series.flatMap((s) => s.values.filter((v) => v.y != null && isFinite(v.y)));
+  if (!all.length) { const p = document.createElement('p'); p.className = 'dg-note'; p.textContent = 'No data for this selection.'; el.append(p); return; }
+  const x = d3.scaleLinear().domain(d3.extent(all, (d) => d.x));
+  let lo = d3.min(all, (d) => d.y), hi = d3.max(all, (d) => d.y);
+  if (o.ref != null) { lo = Math.min(lo, o.ref); hi = Math.max(hi, o.ref); }
+  if (o.zero) lo = Math.min(0, lo);
+  const y = d3.scaleLinear().domain([lo, hi]).nice(6);
+  const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', o.aria);
+  // measure tick label width
+  const probe = svg.append('g').attr('class', 'axis');
+  const tickTxt = y.ticks(6).map(o.yFmt);
+  let maxW = 0; tickTxt.forEach((t) => { const n = probe.append('text').text(t); maxW = Math.max(maxW, n.node().getComputedTextLength()); });
+  probe.remove();
+  const m = { t: 10, r: 14, b: 26, l: Math.ceil(maxW) + 12 };
+  x.range([m.l, W - m.r]); y.range([H - m.b, m.t]);
+  const nx = W < 480 ? 5 : 9;
+  svg.append('g').attr('class', 'grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(6).tickSize(-(W - m.l - m.r)).tickFormat(''));
+  svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(nx).tickFormat(d3.format('d')));
+  svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(6).tickFormat(o.yFmt)).call((g) => g.select('.domain').remove());
+  if (o.ref != null) svg.append('line').attr('class', 'ref').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(o.ref)).attr('y2', y(o.ref));
+  const line = d3.line().defined((d) => d.y != null && isFinite(d.y)).x((d) => x(d.x)).y((d) => y(d.y));
+  for (const s of series) {
+    svg.append('path').attr('fill', 'none').style('stroke', s.color).attr('stroke-width', s.key === 'LC' ? 2.5 : 1.75).attr('d', line(s.values));
+  }
+  const tip = document.createElement('div'); tip.className = 'dg-tip'; tip.hidden = true; el.append(tip);
+  const vline = svg.append('line').style('stroke', 'var(--cds-chart-reference)').attr('y1', m.t).attr('y2', H - m.b).attr('visibility', 'hidden');
+  const dots = svg.append('g');
+  const years = Array.from(new Set(all.map((d) => d.x))).sort((a, b) => a - b);
+  const move = (ev) => {
+    const [px] = d3.pointer(ev, svg.node());
+    const yr = years.reduce((a, b) => Math.abs(x(b) - px) < Math.abs(x(a) - px) ? b : a, years[0]);
+    vline.attr('x1', x(yr)).attr('x2', x(yr)).attr('visibility', 'visible');
+    dots.selectAll('*').remove();
+    tip.replaceChildren();
+    const h = document.createElement('div'); h.className = 'h'; h.textContent = o.tipHead ? o.tipHead(yr) : String(yr); tip.append(h);
+    for (const s of series) {
+      const v = s.values.find((d) => d.x === yr);
+      if (!v || v.y == null || !isFinite(v.y)) continue;
+      dots.append('circle').attr('cx', x(yr)).attr('cy', y(v.y)).attr('r', 3.5).style('fill', s.color);
+      const r = document.createElement('div'); r.className = 'r';
+      const a = document.createElement('span'); a.textContent = s.label; a.style.color = s.color;
+      const b = document.createElement('span'); b.textContent = o.tipFmt(v, s);
+      r.append(a, b); tip.append(r);
+    }
+    tip.hidden = false;
+    const tw = tip.offsetWidth; let left = x(yr) + 12; if (left + tw > W) left = x(yr) - tw - 12;
+    tip.style.left = Math.max(0, left) + 'px'; tip.style.top = (m.t + 4) + 'px';
+  };
+  svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', W - m.l - m.r).attr('height', H - m.t - m.b).attr('fill', 'transparent')
+    .on('mousemove touchmove', move).on('mouseleave', () => { tip.hidden = true; vline.attr('visibility', 'hidden'); dots.selectAll('*').remove(); });
+};
+
+window.DG.errorBox = function (el, src) {
+  const d = dash.data(src);
+  if (d.status === 'error') { el.replaceChildren(); const p = document.createElement('p'); p.className = 'dg-err'; p.textContent = 'This chart could not load its data.'; el.append(p); return true; }
+  if (d.status !== 'ok') { el.replaceChildren(); el.textContent = ''; return true; }
+  return false;
+};
+
+
+dash.draw('share', (el) => {
+  if (DG.errorBox(el, 'summary')) return;
+  const rows = dash.data('summary').data;
+  const k = DG.measure;
+  const series = DG.segs.filter((s) => DG.show[s] && !(s === 'LC' && k === 'lc_fields')).map((s) => ({ key: s, label: DG.label[s], color: DG.color(s),
+    values: rows.filter((r) => r.segment === s).map((r) => ({ x: +r.year, y: +r.all_bachelors > 0 ? +r[k] / +r.all_bachelors * 100 : null })).sort((a, b) => a.x - b.x) }));
+  DG.lineChart(el, series, { zero: true, yFmt: (v) => v + '%', aria: 'Share of bachelor\'s degrees in L&C fields by group, 1984 to 2024',
+    tipFmt: (v) => d3.format('.1f')(v.y) + '%' });
+});
+
+dash.draw('mix', (el) => {
+  if (DG.errorBox(el, 'fieldshare')) return;
+  el.replaceChildren();
+  const mode = DG.mix;
+  const all = dash.data('fieldshare').data.filter((r) => r.offered_now === 1);
+  const keys = [['LC', 'lc'], ['US', 'us'], ['LAC', 'lac'], ['PEERS', 'peer']];
+  const val = (r, c) => r[c + '_' + mode];
+  const rows = all.slice().sort((a, b) => (b.lc_r ?? -1) - (a.lc_r ?? -1));
+  const W = Math.max(280, el.clientWidth), rowH = 22, m = { t: 8, r: 16, b: 26 };
+  const H = m.t + m.b + rows.length * rowH;
+  const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img')
+    .attr('aria-label', 'Share of bachelor\'s degrees by field for L&C, all US, liberal arts colleges and peers');
+  const probe = svg.append('g'); let lw = 0;
+  rows.forEach((r) => { const t = probe.append('text').attr('class', 'flab').text(r.field); lw = Math.max(lw, t.node().getComputedTextLength()); });
+  probe.remove();
+  m.l = Math.min(Math.ceil(lw) + 10, W * 0.45);
+  const vs = rows.flatMap((r) => keys.map(([, c]) => val(r, c))).filter((v) => v != null && isFinite(v));
+  const lo = Math.min(0, d3.min(vs) ?? 0), hi = Math.max(0.5, d3.max(vs) ?? 1);
+  const x = d3.scaleLinear().domain([lo, hi]).nice().range([m.l, W - m.r]);
+  const y = (i) => m.t + i * rowH + rowH / 2;
+  const fmt = mode === 'pp' ? (v) => (v > 0 ? '+' : '') + d3.format('.2f')(v).replace('−', '-') + ' pts' : (v) => d3.format('.2f')(v) + '%';
+  const nt = W < 480 ? 4 : 7;
+  svg.append('g').attr('class', 'grid').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(nt).tickSize(-(H - m.t - m.b)).tickFormat(''));
+  svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(nt).tickFormat((v) => (mode === 'pp' && v > 0 ? '+' : '') + String(v).replace('−', '-') + (mode === 'pp' ? '' : '%')));
+  if (mode === 'pp') svg.append('line').attr('class', 'ref').attr('x1', x(0)).attr('x2', x(0)).attr('y1', m.t).attr('y2', H - m.b);
+  const tip = document.createElement('div'); tip.className = 'dg-tip'; tip.hidden = true; el.append(tip);
+  rows.forEach((r, i) => {
+    const g = svg.append('g');
+    g.append('text').attr('class', 'flab').attr('x', m.l - 8).attr('y', y(i)).attr('dy', '0.32em').attr('text-anchor', 'end').text(r.field);
+    const v4 = keys.map(([, c]) => val(r, c)).filter((v) => v != null && isFinite(v));
+    if (v4.length) g.append('line').attr('x1', x(d3.min(v4))).attr('x2', x(d3.max(v4))).attr('y1', y(i)).attr('y2', y(i)).style('stroke', 'var(--cds-chart-grid)').attr('stroke-width', 2);
+    else g.append('text').attr('class', 'lab').attr('x', x(0) + 6).attr('y', y(i)).attr('dy', '0.32em').text('no 1984-88 code');
+    keys.slice().reverse().forEach(([s, c]) => { const v = val(r, c); if (v != null && isFinite(v)) g.append('circle').attr('cx', x(v)).attr('cy', y(i)).attr('r', s === 'LC' ? 5 : 4).style('fill', DG.color(s)); });
+    g.append('rect').attr('x', 0).attr('y', y(i) - rowH / 2).attr('width', W).attr('height', rowH).attr('fill', 'transparent')
+      .on('mousemove touchstart', (ev) => {
+        tip.replaceChildren();
+        const h = document.createElement('div'); h.className = 'h'; h.textContent = r.field + (mode === 'r' ? ', 2020-24' : mode === 'e' ? ', 1984-88' : ', change 1984-88 to 2020-24'); tip.append(h);
+        keys.forEach(([s, c]) => { const v = val(r, c); const row = document.createElement('div'); row.className = 'r'; const a = document.createElement('span'); a.textContent = DG.label[s]; a.style.color = DG.color(s); const b = document.createElement('span'); b.textContent = v == null ? 'n/a' : fmt(v); row.append(a, b); tip.append(row); });
+        tip.hidden = false;
+        const [px] = d3.pointer(ev, svg.node()); const tw = tip.offsetWidth; let left = px + 12; if (left + tw > W) left = px - tw - 12;
+        tip.style.left = Math.max(0, left) + 'px'; tip.style.top = Math.max(0, y(i) + 10) + 'px';
+      }).on('mouseleave', () => { tip.hidden = true; });
+  });
+});
+
+dash.draw('field-pick', (sel) => {
+  const f = dash.data('fields');
+  const list = f.status === 'ok' ? f.data.slice().sort((a, b) => (+b.lc_degrees_total) - (+a.lc_degrees_total)) : [];
+  sel.replaceChildren(...list.map((r) => new Option(r.field_name + (r.lc_offers_now === '1' ? '' : ' (L&C no longer offers)'), r.field_name)));
+  if (DG.field) sel.value = DG.field;
+  sel.onchange = () => { DG.field = sel.value; dash.draw('fieldtrend'); };
+});
+
+dash.draw('fieldtrend', (el) => {
+  if (DG.errorBox(el, 'byfield')) return;
+  const rows = dash.data('byfield').data.filter((r) => r.field === DG.field);
+  const series = ['LC', 'US', 'LAC', 'PEERS'].map((s) => {
+    const rs = rows.filter((r) => r.segment === s).map((r) => ({ x: +r.year, n: +r.degrees, t: +r.segment_total, on: r.lc_offered === '1' })).sort((a, b) => a.x - b.x);
+    const values = rs.map((r, i) => {
+      const w = rs.slice(Math.max(0, i - 2), i + 1);
+      const T = d3.sum(w, (q) => q.t), N = d3.sum(w, (q) => q.n);
+      return { x: r.x, y: (s === 'LC' && !r.on) ? null : (T > 0 ? N / T * 100 : null) };
+    });
+    return { key: s, label: DG.label[s], color: DG.color(s), values };
+  });
+  DG.lineChart(el, series, { zero: true, yFmt: (v) => d3.format('.1f')(v) + '%', aria: 'Share of bachelor\'s degrees in the selected field by group, 1984 to 2024',
+    tipFmt: (v) => d3.format('.2f')(v.y) + '%' });
+});
+
+dash.draw('field-rows', (tb) => {
+  const p = dash.data('fieldshare');
+  tb.replaceChildren();
+  if (p.status === 'error') { const tr = tb.insertRow(); const td = tr.insertCell(); td.colSpan = 9; td.className = 'dg-err l'; td.textContent = 'The table could not load its data.'; return; }
+  if (p.status !== 'ok') return;
+  const cols = ['lc_e', 'lc_r', 'us_e', 'us_r', 'lac_e', 'lac_r', 'peer_e', 'peer_r'];
+  for (const r of DG.sortRows(p.data, DG.fsort)) {
+    const tr = tb.insertRow(); tr.setAttribute('data-key', r.field);
+    const td0 = tr.insertCell(); td0.className = 'l'; td0.textContent = r.field + (r.offered_now ? '' : ' (no longer offered)');
+    cols.forEach((c) => { const td = tr.insertCell(); td.textContent = DG.pct(r[c], 2); });
+  }
+});
+
+dash.draw('peer-rows', (tb) => {
+  const p = dash.data('peers');
+  tb.replaceChildren();
+  if (p.status === 'error') { const tr = tb.insertRow(); const td = tr.insertCell(); td.colSpan = 5; td.className = 'dg-err l'; td.textContent = 'The table could not load its data.'; return; }
+  if (p.status !== 'ok') return;
+  const gl = { LC: '', G1: 'Group 1', G2: 'Group 2', G3: 'Group 3' };
+  const rows = p.data.filter((r) => r.group === 'LC' || !DG.group || r.group === DG.group);
+  for (const r of DG.sortRows(rows, DG.sort)) {
+    const tr = tb.insertRow(); tr.setAttribute('data-key', r.unitid); if (r.group === 'LC') tr.className = 'lc';
+    const cells = [r.school, gl[r.group] ?? r.group, DG.pct(r.share_e), DG.pct(r.share_r), DG.pts(r.share_pp)];
+    cells.forEach((c, i) => { const td = tr.insertCell(); td.textContent = c; if (i < 2) td.className = 'l'; });
+  }
+});
+</script>
+
+  <p class="data-link" style="margin-top:22px"><a href="segment_summary.csv" download>Download the data (CSV) →</a><span>Share of all bachelor's degrees in L&amp;C's fields, by group and year.</span></p>
+  <p class="data-link" style="margin-top:6px"><a href="degrees_by_field.csv" download>degrees_by_field.csv →</a><span>Degrees and share by field, group and year.</span></p>
+  <p class="data-link" style="margin-top:6px"><a href="schools.csv" download>schools.csv →</a><span>Peer and liberal arts college degrees by school and year.</span></p>
+  <p class="data-link" style="margin-top:6px"><a href="fields.csv" download>fields.csv →</a><span>Each field's CIP codes and the years L&amp;C granted it.</span></p>
+  <p class="data-link" style="margin-top:6px"><a href="../field-shares-decade/">Fields as a share of degrees, the last decade →</a><span>The same shares for 2015 to 2024, with every peer school by school.</span></p>
+  <p class="data-link" style="margin-top:6px"><a href="../degree-projections/">Projected degrees by field, 2025 to 2035 →</a><span>A scenario model from yield, demographics and ten-year field trends.</span></p>
+  <p class="data-link" style="margin-top:6px"><a href="../degrees-peers/">Bachelor's degrees by broad field vs. peers →</a><span>Counts and shares in ten broad fields, school by school.</span></p>
+</div>
+</body>
+</html>

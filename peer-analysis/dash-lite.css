@@ -1,0 +1,22 @@
+/* Maps the dashboard tokens onto the site's peer.css tokens. */
+:root {
+  --font-anthropic-sans: var(--f-body); --font-anthropic-serif: var(--f-display); --font-mono: var(--f-data);
+  --color-fg: var(--ink); --color-fg-muted: var(--muted); --color-panel: var(--panel); --color-bg: var(--bg); --color-border-line: var(--rule); --color-bad: #B42318;
+  --cds-gap-xs: 4px; --cds-gap-sm: 8px; --cds-gap-md: 12px; --cds-gap-lg: 16px; --cds-pad-lg: clamp(14px, 2.4vw, 22px); --cds-radius: 10px;
+  --cds-font-size-title: clamp(26px, 3.8vw, 36px); --cds-font-size-heading: 16px; --cds-font-size-body: 15px; --cds-font-size-caption: 13px; --cds-font-weight-medium: 600;
+  --cds-text-secondary: var(--muted); --cds-chart-axis: var(--rule); --cds-chart-grid: var(--grid); --cds-chart-reference: var(--muted);
+  --cds-surface-popover: var(--panel); --cds-border: var(--rule); --cds-shadow-popover: 0 6px 18px rgba(0,0,0,.12);
+  --dc0: #4F63D2; --dc1: #C8760F; --dc2: #0B8770; --dc3: #A2449A; --dc4: #14A3B8; --dc5: #D14D72; --dc6: #6B7280;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --dc0: #7685EE; --dc1: #C67C22; --dc2: #22A07F; --dc3: #C862B8; --dc4: #38BDD2; --dc5: #E0708F; --dc6: #9CA3AF; --color-bad: #F07167; }
+}
+:root[data-theme="dark"] { --dc0: #7685EE; --dc1: #C67C22; --dc2: #22A07F; --dc3: #C862B8; --dc4: #38BDD2; --dc5: #E0708F; --dc6: #9CA3AF; --color-bad: #F07167; }
+.dg header { margin-bottom: 0; }
+.dg .lbl { font-family: inherit; }
+.dg h1 { font-weight: 500; font-size: clamp(28px, 4.2vw, 40px); line-height: 1.1; text-wrap: balance; }
+.dg thead th { background: var(--panel); }
+.dg tbody tr:nth-child(even) { background: transparent; }
+.dg-skeleton:empty { display: inline-block; min-width: 3ch; min-height: 1em; border-radius: 4px; background: var(--grid); }
+.dash-select { font: inherit; font-size: 13.5px; }
+.dg-tip[hidden] { display: none; }
