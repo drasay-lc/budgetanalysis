@@ -83,6 +83,9 @@
 .dg-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--cds-gap-lg); }
 .dg-chart.short { min-height: 240px; }
 .dg-scen { font-weight: var(--cds-font-weight-medium); }
+.dg { --dg-up: #0B8770; --dg-down: #C8760F; }
+.dg-ico { display: inline-block; vertical-align: middle; margin-left: 8px; overflow: visible; }
+.dg-fieldlist .dg-ico { margin: 0 8px 0 0; }
 .dg-eq { font-size: var(--cds-font-size-caption); line-height: 1.55; margin-top: var(--cds-gap-sm); }
 .dg-eq .f { font-family: var(--font-mono, ui-monospace, Menlo, Consolas, monospace); background: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: 6px 10px; margin: 4px 0 8px; display: block; white-space: normal; overflow-wrap: anywhere; color: var(--color-fg); }
 .dg-eq p { margin: 0 0 4px; }
@@ -102,7 +105,7 @@
   <section class="dg-card" id="scenario">
     <h2 id="scenario-h">Scenario</h2>
     <div class="dg-controls">
-      <div class="dg-seg" role="group" aria-label="Preset" id="preset-ctl">
+      <div class="dg-seg" role="group" aria-label="Scenario" id="preset-ctl">
         <button type="button" data-preset="trend" aria-pressed="false">10-year yield trend</button>
         <button type="button" data-preset="better" aria-pressed="false">Better than expected yield</button>
         <button type="button" data-preset="demog" aria-pressed="false">Expected under demographic change</button>
@@ -161,7 +164,7 @@
 
   <section class="dg-card" id="total-card">
     <h2 id="total-h">Total bachelor's degrees, actual and projected</h2>
-    <p class="dg-note">Actual degrees through 2023-24, then the current settings (bold) and the three presets (thin). Years are academic years by their ending year.</p>
+    <p class="dg-note">Actual degrees through 2023-24, then the current settings (bold) and the three scenarios (thin). Years are academic years by their ending year.</p>
     <div class="dg-chart" data-draw="total" data-source="proj presets"></div>
   </section>
 
@@ -190,7 +193,7 @@
 
   <section class="dg-card" id="changes-card">
     <h2 id="changes-h">What changes in each field</h2>
-    <p class="dg-note">Under the current settings and the <span data-draw="method-name"></span> trend, from the 2021-22 to 2023-24 average to the 2034-35 projection, in alphabetical order. Select a field to see it year by year below.</p>
+    <p class="dg-note">Under the current settings and the <span data-draw="method-name"></span> trend, from the 2021-22 to 2023-24 average to the 2034-35 projection, in alphabetical order. The arrow shows whether the field gains or loses degrees. Select a field to see it year by year below.</p>
     <ul class="dg-fieldlist" data-draw="field-list" data-source="fieldtable growth"></ul>
   </section>
 
@@ -206,7 +209,7 @@
 
   <details class="dg-card dg-notes" id="table-card">
     <summary id="table-h">Projected degrees by field, table</summary>
-    <p class="dg-note">Under the current settings. Select a column heading to sort.</p>
+    <p class="dg-note">Under the current settings. Select a column heading to sort. Arrows show the change in degrees from the 2022-24 average to 2034-35 (a bar means about level). Bars show the share trend used: right for up, left for down, a full bar being the 8% a year cap.</p>
     <div class="dg-tablewrap">
       <table data-source="fieldtable" data-row-key="field" id="field-table">
         <thead><tr>
@@ -225,7 +228,7 @@
 
   <details class="dg-card dg-notes" id="growth-card">
     <summary id="growth-h">Ten-year share trends by field</summary>
-    <p class="dg-note">Average yearly change in each field's share of all bachelor's degrees, 2014-15 to 2023-24, from a log-linear fit (so +5% means the share grows about 5% of itself a year). Trends are capped at plus or minus 8% a year. A peer or liberal arts college trend is set to 0 where that group's own share is under 0.25%, because a tiny base gives an unstable rate; these are marked "small base".</p>
+    <p class="dg-note">Average yearly change in each field's share of all bachelor's degrees, 2014-15 to 2023-24, from a log-linear fit (so +5% means the share grows about 5% of itself a year). Trends are capped at plus or minus 8% a year. A peer or liberal arts college trend is set to 0 where that group's own share is under 0.25%, because a tiny base gives an unstable rate; these are marked "small base". Each bar runs right for a rising share and left for a falling one; a full bar is the 8% cap.</p>
     <div class="dg-tablewrap">
       <table data-source="growth" data-row-key="field" id="growth-table">
         <thead><tr>
@@ -347,8 +350,8 @@ dash.calc('proj', {
 });
 
 dash.calc('presets', {
-  title: 'Projected degrees under each preset',
-  description: 'Bachelor\'s degrees projected for 2024-25 to 2034-35 under the three preset scenarios, for comparison with the current settings.',
+  title: 'Projected degrees under each scenario',
+  description: 'Bachelor\'s degrees projected for 2024-25 to 2034-35 under the three scenarios, for comparison with the current settings.',
   inputs: ['entering', 'wiche', 'trend', 'degrees', 'calib'],
   fn: (entering, wiche, trend, degrees, calib) => {
     const out = [];
@@ -665,6 +668,28 @@ dash.draw('fieldchart', (el) => {
   DM.legend(el, [['Actual', 'var(--color-fg)'], ['L&C trend', C.LC, 1], ['Peer trend', C.PEERS, 1], ['LAC trend', C.LAC, 1]]);
 });
 
+window.DM.svgEl = (tag, attrs) => { const e = document.createElementNS('http://www.w3.org/2000/svg', tag); for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v); return e; };
+window.DM.dir = (r) => {
+  const n1 = (v) => Math.abs(v) < 10 ? d3.format('.1f')(v) : d3.format(',.0f')(v);
+  const diff = r.deg_2035 - r.base_deg;
+  return (n1(r.base_deg) === n1(r.deg_2035) || Math.abs(diff) < 0.25) ? 'level' : (diff > 0 ? 'up' : 'down');
+};
+window.DM.arrow = (dir) => {
+  const s = DM.svgEl('svg', { width: 10, height: 15, viewBox: '0 0 20 30', class: 'dg-ico', role: 'img', 'aria-label': dir === 'up' ? 'More degrees' : dir === 'down' ? 'Fewer degrees' : 'About level' });
+  if (dir === 'level') s.append(DM.svgEl('rect', { x: 1, y: 12, width: 18, height: 6 }));
+  else s.append(DM.svgEl('polygon', { points: dir === 'up' ? '10,0 20,12 13.5,12 13.5,30 6.5,30 6.5,12 0,12' : '10,30 20,18 13.5,18 13.5,0 6.5,0 6.5,18 0,18' }));
+  s.style.fill = dir === 'up' ? 'var(--dg-up)' : dir === 'down' ? 'var(--dg-down)' : 'var(--color-fg-muted)';
+  return s;
+};
+window.DM.bar = (g, flag) => {
+  const H = 28, w = (flag === 'small base' || !g) ? 0 : Math.max(2, Math.round(Math.min(Math.abs(g), 8) / 8 * H));
+  const s = DM.svgEl('svg', { width: 2 * H, height: 10, viewBox: '0 0 ' + (2 * H) + ' 10', class: 'dg-ico', role: 'img', 'aria-label': w ? 'Share trend ' + (g > 0 ? 'up ' : 'down ') + Math.abs(g) + '% a year' : 'No share trend' });
+  const t = DM.svgEl('rect', { x: 0, y: 3, width: 2 * H, height: 4 }); t.style.fill = 'var(--color-border-line)'; s.append(t);
+  if (w) { const b = DM.svgEl('rect', { x: g > 0 ? H : H - w, y: 0, width: w, height: 10 }); b.style.fill = g > 0 ? 'var(--dg-up)' : 'var(--dg-down)'; s.append(b); }
+  const ax = DM.svgEl('rect', { x: H - 0.5, y: 0, width: 1, height: 10 }); ax.style.fill = 'var(--color-fg-muted)'; s.append(ax);
+  return s;
+};
+
 dash.draw('field-rows', (tb) => {
   const p = dash.data('fieldtable');
   tb.replaceChildren();
@@ -673,8 +698,8 @@ dash.draw('field-rows', (tb) => {
   const rows = p.data.slice().sort((a, b) => { const va = a[DM.sort.key], vb = b[DM.sort.key]; return typeof va === 'string' ? DM.sort.dir * va.localeCompare(vb) : DM.sort.dir * (va - vb); });
   for (const r of rows) {
     const tr = tb.insertRow(); tr.setAttribute('data-key', r.field);
-    const cells = [r.field, d3.format(',.1f')(r.base_deg), d3.format(',.1f')(r.deg_2030), d3.format(',.1f')(r.deg_2035), DM.fmtP(r.share_base, 2), DM.fmtP(r.share_2035, 2), (r.g_used > 0 ? '+' : '') + String(r.g_used).replace('−', '-') + (r.flag ? ' (' + r.flag + ')' : '')];
-    cells.forEach((c, i) => { const td = tr.insertCell(); td.textContent = c; if (i === 0) td.className = 'l'; });
+    const cells = [r.field, d3.format(',.1f')(r.base_deg), d3.format(',.1f')(r.deg_2030), d3.format(',.1f')(r.deg_2035), DM.fmtP(r.share_base, 2), DM.fmtP(r.share_2035, 2), DM.signed(r.g_used) + (r.flag ? ' (' + r.flag + ')' : '')];
+    cells.forEach((c, i) => { const td = tr.insertCell(); td.textContent = c; if (i === 0) td.className = 'l'; if (i === 3) td.append(DM.arrow(DM.dir(r))); if (i === 6) td.append(DM.bar(r.g_used, r.flag)); });
   }
 });
 
@@ -682,11 +707,12 @@ dash.draw('growth-rows', (tb) => {
   const p = dash.data('growth');
   tb.replaceChildren();
   if (p.status !== 'ok') return;
-  const f = (v, flag) => (v > 0 ? '+' : '') + String(v).replace('−', '-') + '%' + (flag ? ' (' + flag + ')' : '');
+  const f = (v, flag) => DM.signed(v) + '%' + (flag ? ' (' + flag + ')' : '');
   for (const r of p.data.slice().sort((a, b) => b.lc_share - a.lc_share)) {
     const tr = tb.insertRow(); tr.setAttribute('data-key', r.field);
     const cells = [r.field, DM.fmtP(r.lc_share, 2), f(r.g_LC, r.flag_LC), f(r.g_PEERS, r.flag_PEERS), f(r.g_LAC, r.flag_LAC)];
-    cells.forEach((c, i) => { const td = tr.insertCell(); td.textContent = c; if (i === 0) td.className = 'l'; });
+    const gs = [null, null, [r.g_LC, r.flag_LC], [r.g_PEERS, r.flag_PEERS], [r.g_LAC, r.flag_LAC]];
+    cells.forEach((c, i) => { const td = tr.insertCell(); td.textContent = c; if (i === 0) td.className = 'l'; if (gs[i]) td.append(DM.bar(gs[i][0], gs[i][1])); });
   }
 });
 
@@ -757,7 +783,7 @@ dash.draw('field-list', (ul) => {
       else if (r.g_used > 0) s += diff < 0 && !totUp ? ', but fewer total degrees outweigh that.' : '.';
       else s += diff < 0 && !totUp ? ', on top of fewer total degrees.' : (diff > 0 && totUp ? ', but more total degrees outweigh that.' : '.');
     }
-    li.append(a, document.createTextNode(': ' + s));
+    li.append(DM.arrow(same ? 'level' : (diff > 0 ? 'up' : 'down')), a, document.createTextNode(': ' + s));
     ul.append(li);
   }
 });
