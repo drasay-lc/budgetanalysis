@@ -1,0 +1,5085 @@
+year,segment,field,degrees,segment_total,lc_offered
+1984,LC,Biology,35,357,1
+1985,LC,Biology,30,407,1
+1986,LC,Biology,31,370,1
+1987,LC,Biology,22,406,1
+1988,LC,Biology,19,362,1
+1989,LC,Biology,19,384,1
+1990,LC,Biology,27,382,1
+1991,LC,Biology,22,486,1
+1992,LC,Biology,31,526,1
+1993,LC,Biology,21,410,1
+1994,LC,Biology,33,465,1
+1995,LC,Biology,25,362,1
+1996,LC,Biology,39,354,1
+1997,LC,Biology,25,401,1
+1998,LC,Biology,35,416,1
+1999,LC,Biology,34,379,1
+2000,LC,Biology,28,427,1
+2001,LC,Biology,36,376,1
+2002,LC,Biology,24,376,1
+2003,LC,Biology,23,459,1
+2004,LC,Biology,29,371,1
+2005,LC,Biology,34,377,1
+2006,LC,Biology,30,424,1
+2007,LC,Biology,23,454,1
+2008,LC,Biology,33,464,1
+2009,LC,Biology,29,413,1
+2010,LC,Biology,17,361,1
+2011,LC,Biology,31,429,1
+2012,LC,Biology,40,456,1
+2013,LC,Biology,29,432,1
+2014,LC,Biology,29,459,1
+2015,LC,Biology,47,508,1
+2016,LC,Biology,39,464,1
+2017,LC,Biology,38,431,1
+2018,LC,Biology,50,461,1
+2019,LC,Biology,45,520,1
+2020,LC,Biology,33,432,1
+2021,LC,Biology,34,403,1
+2022,LC,Biology,40,424,1
+2023,LC,Biology,42,426,1
+2024,LC,Biology,44,436,1
+1984,LC,Biochemistry & molecular biology,0,357,0
+1985,LC,Biochemistry & molecular biology,0,407,0
+1986,LC,Biochemistry & molecular biology,0,370,0
+1987,LC,Biochemistry & molecular biology,0,406,0
+1988,LC,Biochemistry & molecular biology,0,362,0
+1989,LC,Biochemistry & molecular biology,0,384,0
+1990,LC,Biochemistry & molecular biology,0,382,0
+1991,LC,Biochemistry & molecular biology,0,486,0
+1992,LC,Biochemistry & molecular biology,0,526,0
+1993,LC,Biochemistry & molecular biology,0,410,0
+1994,LC,Biochemistry & molecular biology,0,465,0
+1995,LC,Biochemistry & molecular biology,6,362,1
+1996,LC,Biochemistry & molecular biology,5,354,1
+1997,LC,Biochemistry & molecular biology,12,401,1
+1998,LC,Biochemistry & molecular biology,11,416,1
+1999,LC,Biochemistry & molecular biology,16,379,1
+2000,LC,Biochemistry & molecular biology,13,427,1
+2001,LC,Biochemistry & molecular biology,9,376,1
+2002,LC,Biochemistry & molecular biology,13,376,1
+2003,LC,Biochemistry & molecular biology,8,459,1
+2004,LC,Biochemistry & molecular biology,10,371,1
+2005,LC,Biochemistry & molecular biology,10,377,1
+2006,LC,Biochemistry & molecular biology,8,424,1
+2007,LC,Biochemistry & molecular biology,10,454,1
+2008,LC,Biochemistry & molecular biology,9,464,1
+2009,LC,Biochemistry & molecular biology,11,413,1
+2010,LC,Biochemistry & molecular biology,11,361,1
+2011,LC,Biochemistry & molecular biology,6,429,1
+2012,LC,Biochemistry & molecular biology,14,456,1
+2013,LC,Biochemistry & molecular biology,19,432,1
+2014,LC,Biochemistry & molecular biology,10,459,1
+2015,LC,Biochemistry & molecular biology,14,508,1
+2016,LC,Biochemistry & molecular biology,17,464,1
+2017,LC,Biochemistry & molecular biology,20,431,1
+2018,LC,Biochemistry & molecular biology,12,461,1
+2019,LC,Biochemistry & molecular biology,28,520,1
+2020,LC,Biochemistry & molecular biology,18,432,1
+2021,LC,Biochemistry & molecular biology,11,403,1
+2022,LC,Biochemistry & molecular biology,21,424,1
+2023,LC,Biochemistry & molecular biology,18,426,1
+2024,LC,Biochemistry & molecular biology,18,436,1
+1984,LC,Chemistry,7,357,1
+1985,LC,Chemistry,10,407,1
+1986,LC,Chemistry,7,370,1
+1987,LC,Chemistry,10,406,1
+1988,LC,Chemistry,2,362,1
+1989,LC,Chemistry,5,384,1
+1990,LC,Chemistry,3,382,1
+1991,LC,Chemistry,9,486,1
+1992,LC,Chemistry,11,526,1
+1993,LC,Chemistry,1,410,1
+1994,LC,Chemistry,11,465,1
+1995,LC,Chemistry,2,362,1
+1996,LC,Chemistry,4,354,1
+1997,LC,Chemistry,1,401,1
+1998,LC,Chemistry,5,416,1
+1999,LC,Chemistry,2,379,1
+2000,LC,Chemistry,3,427,1
+2001,LC,Chemistry,6,376,1
+2002,LC,Chemistry,1,376,1
+2003,LC,Chemistry,6,459,1
+2004,LC,Chemistry,1,371,1
+2005,LC,Chemistry,5,377,1
+2006,LC,Chemistry,5,424,1
+2007,LC,Chemistry,7,454,1
+2008,LC,Chemistry,9,464,1
+2009,LC,Chemistry,7,413,1
+2010,LC,Chemistry,3,361,1
+2011,LC,Chemistry,5,429,1
+2012,LC,Chemistry,5,456,1
+2013,LC,Chemistry,3,432,1
+2014,LC,Chemistry,5,459,1
+2015,LC,Chemistry,11,508,1
+2016,LC,Chemistry,8,464,1
+2017,LC,Chemistry,7,431,1
+2018,LC,Chemistry,16,461,1
+2019,LC,Chemistry,18,520,1
+2020,LC,Chemistry,12,432,1
+2021,LC,Chemistry,7,403,1
+2022,LC,Chemistry,8,424,1
+2023,LC,Chemistry,3,426,1
+2024,LC,Chemistry,7,436,1
+1984,LC,Physics,2,357,1
+1985,LC,Physics,7,407,1
+1986,LC,Physics,4,370,1
+1987,LC,Physics,0,406,1
+1988,LC,Physics,3,362,1
+1989,LC,Physics,6,384,1
+1990,LC,Physics,0,382,1
+1991,LC,Physics,5,486,1
+1992,LC,Physics,8,526,1
+1993,LC,Physics,4,410,1
+1994,LC,Physics,6,465,1
+1995,LC,Physics,3,362,1
+1996,LC,Physics,4,354,1
+1997,LC,Physics,1,401,1
+1998,LC,Physics,5,416,1
+1999,LC,Physics,2,379,1
+2000,LC,Physics,7,427,1
+2001,LC,Physics,10,376,1
+2002,LC,Physics,3,376,1
+2003,LC,Physics,6,459,1
+2004,LC,Physics,10,371,1
+2005,LC,Physics,7,377,1
+2006,LC,Physics,10,424,1
+2007,LC,Physics,8,454,1
+2008,LC,Physics,8,464,1
+2009,LC,Physics,9,413,1
+2010,LC,Physics,8,361,1
+2011,LC,Physics,6,429,1
+2012,LC,Physics,8,456,1
+2013,LC,Physics,12,432,1
+2014,LC,Physics,12,459,1
+2015,LC,Physics,14,508,1
+2016,LC,Physics,12,464,1
+2017,LC,Physics,9,431,1
+2018,LC,Physics,19,461,1
+2019,LC,Physics,9,520,1
+2020,LC,Physics,7,432,1
+2021,LC,Physics,7,403,1
+2022,LC,Physics,12,424,1
+2023,LC,Physics,4,426,1
+2024,LC,Physics,5,436,1
+1984,LC,"Physical sciences, general/other",7,357,1
+1985,LC,"Physical sciences, general/other",13,407,1
+1986,LC,"Physical sciences, general/other",13,370,1
+1987,LC,"Physical sciences, general/other",7,406,1
+1988,LC,"Physical sciences, general/other",6,362,1
+1989,LC,"Physical sciences, general/other",6,384,1
+1990,LC,"Physical sciences, general/other",2,382,1
+1991,LC,"Physical sciences, general/other",4,486,1
+1992,LC,"Physical sciences, general/other",4,526,1
+1993,LC,"Physical sciences, general/other",7,410,1
+1994,LC,"Physical sciences, general/other",2,465,1
+1995,LC,"Physical sciences, general/other",7,362,1
+1996,LC,"Physical sciences, general/other",2,354,1
+1997,LC,"Physical sciences, general/other",0,401,0
+1998,LC,"Physical sciences, general/other",0,416,0
+1999,LC,"Physical sciences, general/other",0,379,0
+2000,LC,"Physical sciences, general/other",0,427,0
+2001,LC,"Physical sciences, general/other",0,376,0
+2002,LC,"Physical sciences, general/other",0,376,0
+2003,LC,"Physical sciences, general/other",0,459,0
+2004,LC,"Physical sciences, general/other",0,371,0
+2005,LC,"Physical sciences, general/other",0,377,0
+2006,LC,"Physical sciences, general/other",0,424,0
+2007,LC,"Physical sciences, general/other",0,454,0
+2008,LC,"Physical sciences, general/other",0,464,0
+2009,LC,"Physical sciences, general/other",0,413,0
+2010,LC,"Physical sciences, general/other",0,361,0
+2011,LC,"Physical sciences, general/other",0,429,0
+2012,LC,"Physical sciences, general/other",0,456,0
+2013,LC,"Physical sciences, general/other",0,432,0
+2014,LC,"Physical sciences, general/other",0,459,0
+2015,LC,"Physical sciences, general/other",0,508,0
+2016,LC,"Physical sciences, general/other",0,464,0
+2017,LC,"Physical sciences, general/other",0,431,0
+2018,LC,"Physical sciences, general/other",0,461,0
+2019,LC,"Physical sciences, general/other",0,520,0
+2020,LC,"Physical sciences, general/other",0,432,0
+2021,LC,"Physical sciences, general/other",0,403,0
+2022,LC,"Physical sciences, general/other",0,424,0
+2023,LC,"Physical sciences, general/other",0,426,0
+2024,LC,"Physical sciences, general/other",0,436,0
+1984,LC,Mathematics,4,357,1
+1985,LC,Mathematics,6,407,1
+1986,LC,Mathematics,8,370,1
+1987,LC,Mathematics,13,406,1
+1988,LC,Mathematics,9,362,1
+1989,LC,Mathematics,10,384,1
+1990,LC,Mathematics,8,382,1
+1991,LC,Mathematics,10,486,1
+1992,LC,Mathematics,15,526,1
+1993,LC,Mathematics,6,410,1
+1994,LC,Mathematics,9,465,1
+1995,LC,Mathematics,3,362,1
+1996,LC,Mathematics,6,354,1
+1997,LC,Mathematics,21,401,1
+1998,LC,Mathematics,8,416,1
+1999,LC,Mathematics,20,379,1
+2000,LC,Mathematics,2,427,1
+2001,LC,Mathematics,2,376,1
+2002,LC,Mathematics,4,376,1
+2003,LC,Mathematics,4,459,1
+2004,LC,Mathematics,3,371,1
+2005,LC,Mathematics,7,377,1
+2006,LC,Mathematics,6,424,1
+2007,LC,Mathematics,13,454,1
+2008,LC,Mathematics,7,464,1
+2009,LC,Mathematics,3,413,1
+2010,LC,Mathematics,7,361,1
+2011,LC,Mathematics,5,429,1
+2012,LC,Mathematics,13,456,1
+2013,LC,Mathematics,15,432,1
+2014,LC,Mathematics,17,459,1
+2015,LC,Mathematics,22,508,1
+2016,LC,Mathematics,7,464,1
+2017,LC,Mathematics,21,431,1
+2018,LC,Mathematics,13,461,1
+2019,LC,Mathematics,14,520,1
+2020,LC,Mathematics,13,432,1
+2021,LC,Mathematics,15,403,1
+2022,LC,Mathematics,16,424,1
+2023,LC,Mathematics,7,426,1
+2024,LC,Mathematics,9,436,1
+1984,LC,Computer science,0,357,0
+1985,LC,Computer science,0,407,0
+1986,LC,Computer science,1,370,1
+1987,LC,Computer science,0,406,1
+1988,LC,Computer science,1,362,1
+1989,LC,Computer science,2,384,1
+1990,LC,Computer science,0,382,1
+1991,LC,Computer science,3,486,1
+1992,LC,Computer science,3,526,1
+1993,LC,Computer science,3,410,1
+1994,LC,Computer science,4,465,1
+1995,LC,Computer science,4,362,1
+1996,LC,Computer science,0,354,1
+1997,LC,Computer science,0,401,1
+1998,LC,Computer science,0,416,1
+1999,LC,Computer science,0,379,1
+2000,LC,Computer science,9,427,1
+2001,LC,Computer science,12,376,1
+2002,LC,Computer science,8,376,1
+2003,LC,Computer science,11,459,1
+2004,LC,Computer science,11,371,1
+2005,LC,Computer science,13,377,1
+2006,LC,Computer science,2,424,1
+2007,LC,Computer science,7,454,1
+2008,LC,Computer science,6,464,1
+2009,LC,Computer science,8,413,1
+2010,LC,Computer science,5,361,1
+2011,LC,Computer science,12,429,1
+2012,LC,Computer science,12,456,1
+2013,LC,Computer science,4,432,1
+2014,LC,Computer science,2,459,1
+2015,LC,Computer science,8,508,1
+2016,LC,Computer science,10,464,1
+2017,LC,Computer science,7,431,1
+2018,LC,Computer science,10,461,1
+2019,LC,Computer science,12,520,1
+2020,LC,Computer science,10,432,1
+2021,LC,Computer science,8,403,1
+2022,LC,Computer science,4,424,1
+2023,LC,Computer science,14,426,1
+2024,LC,Computer science,20,436,1
+1984,LC,Computer science & mathematics,0,357,0
+1985,LC,Computer science & mathematics,0,407,0
+1986,LC,Computer science & mathematics,0,370,0
+1987,LC,Computer science & mathematics,0,406,0
+1988,LC,Computer science & mathematics,0,362,0
+1989,LC,Computer science & mathematics,0,384,0
+1990,LC,Computer science & mathematics,0,382,0
+1991,LC,Computer science & mathematics,0,486,0
+1992,LC,Computer science & mathematics,0,526,0
+1993,LC,Computer science & mathematics,0,410,0
+1994,LC,Computer science & mathematics,0,465,0
+1995,LC,Computer science & mathematics,0,362,0
+1996,LC,Computer science & mathematics,0,354,0
+1997,LC,Computer science & mathematics,0,401,0
+1998,LC,Computer science & mathematics,0,416,0
+1999,LC,Computer science & mathematics,0,379,0
+2000,LC,Computer science & mathematics,0,427,0
+2001,LC,Computer science & mathematics,0,376,0
+2002,LC,Computer science & mathematics,0,376,0
+2003,LC,Computer science & mathematics,0,459,0
+2004,LC,Computer science & mathematics,0,371,0
+2005,LC,Computer science & mathematics,0,377,0
+2006,LC,Computer science & mathematics,0,424,0
+2007,LC,Computer science & mathematics,0,454,0
+2008,LC,Computer science & mathematics,0,464,0
+2009,LC,Computer science & mathematics,0,413,0
+2010,LC,Computer science & mathematics,0,361,0
+2011,LC,Computer science & mathematics,0,429,0
+2012,LC,Computer science & mathematics,0,456,0
+2013,LC,Computer science & mathematics,7,432,1
+2014,LC,Computer science & mathematics,11,459,1
+2015,LC,Computer science & mathematics,8,508,1
+2016,LC,Computer science & mathematics,5,464,1
+2017,LC,Computer science & mathematics,10,431,1
+2018,LC,Computer science & mathematics,13,461,1
+2019,LC,Computer science & mathematics,11,520,1
+2020,LC,Computer science & mathematics,19,432,1
+2021,LC,Computer science & mathematics,6,403,1
+2022,LC,Computer science & mathematics,9,424,1
+2023,LC,Computer science & mathematics,6,426,1
+2024,LC,Computer science & mathematics,7,436,1
+1984,LC,Environmental studies,0,357,0
+1985,LC,Environmental studies,0,407,0
+1986,LC,Environmental studies,0,370,0
+1987,LC,Environmental studies,0,406,0
+1988,LC,Environmental studies,0,362,0
+1989,LC,Environmental studies,0,384,0
+1990,LC,Environmental studies,0,382,0
+1991,LC,Environmental studies,0,486,0
+1992,LC,Environmental studies,0,526,0
+1993,LC,Environmental studies,0,410,0
+1994,LC,Environmental studies,0,465,0
+1995,LC,Environmental studies,0,362,0
+1996,LC,Environmental studies,0,354,0
+1997,LC,Environmental studies,0,401,0
+1998,LC,Environmental studies,0,416,0
+1999,LC,Environmental studies,9,379,1
+2000,LC,Environmental studies,17,427,1
+2001,LC,Environmental studies,20,376,1
+2002,LC,Environmental studies,16,376,1
+2003,LC,Environmental studies,54,459,1
+2004,LC,Environmental studies,16,371,1
+2005,LC,Environmental studies,15,377,1
+2006,LC,Environmental studies,13,424,1
+2007,LC,Environmental studies,14,454,1
+2008,LC,Environmental studies,15,464,1
+2009,LC,Environmental studies,11,413,1
+2010,LC,Environmental studies,2,361,1
+2011,LC,Environmental studies,18,429,1
+2012,LC,Environmental studies,13,456,1
+2013,LC,Environmental studies,18,432,1
+2014,LC,Environmental studies,17,459,1
+2015,LC,Environmental studies,14,508,1
+2016,LC,Environmental studies,13,464,1
+2017,LC,Environmental studies,17,431,1
+2018,LC,Environmental studies,16,461,1
+2019,LC,Environmental studies,15,520,1
+2020,LC,Environmental studies,15,432,1
+2021,LC,Environmental studies,15,403,1
+2022,LC,Environmental studies,27,424,1
+2023,LC,Environmental studies,25,426,1
+2024,LC,Environmental studies,24,436,1
+1984,LC,East Asian studies,0,357,0
+1985,LC,East Asian studies,0,407,0
+1986,LC,East Asian studies,0,370,0
+1987,LC,East Asian studies,0,406,0
+1988,LC,East Asian studies,0,362,0
+1989,LC,East Asian studies,0,384,0
+1990,LC,East Asian studies,0,382,0
+1991,LC,East Asian studies,0,486,0
+1992,LC,East Asian studies,0,526,0
+1993,LC,East Asian studies,0,410,0
+1994,LC,East Asian studies,0,465,0
+1995,LC,East Asian studies,3,362,1
+1996,LC,East Asian studies,2,354,1
+1997,LC,East Asian studies,18,401,1
+1998,LC,East Asian studies,9,416,1
+1999,LC,East Asian studies,8,379,1
+2000,LC,East Asian studies,3,427,1
+2001,LC,East Asian studies,5,376,1
+2002,LC,East Asian studies,7,376,1
+2003,LC,East Asian studies,10,459,1
+2004,LC,East Asian studies,8,371,1
+2005,LC,East Asian studies,6,377,1
+2006,LC,East Asian studies,8,424,1
+2007,LC,East Asian studies,8,454,1
+2008,LC,East Asian studies,5,464,1
+2009,LC,East Asian studies,9,413,1
+2010,LC,East Asian studies,5,361,1
+2011,LC,East Asian studies,7,429,1
+2012,LC,East Asian studies,4,456,1
+2013,LC,East Asian studies,8,432,1
+2014,LC,East Asian studies,4,459,1
+2015,LC,East Asian studies,5,508,1
+2016,LC,East Asian studies,2,464,1
+2017,LC,East Asian studies,6,431,1
+2018,LC,East Asian studies,2,461,1
+2019,LC,East Asian studies,2,520,1
+2020,LC,East Asian studies,3,432,1
+2021,LC,East Asian studies,1,403,1
+2022,LC,East Asian studies,2,424,1
+2023,LC,East Asian studies,1,426,1
+2024,LC,East Asian studies,1,436,1
+1984,LC,English,32,357,1
+1985,LC,English,32,407,1
+1986,LC,English,24,370,1
+1987,LC,English,28,406,1
+1988,LC,English,25,362,1
+1989,LC,English,42,384,1
+1990,LC,English,44,382,1
+1991,LC,English,53,486,1
+1992,LC,English,52,526,1
+1993,LC,English,41,410,1
+1994,LC,English,57,465,1
+1995,LC,English,36,362,1
+1996,LC,English,36,354,1
+1997,LC,English,39,401,1
+1998,LC,English,43,416,1
+1999,LC,English,39,379,1
+2000,LC,English,39,427,1
+2001,LC,English,24,376,1
+2002,LC,English,42,376,1
+2003,LC,English,36,459,1
+2004,LC,English,28,371,1
+2005,LC,English,24,377,1
+2006,LC,English,23,424,1
+2007,LC,English,37,454,1
+2008,LC,English,36,464,1
+2009,LC,English,31,413,1
+2010,LC,English,31,361,1
+2011,LC,English,35,429,1
+2012,LC,English,31,456,1
+2013,LC,English,34,432,1
+2014,LC,English,34,459,1
+2015,LC,English,34,508,1
+2016,LC,English,24,464,1
+2017,LC,English,28,431,1
+2018,LC,English,34,461,1
+2019,LC,English,45,520,1
+2020,LC,English,25,432,1
+2021,LC,English,25,403,1
+2022,LC,English,22,424,1
+2023,LC,English,29,426,1
+2024,LC,English,28,436,1
+1984,LC,World languages (general),13,357,1
+1985,LC,World languages (general),7,407,1
+1986,LC,World languages (general),13,370,1
+1987,LC,World languages (general),5,406,1
+1988,LC,World languages (general),1,362,1
+1989,LC,World languages (general),6,384,1
+1990,LC,World languages (general),11,382,1
+1991,LC,World languages (general),9,486,1
+1992,LC,World languages (general),4,526,1
+1993,LC,World languages (general),6,410,1
+1994,LC,World languages (general),7,465,1
+1995,LC,World languages (general),7,362,1
+1996,LC,World languages (general),9,354,1
+1997,LC,World languages (general),9,401,1
+1998,LC,World languages (general),5,416,1
+1999,LC,World languages (general),10,379,1
+2000,LC,World languages (general),7,427,1
+2001,LC,World languages (general),4,376,1
+2002,LC,World languages (general),10,376,1
+2003,LC,World languages (general),10,459,1
+2004,LC,World languages (general),10,371,1
+2005,LC,World languages (general),16,377,1
+2006,LC,World languages (general),13,424,1
+2007,LC,World languages (general),7,454,1
+2008,LC,World languages (general),11,464,1
+2009,LC,World languages (general),9,413,1
+2010,LC,World languages (general),13,361,1
+2011,LC,World languages (general),11,429,1
+2012,LC,World languages (general),6,456,1
+2013,LC,World languages (general),5,432,1
+2014,LC,World languages (general),6,459,1
+2015,LC,World languages (general),17,508,1
+2016,LC,World languages (general),11,464,1
+2017,LC,World languages (general),12,431,1
+2018,LC,World languages (general),8,461,1
+2019,LC,World languages (general),8,520,1
+2020,LC,World languages (general),3,432,1
+2021,LC,World languages (general),7,403,1
+2022,LC,World languages (general),6,424,1
+2023,LC,World languages (general),5,426,1
+2024,LC,World languages (general),6,436,1
+1984,LC,French,2,357,1
+1985,LC,French,1,407,1
+1986,LC,French,2,370,1
+1987,LC,French,5,406,1
+1988,LC,French,6,362,1
+1989,LC,French,5,384,1
+1990,LC,French,3,382,1
+1991,LC,French,4,486,1
+1992,LC,French,4,526,1
+1993,LC,French,7,410,1
+1994,LC,French,6,465,1
+1995,LC,French,0,362,1
+1996,LC,French,5,354,1
+1997,LC,French,7,401,1
+1998,LC,French,5,416,1
+1999,LC,French,4,379,1
+2000,LC,French,7,427,1
+2001,LC,French,4,376,1
+2002,LC,French,10,376,1
+2003,LC,French,3,459,1
+2004,LC,French,4,371,1
+2005,LC,French,5,377,1
+2006,LC,French,3,424,1
+2007,LC,French,4,454,1
+2008,LC,French,10,464,1
+2009,LC,French,4,413,1
+2010,LC,French,3,361,1
+2011,LC,French,6,429,1
+2012,LC,French,8,456,1
+2013,LC,French,2,432,1
+2014,LC,French,7,459,1
+2015,LC,French,7,508,1
+2016,LC,French,3,464,1
+2017,LC,French,2,431,1
+2018,LC,French,8,461,1
+2019,LC,French,4,520,1
+2020,LC,French,1,432,1
+2021,LC,French,0,403,1
+2022,LC,French,2,424,1
+2023,LC,French,2,426,1
+2024,LC,French,1,436,1
+1984,LC,German,4,357,1
+1985,LC,German,6,407,1
+1986,LC,German,2,370,1
+1987,LC,German,7,406,1
+1988,LC,German,12,362,1
+1989,LC,German,5,384,1
+1990,LC,German,7,382,1
+1991,LC,German,3,486,1
+1992,LC,German,4,526,1
+1993,LC,German,6,410,1
+1994,LC,German,11,465,1
+1995,LC,German,4,362,1
+1996,LC,German,6,354,1
+1997,LC,German,10,401,1
+1998,LC,German,2,416,1
+1999,LC,German,14,379,1
+2000,LC,German,12,427,1
+2001,LC,German,2,376,1
+2002,LC,German,8,376,1
+2003,LC,German,5,459,1
+2004,LC,German,3,371,1
+2005,LC,German,3,377,1
+2006,LC,German,7,424,1
+2007,LC,German,4,454,1
+2008,LC,German,3,464,1
+2009,LC,German,6,413,1
+2010,LC,German,3,361,1
+2011,LC,German,0,429,1
+2012,LC,German,3,456,1
+2013,LC,German,3,432,1
+2014,LC,German,4,459,1
+2015,LC,German,5,508,1
+2016,LC,German,3,464,1
+2017,LC,German,3,431,1
+2018,LC,German,2,461,1
+2019,LC,German,4,520,1
+2020,LC,German,3,432,1
+2021,LC,German,3,403,1
+2022,LC,German,2,424,1
+2023,LC,German,3,426,1
+2024,LC,German,2,436,1
+1984,LC,Hispanic studies (Spanish),2,357,1
+1985,LC,Hispanic studies (Spanish),1,407,1
+1986,LC,Hispanic studies (Spanish),1,370,1
+1987,LC,Hispanic studies (Spanish),9,406,1
+1988,LC,Hispanic studies (Spanish),8,362,1
+1989,LC,Hispanic studies (Spanish),1,384,1
+1990,LC,Hispanic studies (Spanish),10,382,1
+1991,LC,Hispanic studies (Spanish),7,486,1
+1992,LC,Hispanic studies (Spanish),9,526,1
+1993,LC,Hispanic studies (Spanish),6,410,1
+1994,LC,Hispanic studies (Spanish),5,465,1
+1995,LC,Hispanic studies (Spanish),7,362,1
+1996,LC,Hispanic studies (Spanish),10,354,1
+1997,LC,Hispanic studies (Spanish),7,401,1
+1998,LC,Hispanic studies (Spanish),14,416,1
+1999,LC,Hispanic studies (Spanish),10,379,1
+2000,LC,Hispanic studies (Spanish),19,427,1
+2001,LC,Hispanic studies (Spanish),8,376,1
+2002,LC,Hispanic studies (Spanish),15,376,1
+2003,LC,Hispanic studies (Spanish),15,459,1
+2004,LC,Hispanic studies (Spanish),9,371,1
+2005,LC,Hispanic studies (Spanish),10,377,1
+2006,LC,Hispanic studies (Spanish),8,424,1
+2007,LC,Hispanic studies (Spanish),14,454,1
+2008,LC,Hispanic studies (Spanish),10,464,1
+2009,LC,Hispanic studies (Spanish),18,413,1
+2010,LC,Hispanic studies (Spanish),11,361,1
+2011,LC,Hispanic studies (Spanish),10,429,1
+2012,LC,Hispanic studies (Spanish),13,456,1
+2013,LC,Hispanic studies (Spanish),6,432,1
+2014,LC,Hispanic studies (Spanish),10,459,1
+2015,LC,Hispanic studies (Spanish),6,508,1
+2016,LC,Hispanic studies (Spanish),10,464,1
+2017,LC,Hispanic studies (Spanish),6,431,1
+2018,LC,Hispanic studies (Spanish),7,461,1
+2019,LC,Hispanic studies (Spanish),9,520,1
+2020,LC,Hispanic studies (Spanish),6,432,1
+2021,LC,Hispanic studies (Spanish),11,403,1
+2022,LC,Hispanic studies (Spanish),6,424,1
+2023,LC,Hispanic studies (Spanish),7,426,1
+2024,LC,Hispanic studies (Spanish),6,436,1
+1984,LC,Classics,0,357,0
+1985,LC,Classics,0,407,0
+1986,LC,Classics,0,370,0
+1987,LC,Classics,0,406,0
+1988,LC,Classics,0,362,0
+1989,LC,Classics,0,384,0
+1990,LC,Classics,0,382,0
+1991,LC,Classics,0,486,0
+1992,LC,Classics,0,526,0
+1993,LC,Classics,0,410,0
+1994,LC,Classics,0,465,0
+1995,LC,Classics,0,362,0
+1996,LC,Classics,0,354,0
+1997,LC,Classics,0,401,0
+1998,LC,Classics,0,416,0
+1999,LC,Classics,0,379,0
+2000,LC,Classics,0,427,0
+2001,LC,Classics,0,376,0
+2002,LC,Classics,0,376,0
+2003,LC,Classics,0,459,0
+2004,LC,Classics,0,371,0
+2005,LC,Classics,0,377,0
+2006,LC,Classics,0,424,0
+2007,LC,Classics,0,454,0
+2008,LC,Classics,0,464,0
+2009,LC,Classics,0,413,0
+2010,LC,Classics,0,361,0
+2011,LC,Classics,0,429,0
+2012,LC,Classics,0,456,0
+2013,LC,Classics,1,432,1
+2014,LC,Classics,1,459,1
+2015,LC,Classics,4,508,1
+2016,LC,Classics,2,464,1
+2017,LC,Classics,2,431,1
+2018,LC,Classics,3,461,1
+2019,LC,Classics,3,520,1
+2020,LC,Classics,2,432,1
+2021,LC,Classics,1,403,1
+2022,LC,Classics,3,424,1
+2023,LC,Classics,1,426,1
+2024,LC,Classics,4,436,1
+1984,LC,Liberal arts & student-designed,7,357,1
+1985,LC,Liberal arts & student-designed,7,407,1
+1986,LC,Liberal arts & student-designed,12,370,1
+1987,LC,Liberal arts & student-designed,7,406,1
+1988,LC,Liberal arts & student-designed,6,362,1
+1989,LC,Liberal arts & student-designed,9,384,1
+1990,LC,Liberal arts & student-designed,9,382,1
+1991,LC,Liberal arts & student-designed,11,486,1
+1992,LC,Liberal arts & student-designed,23,526,1
+1993,LC,Liberal arts & student-designed,7,410,1
+1994,LC,Liberal arts & student-designed,8,465,1
+1995,LC,Liberal arts & student-designed,3,362,1
+1996,LC,Liberal arts & student-designed,2,354,1
+1997,LC,Liberal arts & student-designed,10,401,1
+1998,LC,Liberal arts & student-designed,7,416,1
+1999,LC,Liberal arts & student-designed,1,379,1
+2000,LC,Liberal arts & student-designed,7,427,1
+2001,LC,Liberal arts & student-designed,1,376,1
+2002,LC,Liberal arts & student-designed,0,376,1
+2003,LC,Liberal arts & student-designed,0,459,1
+2004,LC,Liberal arts & student-designed,1,371,1
+2005,LC,Liberal arts & student-designed,0,377,1
+2006,LC,Liberal arts & student-designed,0,424,1
+2007,LC,Liberal arts & student-designed,4,454,1
+2008,LC,Liberal arts & student-designed,2,464,1
+2009,LC,Liberal arts & student-designed,1,413,1
+2010,LC,Liberal arts & student-designed,1,361,1
+2011,LC,Liberal arts & student-designed,2,429,1
+2012,LC,Liberal arts & student-designed,2,456,1
+2013,LC,Liberal arts & student-designed,0,432,1
+2014,LC,Liberal arts & student-designed,0,459,1
+2015,LC,Liberal arts & student-designed,1,508,1
+2016,LC,Liberal arts & student-designed,2,464,1
+2017,LC,Liberal arts & student-designed,1,431,1
+2018,LC,Liberal arts & student-designed,2,461,1
+2019,LC,Liberal arts & student-designed,0,520,0
+2020,LC,Liberal arts & student-designed,0,432,0
+2021,LC,Liberal arts & student-designed,0,403,0
+2022,LC,Liberal arts & student-designed,0,424,0
+2023,LC,Liberal arts & student-designed,0,426,0
+2024,LC,Liberal arts & student-designed,0,436,0
+1984,LC,Philosophy,1,357,1
+1985,LC,Philosophy,6,407,1
+1986,LC,Philosophy,4,370,1
+1987,LC,Philosophy,4,406,1
+1988,LC,Philosophy,5,362,1
+1989,LC,Philosophy,1,384,1
+1990,LC,Philosophy,0,382,1
+1991,LC,Philosophy,9,486,1
+1992,LC,Philosophy,15,526,1
+1993,LC,Philosophy,6,410,1
+1994,LC,Philosophy,8,465,1
+1995,LC,Philosophy,6,362,1
+1996,LC,Philosophy,5,354,1
+1997,LC,Philosophy,9,401,1
+1998,LC,Philosophy,9,416,1
+1999,LC,Philosophy,7,379,1
+2000,LC,Philosophy,3,427,1
+2001,LC,Philosophy,6,376,1
+2002,LC,Philosophy,6,376,1
+2003,LC,Philosophy,8,459,1
+2004,LC,Philosophy,7,371,1
+2005,LC,Philosophy,5,377,1
+2006,LC,Philosophy,12,424,1
+2007,LC,Philosophy,7,454,1
+2008,LC,Philosophy,9,464,1
+2009,LC,Philosophy,6,413,1
+2010,LC,Philosophy,9,361,1
+2011,LC,Philosophy,7,429,1
+2012,LC,Philosophy,10,456,1
+2013,LC,Philosophy,13,432,1
+2014,LC,Philosophy,10,459,1
+2015,LC,Philosophy,12,508,1
+2016,LC,Philosophy,10,464,1
+2017,LC,Philosophy,11,431,1
+2018,LC,Philosophy,3,461,1
+2019,LC,Philosophy,10,520,1
+2020,LC,Philosophy,5,432,1
+2021,LC,Philosophy,2,403,1
+2022,LC,Philosophy,10,424,1
+2023,LC,Philosophy,9,426,1
+2024,LC,Philosophy,8,436,1
+1984,LC,Religious studies,1,357,1
+1985,LC,Religious studies,5,407,1
+1986,LC,Religious studies,10,370,1
+1987,LC,Religious studies,2,406,1
+1988,LC,Religious studies,7,362,1
+1989,LC,Religious studies,5,384,1
+1990,LC,Religious studies,7,382,1
+1991,LC,Religious studies,8,486,1
+1992,LC,Religious studies,7,526,1
+1993,LC,Religious studies,2,410,1
+1994,LC,Religious studies,9,465,1
+1995,LC,Religious studies,5,362,1
+1996,LC,Religious studies,8,354,1
+1997,LC,Religious studies,12,401,1
+1998,LC,Religious studies,6,416,1
+1999,LC,Religious studies,6,379,1
+2000,LC,Religious studies,11,427,1
+2001,LC,Religious studies,6,376,1
+2002,LC,Religious studies,9,376,1
+2003,LC,Religious studies,7,459,1
+2004,LC,Religious studies,9,371,1
+2005,LC,Religious studies,8,377,1
+2006,LC,Religious studies,12,424,1
+2007,LC,Religious studies,14,454,1
+2008,LC,Religious studies,12,464,1
+2009,LC,Religious studies,6,413,1
+2010,LC,Religious studies,5,361,1
+2011,LC,Religious studies,4,429,1
+2012,LC,Religious studies,6,456,1
+2013,LC,Religious studies,6,432,1
+2014,LC,Religious studies,9,459,1
+2015,LC,Religious studies,6,508,1
+2016,LC,Religious studies,2,464,1
+2017,LC,Religious studies,3,431,1
+2018,LC,Religious studies,1,461,1
+2019,LC,Religious studies,7,520,1
+2020,LC,Religious studies,5,432,1
+2021,LC,Religious studies,4,403,1
+2022,LC,Religious studies,3,424,1
+2023,LC,Religious studies,8,426,1
+2024,LC,Religious studies,2,436,1
+1984,LC,Psychology,26,357,1
+1985,LC,Psychology,29,407,1
+1986,LC,Psychology,29,370,1
+1987,LC,Psychology,43,406,1
+1988,LC,Psychology,30,362,1
+1989,LC,Psychology,42,384,1
+1990,LC,Psychology,34,382,1
+1991,LC,Psychology,46,486,1
+1992,LC,Psychology,59,526,1
+1993,LC,Psychology,40,410,1
+1994,LC,Psychology,36,465,1
+1995,LC,Psychology,42,362,1
+1996,LC,Psychology,43,354,1
+1997,LC,Psychology,38,401,1
+1998,LC,Psychology,44,416,1
+1999,LC,Psychology,31,379,1
+2000,LC,Psychology,54,427,1
+2001,LC,Psychology,38,376,1
+2002,LC,Psychology,39,376,1
+2003,LC,Psychology,48,459,1
+2004,LC,Psychology,48,371,1
+2005,LC,Psychology,41,377,1
+2006,LC,Psychology,62,424,1
+2007,LC,Psychology,58,454,1
+2008,LC,Psychology,65,464,1
+2009,LC,Psychology,62,413,1
+2010,LC,Psychology,60,361,1
+2011,LC,Psychology,57,429,1
+2012,LC,Psychology,76,456,1
+2013,LC,Psychology,62,432,1
+2014,LC,Psychology,85,459,1
+2015,LC,Psychology,79,508,1
+2016,LC,Psychology,64,464,1
+2017,LC,Psychology,57,431,1
+2018,LC,Psychology,62,461,1
+2019,LC,Psychology,73,520,1
+2020,LC,Psychology,66,432,1
+2021,LC,Psychology,69,403,1
+2022,LC,Psychology,64,424,1
+2023,LC,Psychology,63,426,1
+2024,LC,Psychology,82,436,1
+1984,LC,Economics,14,357,1
+1985,LC,Economics,9,407,1
+1986,LC,Economics,13,370,1
+1987,LC,Economics,9,406,1
+1988,LC,Economics,8,362,1
+1989,LC,Economics,7,384,1
+1990,LC,Economics,7,382,1
+1991,LC,Economics,9,486,1
+1992,LC,Economics,7,526,1
+1993,LC,Economics,11,410,1
+1994,LC,Economics,9,465,1
+1995,LC,Economics,10,362,1
+1996,LC,Economics,10,354,1
+1997,LC,Economics,7,401,1
+1998,LC,Economics,11,416,1
+1999,LC,Economics,6,379,1
+2000,LC,Economics,11,427,1
+2001,LC,Economics,4,376,1
+2002,LC,Economics,7,376,1
+2003,LC,Economics,5,459,1
+2004,LC,Economics,7,371,1
+2005,LC,Economics,17,377,1
+2006,LC,Economics,12,424,1
+2007,LC,Economics,24,454,1
+2008,LC,Economics,24,464,1
+2009,LC,Economics,27,413,1
+2010,LC,Economics,20,361,1
+2011,LC,Economics,21,429,1
+2012,LC,Economics,18,456,1
+2013,LC,Economics,22,432,1
+2014,LC,Economics,24,459,1
+2015,LC,Economics,25,508,1
+2016,LC,Economics,24,464,1
+2017,LC,Economics,22,431,1
+2018,LC,Economics,14,461,1
+2019,LC,Economics,26,520,1
+2020,LC,Economics,18,432,1
+2021,LC,Economics,25,403,1
+2022,LC,Economics,13,424,1
+2023,LC,Economics,20,426,1
+2024,LC,Economics,12,436,1
+1984,LC,History,18,357,1
+1985,LC,History,30,407,1
+1986,LC,History,28,370,1
+1987,LC,History,24,406,1
+1988,LC,History,22,362,1
+1989,LC,History,29,384,1
+1990,LC,History,31,382,1
+1991,LC,History,31,486,1
+1992,LC,History,30,526,1
+1993,LC,History,31,410,1
+1994,LC,History,30,465,1
+1995,LC,History,29,362,1
+1996,LC,History,22,354,1
+1997,LC,History,23,401,1
+1998,LC,History,28,416,1
+1999,LC,History,17,379,1
+2000,LC,History,23,427,1
+2001,LC,History,23,376,1
+2002,LC,History,15,376,1
+2003,LC,History,14,459,1
+2004,LC,History,16,371,1
+2005,LC,History,28,377,1
+2006,LC,History,29,424,1
+2007,LC,History,28,454,1
+2008,LC,History,32,464,1
+2009,LC,History,16,413,1
+2010,LC,History,17,361,1
+2011,LC,History,20,429,1
+2012,LC,History,22,456,1
+2013,LC,History,11,432,1
+2014,LC,History,21,459,1
+2015,LC,History,28,508,1
+2016,LC,History,24,464,1
+2017,LC,History,15,431,1
+2018,LC,History,20,461,1
+2019,LC,History,24,520,1
+2020,LC,History,7,432,1
+2021,LC,History,22,403,1
+2022,LC,History,16,424,1
+2023,LC,History,20,426,1
+2024,LC,History,17,436,1
+1984,LC,International affairs,21,357,1
+1985,LC,International affairs,26,407,1
+1986,LC,International affairs,29,370,1
+1987,LC,International affairs,39,406,1
+1988,LC,International affairs,37,362,1
+1989,LC,International affairs,35,384,1
+1990,LC,International affairs,33,382,1
+1991,LC,International affairs,50,486,1
+1992,LC,International affairs,50,526,1
+1993,LC,International affairs,53,410,1
+1994,LC,International affairs,37,465,1
+1995,LC,International affairs,24,362,1
+1996,LC,International affairs,32,354,1
+1997,LC,International affairs,36,401,1
+1998,LC,International affairs,34,416,1
+1999,LC,International affairs,22,379,1
+2000,LC,International affairs,32,427,1
+2001,LC,International affairs,33,376,1
+2002,LC,International affairs,31,376,1
+2003,LC,International affairs,39,459,1
+2004,LC,International affairs,35,371,1
+2005,LC,International affairs,32,377,1
+2006,LC,International affairs,52,424,1
+2007,LC,International affairs,47,454,1
+2008,LC,International affairs,46,464,1
+2009,LC,International affairs,36,413,1
+2010,LC,International affairs,48,361,1
+2011,LC,International affairs,44,429,1
+2012,LC,International affairs,39,456,1
+2013,LC,International affairs,38,432,1
+2014,LC,International affairs,36,459,1
+2015,LC,International affairs,44,508,1
+2016,LC,International affairs,35,464,1
+2017,LC,International affairs,33,431,1
+2018,LC,International affairs,33,461,1
+2019,LC,International affairs,37,520,1
+2020,LC,International affairs,38,432,1
+2021,LC,International affairs,26,403,1
+2022,LC,International affairs,36,424,1
+2023,LC,International affairs,37,426,1
+2024,LC,International affairs,30,436,1
+1984,LC,Political science,18,357,1
+1985,LC,Political science,15,407,1
+1986,LC,Political science,14,370,1
+1987,LC,Political science,18,406,1
+1988,LC,Political science,7,362,1
+1989,LC,Political science,15,384,1
+1990,LC,Political science,10,382,1
+1991,LC,Political science,25,486,1
+1992,LC,Political science,25,526,1
+1993,LC,Political science,10,410,1
+1994,LC,Political science,23,465,1
+1995,LC,Political science,19,362,1
+1996,LC,Political science,13,354,1
+1997,LC,Political science,14,401,1
+1998,LC,Political science,17,416,1
+1999,LC,Political science,7,379,1
+2000,LC,Political science,14,427,1
+2001,LC,Political science,19,376,1
+2002,LC,Political science,14,376,1
+2003,LC,Political science,11,459,1
+2004,LC,Political science,19,371,1
+2005,LC,Political science,7,377,1
+2006,LC,Political science,15,424,1
+2007,LC,Political science,16,454,1
+2008,LC,Political science,17,464,1
+2009,LC,Political science,14,413,1
+2010,LC,Political science,10,361,1
+2011,LC,Political science,14,429,1
+2012,LC,Political science,13,456,1
+2013,LC,Political science,9,432,1
+2014,LC,Political science,12,459,1
+2015,LC,Political science,14,508,1
+2016,LC,Political science,15,464,1
+2017,LC,Political science,10,431,1
+2018,LC,Political science,13,461,1
+2019,LC,Political science,16,520,1
+2020,LC,Political science,21,432,1
+2021,LC,Political science,11,403,1
+2022,LC,Political science,13,424,1
+2023,LC,Political science,20,426,1
+2024,LC,Political science,13,436,1
+1984,LC,Sociology & anthropology,14,357,1
+1985,LC,Sociology & anthropology,6,407,1
+1986,LC,Sociology & anthropology,3,370,1
+1987,LC,Sociology & anthropology,9,406,1
+1988,LC,Sociology & anthropology,10,362,1
+1989,LC,Sociology & anthropology,17,384,1
+1990,LC,Sociology & anthropology,21,382,1
+1991,LC,Sociology & anthropology,24,486,1
+1992,LC,Sociology & anthropology,44,526,1
+1993,LC,Sociology & anthropology,33,410,1
+1994,LC,Sociology & anthropology,52,465,1
+1995,LC,Sociology & anthropology,24,362,1
+1996,LC,Sociology & anthropology,38,354,1
+1997,LC,Sociology & anthropology,22,401,1
+1998,LC,Sociology & anthropology,34,416,1
+1999,LC,Sociology & anthropology,32,379,1
+2000,LC,Sociology & anthropology,33,427,1
+2001,LC,Sociology & anthropology,28,376,1
+2002,LC,Sociology & anthropology,25,376,1
+2003,LC,Sociology & anthropology,35,459,1
+2004,LC,Sociology & anthropology,23,371,1
+2005,LC,Sociology & anthropology,18,377,1
+2006,LC,Sociology & anthropology,34,424,1
+2007,LC,Sociology & anthropology,31,454,1
+2008,LC,Sociology & anthropology,41,464,1
+2009,LC,Sociology & anthropology,36,413,1
+2010,LC,Sociology & anthropology,23,361,1
+2011,LC,Sociology & anthropology,41,429,1
+2012,LC,Sociology & anthropology,45,456,1
+2013,LC,Sociology & anthropology,38,432,1
+2014,LC,Sociology & anthropology,30,459,1
+2015,LC,Sociology & anthropology,16,508,1
+2016,LC,Sociology & anthropology,43,464,1
+2017,LC,Sociology & anthropology,39,431,1
+2018,LC,Sociology & anthropology,33,461,1
+2019,LC,Sociology & anthropology,36,520,1
+2020,LC,Sociology & anthropology,42,432,1
+2021,LC,Sociology & anthropology,32,403,1
+2022,LC,Sociology & anthropology,33,424,1
+2023,LC,Sociology & anthropology,31,426,1
+2024,LC,Sociology & anthropology,33,436,1
+1984,LC,Communication / rhetoric & media,25,357,1
+1985,LC,Communication / rhetoric & media,34,407,1
+1986,LC,Communication / rhetoric & media,31,370,1
+1987,LC,Communication / rhetoric & media,30,406,1
+1988,LC,Communication / rhetoric & media,28,362,1
+1989,LC,Communication / rhetoric & media,32,384,1
+1990,LC,Communication / rhetoric & media,30,382,1
+1991,LC,Communication / rhetoric & media,40,486,1
+1992,LC,Communication / rhetoric & media,42,526,1
+1993,LC,Communication / rhetoric & media,29,410,1
+1994,LC,Communication / rhetoric & media,30,465,1
+1995,LC,Communication / rhetoric & media,30,362,1
+1996,LC,Communication / rhetoric & media,11,354,1
+1997,LC,Communication / rhetoric & media,18,401,1
+1998,LC,Communication / rhetoric & media,23,416,1
+1999,LC,Communication / rhetoric & media,20,379,1
+2000,LC,Communication / rhetoric & media,23,427,1
+2001,LC,Communication / rhetoric & media,14,376,1
+2002,LC,Communication / rhetoric & media,21,376,1
+2003,LC,Communication / rhetoric & media,40,459,1
+2004,LC,Communication / rhetoric & media,21,371,1
+2005,LC,Communication / rhetoric & media,27,377,1
+2006,LC,Communication / rhetoric & media,14,424,1
+2007,LC,Communication / rhetoric & media,19,454,1
+2008,LC,Communication / rhetoric & media,22,464,1
+2009,LC,Communication / rhetoric & media,12,413,1
+2010,LC,Communication / rhetoric & media,13,361,1
+2011,LC,Communication / rhetoric & media,25,429,1
+2012,LC,Communication / rhetoric & media,10,456,1
+2013,LC,Communication / rhetoric & media,17,432,1
+2014,LC,Communication / rhetoric & media,23,459,1
+2015,LC,Communication / rhetoric & media,20,508,1
+2016,LC,Communication / rhetoric & media,38,464,1
+2017,LC,Communication / rhetoric & media,26,431,1
+2018,LC,Communication / rhetoric & media,25,461,1
+2019,LC,Communication / rhetoric & media,23,520,1
+2020,LC,Communication / rhetoric & media,26,432,1
+2021,LC,Communication / rhetoric & media,28,403,1
+2022,LC,Communication / rhetoric & media,21,424,1
+2023,LC,Communication / rhetoric & media,20,426,1
+2024,LC,Communication / rhetoric & media,24,436,1
+1984,LC,Theatre,4,357,1
+1985,LC,Theatre,2,407,1
+1986,LC,Theatre,6,370,1
+1987,LC,Theatre,8,406,1
+1988,LC,Theatre,7,362,1
+1989,LC,Theatre,6,384,1
+1990,LC,Theatre,6,382,1
+1991,LC,Theatre,6,486,1
+1992,LC,Theatre,12,526,1
+1993,LC,Theatre,5,410,1
+1994,LC,Theatre,9,465,1
+1995,LC,Theatre,10,362,1
+1996,LC,Theatre,6,354,1
+1997,LC,Theatre,8,401,1
+1998,LC,Theatre,6,416,1
+1999,LC,Theatre,11,379,1
+2000,LC,Theatre,6,427,1
+2001,LC,Theatre,2,376,1
+2002,LC,Theatre,4,376,1
+2003,LC,Theatre,10,459,1
+2004,LC,Theatre,4,371,1
+2005,LC,Theatre,1,377,1
+2006,LC,Theatre,5,424,1
+2007,LC,Theatre,7,454,1
+2008,LC,Theatre,6,464,1
+2009,LC,Theatre,3,413,1
+2010,LC,Theatre,3,361,1
+2011,LC,Theatre,11,429,1
+2012,LC,Theatre,10,456,1
+2013,LC,Theatre,10,432,1
+2014,LC,Theatre,5,459,1
+2015,LC,Theatre,12,508,1
+2016,LC,Theatre,12,464,1
+2017,LC,Theatre,8,431,1
+2018,LC,Theatre,11,461,1
+2019,LC,Theatre,4,520,1
+2020,LC,Theatre,5,432,1
+2021,LC,Theatre,4,403,1
+2022,LC,Theatre,14,424,1
+2023,LC,Theatre,14,426,1
+2024,LC,Theatre,7,436,1
+1984,LC,Art & art history,9,357,1
+1985,LC,Art & art history,8,407,1
+1986,LC,Art & art history,13,370,1
+1987,LC,Art & art history,17,406,1
+1988,LC,Art & art history,19,362,1
+1989,LC,Art & art history,12,384,1
+1990,LC,Art & art history,14,382,1
+1991,LC,Art & art history,22,486,1
+1992,LC,Art & art history,18,526,1
+1993,LC,Art & art history,21,410,1
+1994,LC,Art & art history,10,465,1
+1995,LC,Art & art history,14,362,1
+1996,LC,Art & art history,12,354,1
+1997,LC,Art & art history,21,401,1
+1998,LC,Art & art history,27,416,1
+1999,LC,Art & art history,26,379,1
+2000,LC,Art & art history,15,427,1
+2001,LC,Art & art history,24,376,1
+2002,LC,Art & art history,22,376,1
+2003,LC,Art & art history,28,459,1
+2004,LC,Art & art history,24,371,1
+2005,LC,Art & art history,19,377,1
+2006,LC,Art & art history,31,424,1
+2007,LC,Art & art history,33,454,1
+2008,LC,Art & art history,23,464,1
+2009,LC,Art & art history,29,413,1
+2010,LC,Art & art history,21,361,1
+2011,LC,Art & art history,20,429,1
+2012,LC,Art & art history,26,456,1
+2013,LC,Art & art history,27,432,1
+2014,LC,Art & art history,25,459,1
+2015,LC,Art & art history,21,508,1
+2016,LC,Art & art history,22,464,1
+2017,LC,Art & art history,17,431,1
+2018,LC,Art & art history,16,461,1
+2019,LC,Art & art history,28,520,1
+2020,LC,Art & art history,20,432,1
+2021,LC,Art & art history,22,403,1
+2022,LC,Art & art history,18,424,1
+2023,LC,Art & art history,12,426,1
+2024,LC,Art & art history,20,436,1
+1984,LC,Music,4,357,1
+1985,LC,Music,8,407,1
+1986,LC,Music,3,370,1
+1987,LC,Music,4,406,1
+1988,LC,Music,5,362,1
+1989,LC,Music,3,384,1
+1990,LC,Music,3,382,1
+1991,LC,Music,5,486,1
+1992,LC,Music,6,526,1
+1993,LC,Music,4,410,1
+1994,LC,Music,9,465,1
+1995,LC,Music,9,362,1
+1996,LC,Music,7,354,1
+1997,LC,Music,8,401,1
+1998,LC,Music,6,416,1
+1999,LC,Music,5,379,1
+2000,LC,Music,7,427,1
+2001,LC,Music,12,376,1
+2002,LC,Music,5,376,1
+2003,LC,Music,9,459,1
+2004,LC,Music,6,371,1
+2005,LC,Music,15,377,1
+2006,LC,Music,10,424,1
+2007,LC,Music,9,454,1
+2008,LC,Music,3,464,1
+2009,LC,Music,10,413,1
+2010,LC,Music,12,361,1
+2011,LC,Music,11,429,1
+2012,LC,Music,9,456,1
+2013,LC,Music,12,432,1
+2014,LC,Music,10,459,1
+2015,LC,Music,12,508,1
+2016,LC,Music,7,464,1
+2017,LC,Music,1,431,1
+2018,LC,Music,15,461,1
+2019,LC,Music,9,520,1
+2020,LC,Music,9,432,1
+2021,LC,Music,7,403,1
+2022,LC,Music,3,424,1
+2023,LC,Music,5,426,1
+2024,LC,Music,6,436,1
+1984,LC,Business,66,357,1
+1985,LC,Business,83,407,1
+1986,LC,Business,56,370,1
+1987,LC,Business,62,406,1
+1988,LC,Business,58,362,1
+1989,LC,Business,53,384,1
+1990,LC,Business,36,382,1
+1991,LC,Business,61,486,1
+1992,LC,Business,42,526,1
+1993,LC,Business,42,410,1
+1994,LC,Business,44,465,1
+1995,LC,Business,30,362,1
+1996,LC,Business,17,354,1
+1997,LC,Business,25,401,1
+1998,LC,Business,22,416,1
+1999,LC,Business,20,379,1
+2000,LC,Business,22,427,1
+2001,LC,Business,24,376,1
+2002,LC,Business,17,376,1
+2003,LC,Business,13,459,1
+2004,LC,Business,9,371,1
+2005,LC,Business,4,377,1
+2006,LC,Business,0,424,1
+2007,LC,Business,1,454,1
+2008,LC,Business,0,464,0
+2009,LC,Business,0,413,0
+2010,LC,Business,0,361,0
+2011,LC,Business,0,429,0
+2012,LC,Business,0,456,0
+2013,LC,Business,0,432,0
+2014,LC,Business,0,459,0
+2015,LC,Business,0,508,0
+2016,LC,Business,0,464,0
+2017,LC,Business,0,431,0
+2018,LC,Business,0,461,0
+2019,LC,Business,0,520,0
+2020,LC,Business,0,432,0
+2021,LC,Business,0,403,0
+2022,LC,Business,0,424,0
+2023,LC,Business,0,426,0
+2024,LC,Business,0,436,0
+1984,LC,Education,19,357,1
+1985,LC,Education,26,407,1
+1986,LC,Education,12,370,1
+1987,LC,Education,16,406,1
+1988,LC,Education,20,362,1
+1989,LC,Education,7,384,1
+1990,LC,Education,16,382,1
+1991,LC,Education,7,486,1
+1992,LC,Education,1,526,1
+1993,LC,Education,0,410,1
+1994,LC,Education,0,465,1
+1995,LC,Education,0,362,1
+1996,LC,Education,0,354,1
+1997,LC,Education,0,401,1
+1998,LC,Education,0,416,1
+1999,LC,Education,0,379,1
+2000,LC,Education,0,427,1
+2001,LC,Education,0,376,1
+2002,LC,Education,0,376,1
+2003,LC,Education,1,459,1
+2004,LC,Education,0,371,0
+2005,LC,Education,0,377,0
+2006,LC,Education,0,424,0
+2007,LC,Education,0,454,0
+2008,LC,Education,0,464,0
+2009,LC,Education,0,413,0
+2010,LC,Education,0,361,0
+2011,LC,Education,0,429,0
+2012,LC,Education,0,456,0
+2013,LC,Education,0,432,0
+2014,LC,Education,0,459,0
+2015,LC,Education,0,508,0
+2016,LC,Education,0,464,0
+2017,LC,Education,0,431,0
+2018,LC,Education,0,461,0
+2019,LC,Education,0,520,0
+2020,LC,Education,0,432,0
+2021,LC,Education,0,403,0
+2022,LC,Education,0,424,0
+2023,LC,Education,0,426,0
+2024,LC,Education,0,436,0
+1984,US,Biology,27070,967688,1
+1985,US,Biology,27247,972238,1
+1986,US,Biology,27332,980393,1
+1987,US,Biology,26587,975551,1
+1988,US,Biology,25990,979939,1
+1989,US,Biology,25480,1006111,1
+1990,US,Biology,26464,1040122,1
+1991,US,Biology,28976,1091881,1
+1992,US,Biology,31585,1137251,1
+1993,US,Biology,34641,1166171,1
+1994,US,Biology,37734,1169412,1
+1995,US,Biology,41311,1161250,1
+1996,US,Biology,44506,1159717,1
+1997,US,Biology,46296,1166309,1
+1998,US,Biology,46708,1181896,1
+1999,US,Biology,45856,1200309,1
+2000,US,Biology,44709,1234727,1
+2001,US,Biology,42053,1240751,1
+2002,US,Biology,42035,1288522,1
+2003,US,Biology,43151,1345165,1
+2004,US,Biology,44217,1395561,1
+2005,US,Biology,46463,1435272,1
+2006,US,Biology,49906,1478796,1
+2007,US,Biology,53767,1520876,1
+2008,US,Biology,56038,1564466,1
+2009,US,Biology,57817,1602708,1
+2010,US,Biology,60456,1643399,1
+2011,US,Biology,63287,1716862,1
+2012,US,Biology,66953,1793826,1
+2013,US,Biology,69242,1842185,1
+2014,US,Biology,72352,1871593,1
+2015,US,Biology,74810,1896738,1
+2016,US,Biology,76941,1922517,1
+2017,US,Biology,78171,1958408,1
+2018,US,Biology,78449,1986834,1
+2019,US,Biology,79690,2005373,1
+2020,US,Biology,82549,2030424,1
+2021,US,Biology,85539,2059222,1
+2022,US,Biology,84039,2006695,1
+2023,US,Biology,82159,1958168,1
+2024,US,Biology,79888,1947164,1
+1984,US,Biochemistry & molecular biology,0,967688,0
+1985,US,Biochemistry & molecular biology,0,972238,0
+1986,US,Biochemistry & molecular biology,0,980393,0
+1987,US,Biochemistry & molecular biology,0,975551,0
+1988,US,Biochemistry & molecular biology,0,979939,0
+1989,US,Biochemistry & molecular biology,0,1006111,0
+1990,US,Biochemistry & molecular biology,0,1040122,0
+1991,US,Biochemistry & molecular biology,0,1091881,0
+1992,US,Biochemistry & molecular biology,2099,1137251,0
+1993,US,Biochemistry & molecular biology,2284,1166171,0
+1994,US,Biochemistry & molecular biology,2514,1169412,0
+1995,US,Biochemistry & molecular biology,2836,1161250,1
+1996,US,Biochemistry & molecular biology,3327,1159717,1
+1997,US,Biochemistry & molecular biology,3665,1166309,1
+1998,US,Biochemistry & molecular biology,3783,1181896,1
+1999,US,Biochemistry & molecular biology,3946,1200309,1
+2000,US,Biochemistry & molecular biology,3595,1234727,1
+2001,US,Biochemistry & molecular biology,3654,1240751,1
+2002,US,Biochemistry & molecular biology,3513,1288522,1
+2003,US,Biochemistry & molecular biology,4638,1345165,1
+2004,US,Biochemistry & molecular biology,4689,1395561,1
+2005,US,Biochemistry & molecular biology,4872,1435272,1
+2006,US,Biochemistry & molecular biology,5760,1478796,1
+2007,US,Biochemistry & molecular biology,6058,1520876,1
+2008,US,Biochemistry & molecular biology,6471,1564466,1
+2009,US,Biochemistry & molecular biology,6802,1602708,1
+2010,US,Biochemistry & molecular biology,7088,1643399,1
+2011,US,Biochemistry & molecular biology,7351,1716862,1
+2012,US,Biochemistry & molecular biology,7925,1793826,1
+2013,US,Biochemistry & molecular biology,8427,1842185,1
+2014,US,Biochemistry & molecular biology,8862,1871593,1
+2015,US,Biochemistry & molecular biology,9223,1896738,1
+2016,US,Biochemistry & molecular biology,10150,1922517,1
+2017,US,Biochemistry & molecular biology,10561,1958408,1
+2018,US,Biochemistry & molecular biology,10775,1986834,1
+2019,US,Biochemistry & molecular biology,10770,2005373,1
+2020,US,Biochemistry & molecular biology,11102,2030424,1
+2021,US,Biochemistry & molecular biology,11445,2059222,1
+2022,US,Biochemistry & molecular biology,11206,2006695,1
+2023,US,Biochemistry & molecular biology,11015,1958168,1
+2024,US,Biochemistry & molecular biology,10571,1947164,1
+1984,US,Chemistry,10621,967688,1
+1985,US,Chemistry,10389,972238,1
+1986,US,Chemistry,10001,980393,1
+1987,US,Chemistry,9158,975551,1
+1988,US,Chemistry,8636,979939,1
+1989,US,Chemistry,8286,1006111,1
+1990,US,Chemistry,7803,1040122,1
+1991,US,Chemistry,8267,1091881,1
+1992,US,Chemistry,8570,1137251,1
+1993,US,Chemistry,8855,1166171,1
+1994,US,Chemistry,9360,1169412,1
+1995,US,Chemistry,9655,1161250,1
+1996,US,Chemistry,10352,1159717,1
+1997,US,Chemistry,10576,1166309,1
+1998,US,Chemistry,10511,1181896,1
+1999,US,Chemistry,10095,1200309,1
+2000,US,Chemistry,9987,1234727,1
+2001,US,Chemistry,9480,1240751,1
+2002,US,Chemistry,9088,1288522,1
+2003,US,Chemistry,8966,1345165,1
+2004,US,Chemistry,8957,1395561,1
+2005,US,Chemistry,9618,1435272,1
+2006,US,Chemistry,10550,1478796,1
+2007,US,Chemistry,10944,1520876,1
+2008,US,Chemistry,11549,1564466,1
+2009,US,Chemistry,11849,1602708,1
+2010,US,Chemistry,12039,1643399,1
+2011,US,Chemistry,12660,1716862,1
+2012,US,Chemistry,13477,1793826,1
+2013,US,Chemistry,13821,1842185,1
+2014,US,Chemistry,14446,1871593,1
+2015,US,Chemistry,14446,1896738,1
+2016,US,Chemistry,14492,1922517,1
+2017,US,Chemistry,14962,1958408,1
+2018,US,Chemistry,14737,1986834,1
+2019,US,Chemistry,14331,2005373,1
+2020,US,Chemistry,14247,2030424,1
+2021,US,Chemistry,13866,2059222,1
+2022,US,Chemistry,13172,2006695,1
+2023,US,Chemistry,12314,1958168,1
+2024,US,Chemistry,11651,1947164,1
+1984,US,Physics,3873,967688,1
+1985,US,Physics,4050,972238,1
+1986,US,Physics,4121,980393,1
+1987,US,Physics,3865,975551,1
+1988,US,Physics,3745,979939,1
+1989,US,Physics,3922,1006111,1
+1990,US,Physics,3826,1040122,1
+1991,US,Physics,4185,1091881,1
+1992,US,Physics,4039,1137251,1
+1993,US,Physics,4007,1166171,1
+1994,US,Physics,3947,1169412,1
+1995,US,Physics,3781,1161250,1
+1996,US,Physics,3649,1159717,1
+1997,US,Physics,3349,1166309,1
+1998,US,Physics,3403,1181896,1
+1999,US,Physics,3169,1200309,1
+2000,US,Physics,3298,1234727,1
+2001,US,Physics,3386,1240751,1
+2002,US,Physics,3601,1288522,1
+2003,US,Physics,3868,1345165,1
+2004,US,Physics,4090,1395561,1
+2005,US,Physics,4139,1435272,1
+2006,US,Physics,4489,1478796,1
+2007,US,Physics,4794,1520876,1
+2008,US,Physics,4861,1564466,1
+2009,US,Physics,4821,1602708,1
+2010,US,Physics,4946,1643399,1
+2011,US,Physics,5203,1716862,1
+2012,US,Physics,5529,1793826,1
+2013,US,Physics,6078,1842185,1
+2014,US,Physics,6258,1871593,1
+2015,US,Physics,6651,1896738,1
+2016,US,Physics,6946,1922517,1
+2017,US,Physics,7111,1958408,1
+2018,US,Physics,7505,1986834,1
+2019,US,Physics,7617,2005373,1
+2020,US,Physics,7620,2030424,1
+2021,US,Physics,7385,2059222,1
+2022,US,Physics,7040,2006695,1
+2023,US,Physics,6864,1958168,1
+2024,US,Physics,6320,1947164,1
+1984,US,"Physical sciences, general/other",850,967688,1
+1985,US,"Physical sciences, general/other",1224,972238,1
+1986,US,"Physical sciences, general/other",1039,980393,1
+1987,US,"Physical sciences, general/other",1078,975551,1
+1988,US,"Physical sciences, general/other",784,979939,1
+1989,US,"Physical sciences, general/other",708,1006111,1
+1990,US,"Physical sciences, general/other",721,1040122,1
+1991,US,"Physical sciences, general/other",741,1091881,1
+1992,US,"Physical sciences, general/other",741,1137251,1
+1993,US,"Physical sciences, general/other",719,1166171,1
+1994,US,"Physical sciences, general/other",771,1169412,1
+1995,US,"Physical sciences, general/other",754,1161250,1
+1996,US,"Physical sciences, general/other",746,1159717,1
+1997,US,"Physical sciences, general/other",713,1166309,0
+1998,US,"Physical sciences, general/other",678,1181896,0
+1999,US,"Physical sciences, general/other",587,1200309,0
+2000,US,"Physical sciences, general/other",602,1234727,0
+2001,US,"Physical sciences, general/other",564,1240751,0
+2002,US,"Physical sciences, general/other",591,1288522,0
+2003,US,"Physical sciences, general/other",597,1345165,0
+2004,US,"Physical sciences, general/other",485,1395561,0
+2005,US,"Physical sciences, general/other",547,1435272,0
+2006,US,"Physical sciences, general/other",562,1478796,0
+2007,US,"Physical sciences, general/other",550,1520876,0
+2008,US,"Physical sciences, general/other",596,1564466,0
+2009,US,"Physical sciences, general/other",615,1602708,0
+2010,US,"Physical sciences, general/other",675,1643399,0
+2011,US,"Physical sciences, general/other",710,1716862,0
+2012,US,"Physical sciences, general/other",750,1793826,0
+2013,US,"Physical sciences, general/other",772,1842185,0
+2014,US,"Physical sciences, general/other",817,1871593,0
+2015,US,"Physical sciences, general/other",728,1896738,0
+2016,US,"Physical sciences, general/other",647,1922517,0
+2017,US,"Physical sciences, general/other",628,1958408,0
+2018,US,"Physical sciences, general/other",580,1986834,0
+2019,US,"Physical sciences, general/other",574,2005373,0
+2020,US,"Physical sciences, general/other",553,2030424,0
+2021,US,"Physical sciences, general/other",564,2059222,0
+2022,US,"Physical sciences, general/other",538,2006695,0
+2023,US,"Physical sciences, general/other",535,1958168,0
+2024,US,"Physical sciences, general/other",541,1947164,0
+1984,US,Mathematics,11393,967688,1
+1985,US,Mathematics,12877,972238,1
+1986,US,Mathematics,13562,980393,1
+1987,US,Mathematics,13290,975551,1
+1988,US,Mathematics,12942,979939,1
+1989,US,Mathematics,12508,1006111,1
+1990,US,Mathematics,12064,1040122,1
+1991,US,Mathematics,12372,1091881,1
+1992,US,Mathematics,12576,1137251,1
+1993,US,Mathematics,12514,1166171,1
+1994,US,Mathematics,12419,1169412,1
+1995,US,Mathematics,11925,1161250,1
+1996,US,Mathematics,11266,1159717,1
+1997,US,Mathematics,11029,1166309,1
+1998,US,Mathematics,10484,1181896,1
+1999,US,Mathematics,10613,1200309,1
+2000,US,Mathematics,10037,1234727,1
+2001,US,Mathematics,9712,1240751,1
+2002,US,Mathematics,10430,1288522,1
+2003,US,Mathematics,10889,1345165,1
+2004,US,Mathematics,11610,1395561,1
+2005,US,Mathematics,12447,1435272,1
+2006,US,Mathematics,12939,1478796,1
+2007,US,Mathematics,13209,1520876,1
+2008,US,Mathematics,13381,1564466,1
+2009,US,Mathematics,13606,1602708,1
+2010,US,Mathematics,13845,1643399,1
+2011,US,Mathematics,14735,1716862,1
+2012,US,Mathematics,15981,1793826,1
+2013,US,Mathematics,17029,1842185,1
+2014,US,Mathematics,17260,1871593,1
+2015,US,Mathematics,17462,1896738,1
+2016,US,Mathematics,17639,1922517,1
+2017,US,Mathematics,18055,1958408,1
+2018,US,Mathematics,18316,1986834,1
+2019,US,Mathematics,18417,2005373,1
+2020,US,Mathematics,18712,2030424,1
+2021,US,Mathematics,18043,2059222,1
+2022,US,Mathematics,17174,2006695,1
+2023,US,Mathematics,16063,1958168,1
+2024,US,Mathematics,14464,1947164,1
+1984,US,Computer science,26950,967688,0
+1985,US,Computer science,32383,972238,0
+1986,US,Computer science,35440,980393,1
+1987,US,Computer science,32871,975551,1
+1988,US,Computer science,28114,979939,1
+1989,US,Computer science,24896,1006111,1
+1990,US,Computer science,21748,1040122,1
+1991,US,Computer science,20165,1091881,1
+1992,US,Computer science,19836,1137251,1
+1993,US,Computer science,19762,1166171,1
+1994,US,Computer science,19351,1169412,1
+1995,US,Computer science,19550,1161250,1
+1996,US,Computer science,19182,1159717,1
+1997,US,Computer science,19526,1166309,1
+1998,US,Computer science,21191,1181896,1
+1999,US,Computer science,22898,1200309,1
+2000,US,Computer science,27866,1234727,1
+2001,US,Computer science,32079,1240751,1
+2002,US,Computer science,35816,1288522,1
+2003,US,Computer science,38472,1345165,1
+2004,US,Computer science,42435,1395561,1
+2005,US,Computer science,37679,1435272,1
+2006,US,Computer science,32649,1478796,1
+2007,US,Computer science,28672,1520876,1
+2008,US,Computer science,22661,1564466,1
+2009,US,Computer science,25134,1602708,1
+2010,US,Computer science,24381,1643399,1
+2011,US,Computer science,25813,1716862,1
+2012,US,Computer science,27464,1793826,1
+2013,US,Computer science,29987,1842185,1
+2014,US,Computer science,33931,1871593,1
+2015,US,Computer science,38843,1896738,1
+2016,US,Computer science,44787,1922517,1
+2017,US,Computer science,51316,1958408,1
+2018,US,Computer science,59147,1986834,1
+2019,US,Computer science,64936,2005373,1
+2020,US,Computer science,71138,2030424,1
+2021,US,Computer science,77226,2059222,1
+2022,US,Computer science,80401,2006695,1
+2023,US,Computer science,83813,1958168,1
+2024,US,Computer science,88714,1947164,1
+1984,US,Computer science & mathematics,0,967688,0
+1985,US,Computer science & mathematics,0,972238,0
+1986,US,Computer science & mathematics,0,980393,0
+1987,US,Computer science & mathematics,107,975551,0
+1988,US,Computer science & mathematics,131,979939,0
+1989,US,Computer science & mathematics,107,1006111,0
+1990,US,Computer science & mathematics,101,1040122,0
+1991,US,Computer science & mathematics,138,1091881,0
+1992,US,Computer science & mathematics,321,1137251,0
+1993,US,Computer science & mathematics,286,1166171,0
+1994,US,Computer science & mathematics,306,1169412,0
+1995,US,Computer science & mathematics,281,1161250,0
+1996,US,Computer science & mathematics,226,1159717,0
+1997,US,Computer science & mathematics,216,1166309,0
+1998,US,Computer science & mathematics,223,1181896,0
+1999,US,Computer science & mathematics,298,1200309,0
+2000,US,Computer science & mathematics,299,1234727,0
+2001,US,Computer science & mathematics,310,1240751,0
+2002,US,Computer science & mathematics,396,1288522,0
+2003,US,Computer science & mathematics,405,1345165,0
+2004,US,Computer science & mathematics,385,1395561,0
+2005,US,Computer science & mathematics,305,1435272,0
+2006,US,Computer science & mathematics,202,1478796,0
+2007,US,Computer science & mathematics,181,1520876,0
+2008,US,Computer science & mathematics,132,1564466,0
+2009,US,Computer science & mathematics,139,1602708,0
+2010,US,Computer science & mathematics,130,1643399,0
+2011,US,Computer science & mathematics,119,1716862,0
+2012,US,Computer science & mathematics,167,1793826,0
+2013,US,Computer science & mathematics,179,1842185,1
+2014,US,Computer science & mathematics,249,1871593,1
+2015,US,Computer science & mathematics,273,1896738,1
+2016,US,Computer science & mathematics,286,1922517,1
+2017,US,Computer science & mathematics,423,1958408,1
+2018,US,Computer science & mathematics,650,1986834,1
+2019,US,Computer science & mathematics,846,2005373,1
+2020,US,Computer science & mathematics,883,2030424,1
+2021,US,Computer science & mathematics,907,2059222,1
+2022,US,Computer science & mathematics,998,2006695,1
+2023,US,Computer science & mathematics,1083,1958168,1
+2024,US,Computer science & mathematics,1086,1947164,1
+1984,US,Environmental studies,0,967688,0
+1985,US,Environmental studies,0,972238,0
+1986,US,Environmental studies,0,980393,0
+1987,US,Environmental studies,0,975551,0
+1988,US,Environmental studies,0,979939,0
+1989,US,Environmental studies,0,1006111,0
+1990,US,Environmental studies,0,1040122,0
+1991,US,Environmental studies,0,1091881,0
+1992,US,Environmental studies,997,1137251,0
+1993,US,Environmental studies,1497,1166171,0
+1994,US,Environmental studies,1880,1169412,0
+1995,US,Environmental studies,2645,1161250,0
+1996,US,Environmental studies,3298,1159717,0
+1997,US,Environmental studies,3810,1166309,0
+1998,US,Environmental studies,4021,1181896,0
+1999,US,Environmental studies,4338,1200309,1
+2000,US,Environmental studies,4136,1234727,1
+2001,US,Environmental studies,3937,1240751,1
+2002,US,Environmental studies,4149,1288522,1
+2003,US,Environmental studies,2044,1345165,1
+2004,US,Environmental studies,4292,1395561,1
+2005,US,Environmental studies,4532,1435272,1
+2006,US,Environmental studies,4710,1478796,1
+2007,US,Environmental studies,4766,1520876,1
+2008,US,Environmental studies,5114,1564466,1
+2009,US,Environmental studies,5530,1602708,1
+2010,US,Environmental studies,6677,1643399,1
+2011,US,Environmental studies,7918,1716862,1
+2012,US,Environmental studies,9487,1793826,1
+2013,US,Environmental studies,11145,1842185,1
+2014,US,Environmental studies,11452,1871593,1
+2015,US,Environmental studies,11694,1896738,1
+2016,US,Environmental studies,11954,1922517,1
+2017,US,Environmental studies,12126,1958408,1
+2018,US,Environmental studies,13216,1986834,1
+2019,US,Environmental studies,13639,2005373,1
+2020,US,Environmental studies,14339,2030424,1
+2021,US,Environmental studies,14328,2059222,1
+2022,US,Environmental studies,14343,2006695,1
+2023,US,Environmental studies,14821,1958168,1
+2024,US,Environmental studies,15257,1947164,1
+1984,US,East Asian studies,392,967688,0
+1985,US,East Asian studies,417,972238,0
+1986,US,East Asian studies,519,980393,0
+1987,US,East Asian studies,515,975551,0
+1988,US,East Asian studies,562,979939,0
+1989,US,East Asian studies,651,1006111,0
+1990,US,East Asian studies,791,1040122,0
+1991,US,East Asian studies,888,1091881,0
+1992,US,East Asian studies,967,1137251,0
+1993,US,East Asian studies,910,1166171,0
+1994,US,East Asian studies,823,1169412,0
+1995,US,East Asian studies,784,1161250,1
+1996,US,East Asian studies,815,1159717,1
+1997,US,East Asian studies,815,1166309,1
+1998,US,East Asian studies,831,1181896,1
+1999,US,East Asian studies,788,1200309,1
+2000,US,East Asian studies,845,1234727,1
+2001,US,East Asian studies,670,1240751,1
+2002,US,East Asian studies,715,1288522,1
+2003,US,East Asian studies,682,1345165,1
+2004,US,East Asian studies,776,1395561,1
+2005,US,East Asian studies,843,1435272,1
+2006,US,East Asian studies,913,1478796,1
+2007,US,East Asian studies,1054,1520876,1
+2008,US,East Asian studies,1170,1564466,1
+2009,US,East Asian studies,1216,1602708,1
+2010,US,East Asian studies,1221,1643399,1
+2011,US,East Asian studies,1179,1716862,1
+2012,US,East Asian studies,1227,1793826,1
+2013,US,East Asian studies,1272,1842185,1
+2014,US,East Asian studies,1179,1871593,1
+2015,US,East Asian studies,1096,1896738,1
+2016,US,East Asian studies,1078,1922517,1
+2017,US,East Asian studies,970,1958408,1
+2018,US,East Asian studies,958,1986834,1
+2019,US,East Asian studies,980,2005373,1
+2020,US,East Asian studies,933,2030424,1
+2021,US,East Asian studies,854,2059222,1
+2022,US,East Asian studies,733,2006695,1
+2023,US,East Asian studies,687,1958168,1
+2024,US,East Asian studies,639,1947164,1
+1984,US,English,23282,967688,1
+1985,US,English,23407,972238,1
+1986,US,English,24202,980393,1
+1987,US,English,24630,975551,1
+1988,US,English,26682,979939,1
+1989,US,English,29126,1006111,1
+1990,US,English,33333,1040122,1
+1991,US,English,37393,1091881,1
+1992,US,English,40269,1137251,1
+1993,US,English,41284,1166171,1
+1994,US,English,40263,1169412,1
+1995,US,English,38962,1161250,1
+1996,US,English,38274,1159717,1
+1997,US,English,37356,1166309,1
+1998,US,English,37171,1181896,1
+1999,US,English,37417,1200309,1
+2000,US,English,37461,1234727,1
+2001,US,English,37458,1240751,1
+2002,US,English,38104,1288522,1
+2003,US,English,39363,1345165,1
+2004,US,English,40133,1395561,1
+2005,US,English,40925,1435272,1
+2006,US,English,41867,1478796,1
+2007,US,English,42143,1520876,1
+2008,US,English,41994,1564466,1
+2009,US,English,42298,1602708,1
+2010,US,English,41894,1643399,1
+2011,US,English,42076,1716862,1
+2012,US,English,43279,1793826,1
+2013,US,English,42182,1842185,1
+2014,US,English,40033,1871593,1
+2015,US,English,37155,1896738,1
+2016,US,English,34656,1922517,1
+2017,US,English,33237,1958408,1
+2018,US,English,32104,1986834,1
+2019,US,English,31409,2005373,1
+2020,US,English,30557,2030424,1
+2021,US,English,28819,2059222,1
+2022,US,English,26493,2006695,1
+2023,US,English,24996,1958168,1
+2024,US,English,24123,1947164,1
+1984,US,World languages (general),597,967688,1
+1985,US,World languages (general),596,972238,1
+1986,US,World languages (general),629,980393,1
+1987,US,World languages (general),598,975551,1
+1988,US,World languages (general),610,979939,1
+1989,US,World languages (general),617,1006111,1
+1990,US,World languages (general),689,1040122,1
+1991,US,World languages (general),749,1091881,1
+1992,US,World languages (general),1417,1137251,1
+1993,US,World languages (general),1413,1166171,1
+1994,US,World languages (general),1408,1169412,1
+1995,US,World languages (general),1446,1161250,1
+1996,US,World languages (general),1436,1159717,1
+1997,US,World languages (general),1431,1166309,1
+1998,US,World languages (general),1549,1181896,1
+1999,US,World languages (general),1599,1200309,1
+2000,US,World languages (general),1725,1234727,1
+2001,US,World languages (general),1767,1240751,1
+2002,US,World languages (general),1873,1288522,1
+2003,US,World languages (general),2874,1345165,1
+2004,US,World languages (general),3107,1395561,1
+2005,US,World languages (general),3211,1435272,1
+2006,US,World languages (general),3426,1478796,1
+2007,US,World languages (general),3757,1520876,1
+2008,US,World languages (general),4017,1564466,1
+2009,US,World languages (general),3857,1602708,1
+2010,US,World languages (general),3967,1643399,1
+2011,US,World languages (general),4307,1716862,1
+2012,US,World languages (general),4567,1793826,1
+2013,US,World languages (general),4753,1842185,1
+2014,US,World languages (general),4632,1871593,1
+2015,US,World languages (general),4649,1896738,1
+2016,US,World languages (general),4604,1922517,1
+2017,US,World languages (general),4598,1958408,1
+2018,US,World languages (general),4634,1986834,1
+2019,US,World languages (general),4646,2005373,1
+2020,US,World languages (general),4560,2030424,1
+2021,US,World languages (general),4344,2059222,1
+2022,US,World languages (general),4092,2006695,1
+2023,US,World languages (general),3894,1958168,1
+2024,US,World languages (general),3772,1947164,1
+1984,US,French,2869,967688,1
+1985,US,French,2985,972238,1
+1986,US,French,3005,980393,1
+1987,US,French,2719,975551,1
+1988,US,French,2753,979939,1
+1989,US,French,2963,1006111,1
+1990,US,French,2946,1040122,1
+1991,US,French,3348,1091881,1
+1992,US,French,3367,1137251,1
+1993,US,French,3269,1166171,1
+1994,US,French,3089,1169412,1
+1995,US,French,2763,1161250,1
+1996,US,French,2651,1159717,1
+1997,US,French,2461,1166309,1
+1998,US,French,2523,1181896,1
+1999,US,French,2558,1200309,1
+2000,US,French,2511,1234727,1
+2001,US,French,2370,1240751,1
+2002,US,French,2394,1288522,1
+2003,US,French,2307,1345165,1
+2004,US,French,2386,1395561,1
+2005,US,French,2434,1435272,1
+2006,US,French,2451,1478796,1
+2007,US,French,2496,1520876,1
+2008,US,French,2500,1564466,1
+2009,US,French,2490,1602708,1
+2010,US,French,2547,1643399,1
+2011,US,French,2550,1716862,1
+2012,US,French,2415,1793826,1
+2013,US,French,2331,1842185,1
+2014,US,French,2094,1871593,1
+2015,US,French,1972,1896738,1
+2016,US,French,1803,1922517,1
+2017,US,French,1673,1958408,1
+2018,US,French,1488,1986834,1
+2019,US,French,1432,2005373,1
+2020,US,French,1323,2030424,1
+2021,US,French,1261,2059222,1
+2022,US,French,996,2006695,1
+2023,US,French,950,1958168,1
+2024,US,French,837,1947164,1
+1984,US,German,1281,967688,1
+1985,US,German,1398,972238,1
+1986,US,German,1389,980393,1
+1987,US,German,1228,975551,1
+1988,US,German,1207,979939,1
+1989,US,German,1310,1006111,1
+1990,US,German,1325,1040122,1
+1991,US,German,1536,1091881,1
+1992,US,German,1606,1137251,1
+1993,US,German,1559,1166171,1
+1994,US,German,1567,1169412,1
+1995,US,German,1344,1161250,1
+1996,US,German,1283,1159717,1
+1997,US,German,1203,1166309,1
+1998,US,German,1177,1181896,1
+1999,US,German,1219,1200309,1
+2000,US,German,1109,1234727,1
+2001,US,German,1139,1240751,1
+2002,US,German,1084,1288522,1
+2003,US,German,1097,1345165,1
+2004,US,German,1068,1395561,1
+2005,US,German,1133,1435272,1
+2006,US,German,1122,1478796,1
+2007,US,German,1105,1520876,1
+2008,US,German,1115,1564466,1
+2009,US,German,1101,1602708,1
+2010,US,German,1065,1643399,1
+2011,US,German,1082,1716862,1
+2012,US,German,1057,1793826,1
+2013,US,German,995,1842185,1
+2014,US,German,955,1871593,1
+2015,US,German,885,1896738,1
+2016,US,German,861,1922517,1
+2017,US,German,793,1958408,1
+2018,US,German,742,1986834,1
+2019,US,German,703,2005373,1
+2020,US,German,672,2030424,1
+2021,US,German,604,2059222,1
+2022,US,German,455,2006695,1
+2023,US,German,425,1958168,1
+2024,US,German,403,1947164,1
+1984,US,Hispanic studies (Spanish),3254,967688,1
+1985,US,Hispanic studies (Spanish),3412,972238,1
+1986,US,Hispanic studies (Spanish),3382,980393,1
+1987,US,Hispanic studies (Spanish),3096,975551,1
+1988,US,Hispanic studies (Spanish),3134,979939,1
+1989,US,Hispanic studies (Spanish),3510,1006111,1
+1990,US,Hispanic studies (Spanish),3930,1040122,1
+1991,US,Hispanic studies (Spanish),4469,1091881,1
+1992,US,Hispanic studies (Spanish),4750,1137251,1
+1993,US,Hispanic studies (Spanish),5225,1166171,1
+1994,US,Hispanic studies (Spanish),5493,1169412,1
+1995,US,Hispanic studies (Spanish),5594,1161250,1
+1996,US,Hispanic studies (Spanish),5986,1159717,1
+1997,US,Hispanic studies (Spanish),6149,1166309,1
+1998,US,Hispanic studies (Spanish),6573,1181896,1
+1999,US,Hispanic studies (Spanish),6975,1200309,1
+2000,US,Hispanic studies (Spanish),7003,1234727,1
+2001,US,Hispanic studies (Spanish),7160,1240751,1
+2002,US,Hispanic studies (Spanish),7232,1288522,1
+2003,US,Hispanic studies (Spanish),7613,1345165,1
+2004,US,Hispanic studies (Spanish),8008,1395561,1
+2005,US,Hispanic studies (Spanish),8306,1435272,1
+2006,US,Hispanic studies (Spanish),8682,1478796,1
+2007,US,Hispanic studies (Spanish),9008,1520876,1
+2008,US,Hispanic studies (Spanish),9275,1564466,1
+2009,US,Hispanic studies (Spanish),9325,1602708,1
+2010,US,Hispanic studies (Spanish),9133,1643399,1
+2011,US,Hispanic studies (Spanish),8923,1716862,1
+2012,US,Hispanic studies (Spanish),8714,1793826,1
+2013,US,Hispanic studies (Spanish),8433,1842185,1
+2014,US,Hispanic studies (Spanish),8046,1871593,1
+2015,US,Hispanic studies (Spanish),7517,1896738,1
+2016,US,Hispanic studies (Spanish),6873,1922517,1
+2017,US,Hispanic studies (Spanish),6422,1958408,1
+2018,US,Hispanic studies (Spanish),6013,1986834,1
+2019,US,Hispanic studies (Spanish),5763,2005373,1
+2020,US,Hispanic studies (Spanish),5874,2030424,1
+2021,US,Hispanic studies (Spanish),5493,2059222,1
+2022,US,Hispanic studies (Spanish),4754,2006695,1
+2023,US,Hispanic studies (Spanish),4382,1958168,1
+2024,US,Hispanic studies (Spanish),4012,1947164,1
+1984,US,Classics,0,967688,0
+1985,US,Classics,0,972238,0
+1986,US,Classics,0,980393,0
+1987,US,Classics,0,975551,0
+1988,US,Classics,0,979939,0
+1989,US,Classics,0,1006111,0
+1990,US,Classics,0,1040122,0
+1991,US,Classics,0,1091881,0
+1992,US,Classics,719,1137251,0
+1993,US,Classics,754,1166171,0
+1994,US,Classics,765,1169412,0
+1995,US,Classics,725,1161250,0
+1996,US,Classics,743,1159717,0
+1997,US,Classics,718,1166309,0
+1998,US,Classics,814,1181896,0
+1999,US,Classics,800,1200309,0
+2000,US,Classics,846,1234727,0
+2001,US,Classics,904,1240751,0
+2002,US,Classics,1001,1288522,0
+2003,US,Classics,1008,1345165,0
+2004,US,Classics,1084,1395561,0
+2005,US,Classics,1070,1435272,0
+2006,US,Classics,1173,1478796,0
+2007,US,Classics,1295,1520876,0
+2008,US,Classics,1303,1564466,0
+2009,US,Classics,1290,1602708,0
+2010,US,Classics,1312,1643399,0
+2011,US,Classics,1299,1716862,0
+2012,US,Classics,1334,1793826,0
+2013,US,Classics,1331,1842185,1
+2014,US,Classics,1082,1871593,1
+2015,US,Classics,1095,1896738,1
+2016,US,Classics,974,1922517,1
+2017,US,Classics,933,1958408,1
+2018,US,Classics,913,1986834,1
+2019,US,Classics,859,2005373,1
+2020,US,Classics,808,2030424,1
+2021,US,Classics,811,2059222,1
+2022,US,Classics,777,2006695,1
+2023,US,Classics,766,1958168,1
+2024,US,Classics,734,1947164,1
+1984,US,Liberal arts & student-designed,29559,967688,1
+1985,US,Liberal arts & student-designed,29196,972238,1
+1986,US,Liberal arts & student-designed,30090,980393,1
+1987,US,Liberal arts & student-designed,30701,975551,1
+1988,US,Liberal arts & student-designed,30949,979939,1
+1989,US,Liberal arts & student-designed,32578,1006111,1
+1990,US,Liberal arts & student-designed,34873,1040122,1
+1991,US,Liberal arts & student-designed,37766,1091881,1
+1992,US,Liberal arts & student-designed,42148,1137251,1
+1993,US,Liberal arts & student-designed,46614,1166171,1
+1994,US,Liberal arts & student-designed,47584,1169412,1
+1995,US,Liberal arts & student-designed,47747,1161250,1
+1996,US,Liberal arts & student-designed,48444,1159717,1
+1997,US,Liberal arts & student-designed,47967,1166309,1
+1998,US,Liberal arts & student-designed,48471,1181896,1
+1999,US,Liberal arts & student-designed,50390,1200309,1
+2000,US,Liberal arts & student-designed,51928,1234727,1
+2001,US,Liberal arts & student-designed,52114,1240751,1
+2002,US,Liberal arts & student-designed,53942,1288522,1
+2003,US,Liberal arts & student-designed,52128,1345165,1
+2004,US,Liberal arts & student-designed,52265,1395561,1
+2005,US,Liberal arts & student-designed,53131,1435272,1
+2006,US,Liberal arts & student-designed,53087,1478796,1
+2007,US,Liberal arts & student-designed,54818,1520876,1
+2008,US,Liberal arts & student-designed,55493,1564466,1
+2009,US,Liberal arts & student-designed,56001,1602708,1
+2010,US,Liberal arts & student-designed,55431,1643399,1
+2011,US,Liberal arts & student-designed,55456,1716862,1
+2012,US,Liberal arts & student-designed,54777,1793826,1
+2013,US,Liberal arts & student-designed,54335,1842185,1
+2014,US,Liberal arts & student-designed,51882,1871593,1
+2015,US,Liberal arts & student-designed,51516,1896738,1
+2016,US,Liberal arts & student-designed,52043,1922517,1
+2017,US,Liberal arts & student-designed,52131,1958408,1
+2018,US,Liberal arts & student-designed,52642,1986834,1
+2019,US,Liberal arts & student-designed,53029,2005373,0
+2020,US,Liberal arts & student-designed,52129,2030424,0
+2021,US,Liberal arts & student-designed,50192,2059222,0
+2022,US,Liberal arts & student-designed,44546,2006695,0
+2023,US,Liberal arts & student-designed,42109,1958168,0
+2024,US,Liberal arts & student-designed,41751,1947164,0
+1984,US,Philosophy,3288,967688,1
+1985,US,Philosophy,3332,972238,1
+1986,US,Philosophy,3235,980393,1
+1987,US,Philosophy,2882,975551,1
+1988,US,Philosophy,3251,979939,1
+1989,US,Philosophy,3513,1006111,1
+1990,US,Philosophy,3998,1040122,1
+1991,US,Philosophy,4548,1091881,1
+1992,US,Philosophy,4795,1137251,1
+1993,US,Philosophy,4812,1166171,1
+1994,US,Philosophy,4656,1169412,1
+1995,US,Philosophy,4418,1161250,1
+1996,US,Philosophy,4539,1159717,1
+1997,US,Philosophy,4478,1166309,1
+1998,US,Philosophy,4821,1181896,1
+1999,US,Philosophy,4759,1200309,1
+2000,US,Philosophy,4754,1234727,1
+2001,US,Philosophy,4812,1240751,1
+2002,US,Philosophy,5349,1288522,1
+2003,US,Philosophy,5767,1345165,1
+2004,US,Philosophy,6286,1395561,1
+2005,US,Philosophy,6723,1435272,1
+2006,US,Philosophy,6921,1478796,1
+2007,US,Philosophy,6946,1520876,1
+2008,US,Philosophy,7163,1564466,1
+2009,US,Philosophy,7439,1602708,1
+2010,US,Philosophy,7451,1643399,1
+2011,US,Philosophy,7514,1716862,1
+2012,US,Philosophy,7443,1793826,1
+2013,US,Philosophy,7563,1842185,1
+2014,US,Philosophy,7071,1871593,1
+2015,US,Philosophy,6506,1896738,1
+2016,US,Philosophy,5930,1922517,1
+2017,US,Philosophy,5921,1958408,1
+2018,US,Philosophy,5951,1986834,1
+2019,US,Philosophy,6254,2005373,1
+2020,US,Philosophy,6338,2030424,1
+2021,US,Philosophy,6407,2059222,1
+2022,US,Philosophy,6039,2006695,1
+2023,US,Philosophy,5686,1958168,1
+2024,US,Philosophy,5463,1947164,1
+1984,US,Religious studies,2814,967688,1
+1985,US,Religious studies,2755,972238,1
+1986,US,Religious studies,2670,980393,1
+1987,US,Religious studies,2208,975551,1
+1988,US,Religious studies,1928,979939,1
+1989,US,Religious studies,2012,1006111,1
+1990,US,Religious studies,2092,1040122,1
+1991,US,Religious studies,2471,1091881,1
+1992,US,Religious studies,2387,1137251,1
+1993,US,Religious studies,2595,1166171,1
+1994,US,Religious studies,2497,1169412,1
+1995,US,Religious studies,2509,1161250,1
+1996,US,Religious studies,2548,1159717,1
+1997,US,Religious studies,2839,1166309,1
+1998,US,Religious studies,3078,1181896,1
+1999,US,Religious studies,3187,1200309,1
+2000,US,Religious studies,3220,1234727,1
+2001,US,Religious studies,3413,1240751,1
+2002,US,Religious studies,3540,1288522,1
+2003,US,Religious studies,4070,1345165,1
+2004,US,Religious studies,4372,1395561,1
+2005,US,Religious studies,4421,1435272,1
+2006,US,Religious studies,4596,1478796,1
+2007,US,Religious studies,4642,1520876,1
+2008,US,Religious studies,4718,1564466,1
+2009,US,Religious studies,4706,1602708,1
+2010,US,Religious studies,4786,1643399,1
+2011,US,Religious studies,5029,1716862,1
+2012,US,Religious studies,4878,1793826,1
+2013,US,Religious studies,4996,1842185,1
+2014,US,Religious studies,4691,1871593,1
+2015,US,Religious studies,4352,1896738,1
+2016,US,Religious studies,4038,1922517,1
+2017,US,Religious studies,3632,1958408,1
+2018,US,Religious studies,3468,1986834,1
+2019,US,Religious studies,3210,2005373,1
+2020,US,Religious studies,5283,2030424,1
+2021,US,Religious studies,5337,2059222,1
+2022,US,Religious studies,5059,2006695,1
+2023,US,Religious studies,4978,1958168,1
+2024,US,Religious studies,5011,1947164,1
+1984,US,Psychology,39727,967688,1
+1985,US,Psychology,39602,972238,1
+1986,US,Psychology,40304,980393,1
+1987,US,Psychology,41577,975551,1
+1988,US,Psychology,43831,979939,1
+1989,US,Psychology,47313,1006111,1
+1990,US,Psychology,52729,1040122,1
+1991,US,Psychology,58174,1091881,1
+1992,US,Psychology,63175,1137251,1
+1993,US,Psychology,66419,1166171,1
+1994,US,Psychology,68986,1169412,1
+1995,US,Psychology,71781,1161250,1
+1996,US,Psychology,72979,1159717,1
+1997,US,Psychology,73930,1166309,1
+1998,US,Psychology,73723,1181896,1
+1999,US,Psychology,73411,1200309,1
+2000,US,Psychology,73804,1234727,1
+2001,US,Psychology,73330,1240751,1
+2002,US,Psychology,76425,1288522,1
+2003,US,Psychology,78359,1345165,1
+2004,US,Psychology,81919,1395561,1
+2005,US,Psychology,85351,1435272,1
+2006,US,Psychology,87827,1478796,1
+2007,US,Psychology,89744,1520876,1
+2008,US,Psychology,92528,1564466,1
+2009,US,Psychology,94243,1602708,1
+2010,US,Psychology,96921,1643399,1
+2011,US,Psychology,100874,1716862,1
+2012,US,Psychology,109058,1793826,1
+2013,US,Psychology,114459,1842185,1
+2014,US,Psychology,117306,1871593,1
+2015,US,Psychology,117526,1896738,1
+2016,US,Psychology,117427,1922517,1
+2017,US,Psychology,116868,1958408,1
+2018,US,Psychology,117058,1986834,1
+2019,US,Psychology,116297,2005373,1
+2020,US,Psychology,119707,2030424,1
+2021,US,Psychology,126624,2059222,1
+2022,US,Psychology,129264,2006695,1
+2023,US,Psychology,132595,1958168,1
+2024,US,Psychology,135546,1947164,1
+1984,US,Economics,20499,967688,1
+1985,US,Economics,20452,972238,1
+1986,US,Economics,21284,980393,1
+1987,US,Economics,21331,975551,1
+1988,US,Economics,21888,979939,1
+1989,US,Economics,22529,1006111,1
+1990,US,Economics,23231,1040122,1
+1991,US,Economics,23250,1091881,1
+1992,US,Economics,23223,1137251,1
+1993,US,Economics,21102,1166171,1
+1994,US,Economics,19277,1169412,1
+1995,US,Economics,17468,1161250,1
+1996,US,Economics,16493,1159717,1
+1997,US,Economics,16327,1166309,1
+1998,US,Economics,16832,1181896,1
+1999,US,Economics,17372,1200309,1
+2000,US,Economics,18177,1234727,1
+2001,US,Economics,19228,1240751,1
+2002,US,Economics,20741,1288522,1
+2003,US,Economics,22826,1345165,1
+2004,US,Economics,23972,1395561,1
+2005,US,Economics,23946,1435272,1
+2006,US,Economics,23589,1478796,1
+2007,US,Economics,23699,1520876,1
+2008,US,Economics,25275,1564466,1
+2009,US,Economics,26280,1602708,1
+2010,US,Economics,27384,1643399,1
+2011,US,Economics,28512,1716862,1
+2012,US,Economics,27993,1793826,1
+2013,US,Economics,28440,1842185,1
+2014,US,Economics,29984,1871593,1
+2015,US,Economics,32698,1896738,1
+2016,US,Economics,33481,1922517,1
+2017,US,Economics,34082,1958408,1
+2018,US,Economics,35359,1986834,1
+2019,US,Economics,35043,2005373,1
+2020,US,Economics,34835,2030424,1
+2021,US,Economics,34433,2059222,1
+2022,US,Economics,32569,2006695,1
+2023,US,Economics,31060,1958168,1
+2024,US,Economics,30089,1947164,1
+1984,US,History,16511,967688,1
+1985,US,History,15915,972238,1
+1986,US,History,16268,980393,1
+1987,US,History,16088,975551,1
+1988,US,History,17381,979939,1
+1989,US,History,19222,1006111,1
+1990,US,History,21809,1040122,1
+1991,US,History,24387,1091881,1
+1992,US,History,26825,1137251,1
+1993,US,History,27579,1166171,1
+1994,US,History,27347,1169412,1
+1995,US,History,26471,1161250,1
+1996,US,History,25887,1159717,1
+1997,US,History,25123,1166309,1
+1998,US,History,25615,1181896,1
+1999,US,History,24634,1200309,1
+2000,US,History,25139,1234727,1
+2001,US,History,24987,1240751,1
+2002,US,History,25911,1288522,1
+2003,US,History,27667,1345165,1
+2004,US,History,29718,1395561,1
+2005,US,History,31309,1435272,1
+2006,US,History,33033,1478796,1
+2007,US,History,34340,1520876,1
+2008,US,History,34430,1564466,1
+2009,US,History,34734,1602708,1
+2010,US,History,35086,1643399,1
+2011,US,History,35015,1716862,1
+2012,US,History,35130,1793826,1
+2013,US,History,34222,1842185,1
+2014,US,History,31138,1871593,1
+2015,US,History,28071,1896738,1
+2016,US,History,25607,1922517,1
+2017,US,History,24094,1958408,1
+2018,US,History,23416,1986834,1
+2019,US,History,23132,2005373,1
+2020,US,History,23195,2030424,1
+2021,US,History,22866,2059222,1
+2022,US,History,21362,2006695,1
+2023,US,History,21332,1958168,1
+2024,US,History,20797,1947164,1
+1984,US,International affairs,2839,967688,1
+1985,US,International affairs,3180,972238,1
+1986,US,International affairs,3303,980393,1
+1987,US,International affairs,3380,975551,1
+1988,US,International affairs,3912,979939,1
+1989,US,International affairs,3893,1006111,1
+1990,US,International affairs,4432,1040122,1
+1991,US,International affairs,4854,1091881,1
+1992,US,International affairs,5720,1137251,1
+1993,US,International affairs,6214,1166171,1
+1994,US,International affairs,5744,1169412,1
+1995,US,International affairs,5398,1161250,1
+1996,US,International affairs,5404,1159717,1
+1997,US,International affairs,5046,1166309,1
+1998,US,International affairs,5033,1181896,1
+1999,US,International affairs,5070,1200309,1
+2000,US,International affairs,5106,1234727,1
+2001,US,International affairs,5282,1240751,1
+2002,US,International affairs,5357,1288522,1
+2003,US,International affairs,6065,1345165,1
+2004,US,International affairs,6262,1395561,1
+2005,US,International affairs,6733,1435272,1
+2006,US,International affairs,7487,1478796,1
+2007,US,International affairs,7647,1520876,1
+2008,US,International affairs,8444,1564466,1
+2009,US,International affairs,8645,1602708,1
+2010,US,International affairs,9179,1643399,1
+2011,US,International affairs,9872,1716862,1
+2012,US,International affairs,9801,1793826,1
+2013,US,International affairs,9781,1842185,1
+2014,US,International affairs,9460,1871593,1
+2015,US,International affairs,9033,1896738,1
+2016,US,International affairs,8926,1922517,1
+2017,US,International affairs,8596,1958408,1
+2018,US,International affairs,8551,1986834,1
+2019,US,International affairs,8701,2005373,1
+2020,US,International affairs,8477,2030424,1
+2021,US,International affairs,8053,2059222,1
+2022,US,International affairs,7416,2006695,1
+2023,US,International affairs,7083,1958168,1
+2024,US,International affairs,6523,1947164,1
+1984,US,Political science,25555,967688,1
+1985,US,Political science,25665,972238,1
+1986,US,Political science,26267,980393,1
+1987,US,Political science,25975,975551,1
+1988,US,Political science,26381,979939,1
+1989,US,Political science,29544,1006111,1
+1990,US,Political science,32826,1040122,1
+1991,US,Political science,35483,1091881,1
+1992,US,Political science,37488,1137251,1
+1993,US,Political science,37685,1166171,1
+1994,US,Political science,35887,1169412,1
+1995,US,Political science,32834,1161250,1
+1996,US,Political science,30622,1159717,1
+1997,US,Political science,28814,1166309,1
+1998,US,Political science,27924,1181896,1
+1999,US,Political science,27383,1200309,1
+2000,US,Political science,27556,1234727,1
+2001,US,Political science,27672,1240751,1
+2002,US,Political science,29225,1288522,1
+2003,US,Political science,33071,1345165,1
+2004,US,Political science,35449,1395561,1
+2005,US,Political science,37957,1435272,1
+2006,US,Political science,39247,1478796,1
+2007,US,Political science,39749,1520876,1
+2008,US,Political science,40266,1564466,1
+2009,US,Political science,39222,1602708,1
+2010,US,Political science,39314,1643399,1
+2011,US,Political science,40143,1716862,1
+2012,US,Political science,39809,1793826,1
+2013,US,Political science,38496,1842185,1
+2014,US,Political science,37373,1871593,1
+2015,US,Political science,35493,1896738,1
+2016,US,Political science,34008,1922517,1
+2017,US,Political science,34249,1958408,1
+2018,US,Political science,35024,1986834,1
+2019,US,Political science,36661,2005373,1
+2020,US,Political science,38033,2030424,1
+2021,US,Political science,38698,2059222,1
+2022,US,Political science,37098,2006695,1
+2023,US,Political science,36321,1958168,1
+2024,US,Political science,35303,1947164,1
+1984,US,Sociology & anthropology,15754,967688,1
+1985,US,Sociology & anthropology,14516,972238,1
+1986,US,Sociology & anthropology,14793,980393,1
+1987,US,Sociology & anthropology,14367,975551,1
+1988,US,Sociology & anthropology,15229,979939,1
+1989,US,Sociology & anthropology,16734,1006111,1
+1990,US,Sociology & anthropology,19111,1040122,1
+1991,US,Sociology & anthropology,21498,1091881,1
+1992,US,Sociology & anthropology,23999,1137251,1
+1993,US,Sociology & anthropology,25683,1166171,1
+1994,US,Sociology & anthropology,27674,1169412,1
+1995,US,Sociology & anthropology,28401,1161250,1
+1996,US,Sociology & anthropology,30138,1159717,1
+1997,US,Sociology & anthropology,31109,1166309,1
+1998,US,Sociology & anthropology,31382,1181896,1
+1999,US,Sociology & anthropology,31731,1200309,1
+2000,US,Sociology & anthropology,32338,1234727,1
+2001,US,Sociology & anthropology,31863,1240751,1
+2002,US,Sociology & anthropology,32074,1288522,1
+2003,US,Sociology & anthropology,33229,1345165,1
+2004,US,Sociology & anthropology,34232,1395561,1
+2005,US,Sociology & anthropology,35859,1435272,1
+2006,US,Sociology & anthropology,36183,1478796,1
+2007,US,Sociology & anthropology,36649,1520876,1
+2008,US,Sociology & anthropology,37390,1564466,1
+2009,US,Sociology & anthropology,37613,1602708,1
+2010,US,Sociology & anthropology,38045,1643399,1
+2011,US,Sociology & anthropology,39301,1716862,1
+2012,US,Sociology & anthropology,41286,1793826,1
+2013,US,Sociology & anthropology,42206,1842185,1
+2014,US,Sociology & anthropology,41625,1871593,1
+2015,US,Sociology & anthropology,39409,1896738,1
+2016,US,Sociology & anthropology,37499,1922517,1
+2017,US,Sociology & anthropology,36231,1958408,1
+2018,US,Sociology & anthropology,36144,1986834,1
+2019,US,Sociology & anthropology,35187,2005373,1
+2020,US,Sociology & anthropology,34864,2030424,1
+2021,US,Sociology & anthropology,34659,2059222,1
+2022,US,Sociology & anthropology,32153,2006695,1
+2023,US,Sociology & anthropology,30727,1958168,1
+2024,US,Sociology & anthropology,29071,1947164,1
+1984,US,Communication / rhetoric & media,16810,967688,1
+1985,US,Communication / rhetoric & media,17549,972238,1
+1986,US,Communication / rhetoric & media,18086,980393,1
+1987,US,Communication / rhetoric & media,19542,975551,1
+1988,US,Communication / rhetoric & media,20739,979939,1
+1989,US,Communication / rhetoric & media,21670,1006111,1
+1990,US,Communication / rhetoric & media,23442,1040122,1
+1991,US,Communication / rhetoric & media,24237,1091881,1
+1992,US,Communication / rhetoric & media,24929,1137251,1
+1993,US,Communication / rhetoric & media,24985,1166171,1
+1994,US,Communication / rhetoric & media,24098,1169412,1
+1995,US,Communication / rhetoric & media,22589,1161250,1
+1996,US,Communication / rhetoric & media,22750,1159717,1
+1997,US,Communication / rhetoric & media,23029,1166309,1
+1998,US,Communication / rhetoric & media,23774,1181896,1
+1999,US,Communication / rhetoric & media,24484,1200309,1
+2000,US,Communication / rhetoric & media,27452,1234727,1
+2001,US,Communication / rhetoric & media,28443,1240751,1
+2002,US,Communication / rhetoric & media,30703,1288522,1
+2003,US,Communication / rhetoric & media,37320,1345165,1
+2004,US,Communication / rhetoric & media,39354,1395561,1
+2005,US,Communication / rhetoric & media,40470,1435272,1
+2006,US,Communication / rhetoric & media,40480,1478796,1
+2007,US,Communication / rhetoric & media,41229,1520876,1
+2008,US,Communication / rhetoric & media,42188,1564466,1
+2009,US,Communication / rhetoric & media,43244,1602708,1
+2010,US,Communication / rhetoric & media,45779,1643399,1
+2011,US,Communication / rhetoric & media,47849,1716862,1
+2012,US,Communication / rhetoric & media,48388,1793826,1
+2013,US,Communication / rhetoric & media,49352,1842185,1
+2014,US,Communication / rhetoric & media,51199,1871593,1
+2015,US,Communication / rhetoric & media,53363,1896738,1
+2016,US,Communication / rhetoric & media,54359,1922517,1
+2017,US,Communication / rhetoric & media,54756,1958408,1
+2018,US,Communication / rhetoric & media,53309,1986834,1
+2019,US,Communication / rhetoric & media,52866,2005373,1
+2020,US,Communication / rhetoric & media,52468,2030424,1
+2021,US,Communication / rhetoric & media,51504,2059222,1
+2022,US,Communication / rhetoric & media,47850,2006695,1
+2023,US,Communication / rhetoric & media,42592,1958168,1
+2024,US,Communication / rhetoric & media,41657,1947164,1
+1984,US,Theatre,5286,967688,1
+1985,US,Theatre,4983,972238,1
+1986,US,Theatre,4579,980393,1
+1987,US,Theatre,4394,975551,1
+1988,US,Theatre,4424,979939,1
+1989,US,Theatre,4466,1006111,1
+1990,US,Theatre,4550,1040122,1
+1991,US,Theatre,4969,1091881,1
+1992,US,Theatre,5455,1137251,1
+1993,US,Theatre,5867,1166171,1
+1994,US,Theatre,6086,1169412,1
+1995,US,Theatre,6187,1161250,1
+1996,US,Theatre,6198,1159717,1
+1997,US,Theatre,6386,1166309,1
+1998,US,Theatre,6720,1181896,1
+1999,US,Theatre,7004,1200309,1
+2000,US,Theatre,7518,1234727,1
+2001,US,Theatre,7781,1240751,1
+2002,US,Theatre,8401,1288522,1
+2003,US,Theatre,8650,1345165,1
+2004,US,Theatre,9050,1395561,1
+2005,US,Theatre,9557,1435272,1
+2006,US,Theatre,9779,1478796,1
+2007,US,Theatre,10084,1520876,1
+2008,US,Theatre,10170,1564466,1
+2009,US,Theatre,10375,1602708,1
+2010,US,Theatre,10711,1643399,1
+2011,US,Theatre,11004,1716862,1
+2012,US,Theatre,11256,1793826,1
+2013,US,Theatre,11401,1842185,1
+2014,US,Theatre,11676,1871593,1
+2015,US,Theatre,11359,1896738,1
+2016,US,Theatre,11386,1922517,1
+2017,US,Theatre,11783,1958408,1
+2018,US,Theatre,11676,1986834,1
+2019,US,Theatre,12019,2005373,1
+2020,US,Theatre,12499,2030424,1
+2021,US,Theatre,12305,2059222,1
+2022,US,Theatre,11939,2006695,1
+2023,US,Theatre,11694,1958168,1
+2024,US,Theatre,11339,1947164,1
+1984,US,Art & art history,16146,967688,1
+1985,US,Art & art history,14990,972238,1
+1986,US,Art & art history,14670,980393,1
+1987,US,Art & art history,14075,975551,1
+1988,US,Art & art history,14367,979939,1
+1989,US,Art & art history,15055,1006111,1
+1990,US,Art & art history,16025,1040122,1
+1991,US,Art & art history,18006,1091881,1
+1992,US,Art & art history,19853,1137251,1
+1993,US,Art & art history,20416,1166171,1
+1994,US,Art & art history,20812,1169412,1
+1995,US,Art & art history,20374,1161250,1
+1996,US,Art & art history,20516,1159717,1
+1997,US,Art & art history,20508,1166309,1
+1998,US,Art & art history,21123,1181896,1
+1999,US,Art & art history,21522,1200309,1
+2000,US,Art & art history,22690,1234727,1
+2001,US,Art & art history,23205,1240751,1
+2002,US,Art & art history,24995,1288522,1
+2003,US,Art & art history,26866,1345165,1
+2004,US,Art & art history,28545,1395561,1
+2005,US,Art & art history,29629,1435272,1
+2006,US,Art & art history,29638,1478796,1
+2007,US,Art & art history,29656,1520876,1
+2008,US,Art & art history,30461,1564466,1
+2009,US,Art & art history,30537,1602708,1
+2010,US,Art & art history,29718,1643399,1
+2011,US,Art & art history,30046,1716862,1
+2012,US,Art & art history,30325,1793826,1
+2013,US,Art & art history,30434,1842185,1
+2014,US,Art & art history,29313,1871593,1
+2015,US,Art & art history,28737,1896738,1
+2016,US,Art & art history,27288,1922517,1
+2017,US,Art & art history,25763,1958408,1
+2018,US,Art & art history,25013,1986834,1
+2019,US,Art & art history,24201,2005373,1
+2020,US,Art & art history,24213,2030424,1
+2021,US,Art & art history,23117,2059222,1
+2022,US,Art & art history,22930,2006695,1
+2023,US,Art & art history,22549,1958168,1
+2024,US,Art & art history,23002,1947164,1
+1984,US,Music,7858,967688,1
+1985,US,Music,7597,972238,1
+1986,US,Music,7166,980393,1
+1987,US,Music,6502,975551,1
+1988,US,Music,6374,979939,1
+1989,US,Music,6230,1006111,1
+1990,US,Music,6598,1040122,1
+1991,US,Music,6975,1091881,1
+1992,US,Music,7729,1137251,1
+1993,US,Music,7840,1166171,1
+1994,US,Music,8263,1169412,1
+1995,US,Music,8505,1161250,1
+1996,US,Music,8719,1159717,1
+1997,US,Music,9107,1166309,1
+1998,US,Music,9507,1181896,1
+1999,US,Music,9929,1200309,1
+2000,US,Music,10574,1234727,1
+2001,US,Music,11041,1240751,1
+2002,US,Music,11658,1288522,1
+2003,US,Music,12232,1345165,1
+2004,US,Music,13076,1395561,1
+2005,US,Music,13368,1435272,1
+2006,US,Music,13838,1478796,1
+2007,US,Music,14240,1520876,1
+2008,US,Music,14819,1564466,1
+2009,US,Music,15498,1602708,1
+2010,US,Music,14235,1643399,1
+2011,US,Music,14541,1716862,1
+2012,US,Music,14581,1793826,1
+2013,US,Music,15052,1842185,1
+2014,US,Music,15342,1871593,1
+2015,US,Music,15432,1896738,1
+2016,US,Music,14873,1922517,1
+2017,US,Music,15195,1958408,1
+2018,US,Music,15038,1986834,1
+2019,US,Music,14686,2005373,1
+2020,US,Music,14827,2030424,1
+2021,US,Music,14339,2059222,1
+2022,US,Music,14407,2006695,1
+2023,US,Music,14246,1958168,1
+2024,US,Music,14198,1947164,1
+1984,US,Business,222134,967688,1
+1985,US,Business,224624,972238,1
+1986,US,Business,229896,980393,1
+1987,US,Business,231072,975551,1
+1988,US,Business,233047,979939,1
+1989,US,Business,236176,1006111,1
+1990,US,Business,238925,1040122,1
+1991,US,Business,241104,1091881,1
+1992,US,Business,248393,1137251,1
+1993,US,Business,249917,1166171,1
+1994,US,Business,240584,1169412,1
+1995,US,Business,229017,1161250,1
+1996,US,Business,221952,1159717,1
+1997,US,Business,221371,1166309,1
+1998,US,Business,228266,1181896,1
+1999,US,Business,236541,1200309,1
+2000,US,Business,252605,1234727,1
+2001,US,Business,260377,1240751,1
+2002,US,Business,275614,1288522,1
+2003,US,Business,292434,1345165,1
+2004,US,Business,306075,1395561,1
+2005,US,Business,310596,1435272,1
+2006,US,Business,316755,1478796,1
+2007,US,Business,326725,1520876,1
+2008,US,Business,334835,1564466,0
+2009,US,Business,347330,1602708,0
+2010,US,Business,356626,1643399,0
+2011,US,Business,364171,1716862,0
+2012,US,Business,366499,1793826,0
+2013,US,Business,360035,1842185,0
+2014,US,Business,357290,1871593,0
+2015,US,Business,362932,1896738,0
+2016,US,Business,370815,1922517,0
+2017,US,Business,380344,1958408,0
+2018,US,Business,386625,1986834,0
+2019,US,Business,389023,2005373,0
+2020,US,Business,386651,2030424,0
+2021,US,Business,390207,2059222,0
+2022,US,Business,374206,2006695,0
+2023,US,Business,364314,1958168,0
+2024,US,Business,363956,1947164,0
+1984,US,Education,92249,967688,1
+1985,US,Education,87902,972238,1
+1986,US,Education,86930,980393,1
+1987,US,Education,80041,975551,1
+1988,US,Education,85144,979939,1
+1989,US,Education,90913,1006111,1
+1990,US,Education,99493,1040122,1
+1991,US,Education,110629,1091881,1
+1992,US,Education,107848,1137251,1
+1993,US,Education,107513,1166171,1
+1994,US,Education,107318,1169412,1
+1995,US,Education,105881,1161250,1
+1996,US,Education,105282,1159717,1
+1997,US,Education,104838,1166309,1
+1998,US,Education,105741,1181896,1
+1999,US,Education,107307,1200309,1
+2000,US,Education,107893,1234727,1
+2001,US,Education,105278,1240751,1
+2002,US,Education,106103,1288522,1
+2003,US,Education,105585,1345165,1
+2004,US,Education,105628,1395561,0
+2005,US,Education,105361,1435272,0
+2006,US,Education,106994,1478796,0
+2007,US,Education,105486,1520876,0
+2008,US,Education,102909,1564466,0
+2009,US,Education,101830,1602708,0
+2010,US,Education,100933,1643399,0
+2011,US,Education,104048,1716862,0
+2012,US,Education,105717,1793826,0
+2013,US,Education,104756,1842185,0
+2014,US,Education,98916,1871593,0
+2015,US,Education,91656,1896738,0
+2016,US,Education,87316,1922517,0
+2017,US,Education,85240,1958408,0
+2018,US,Education,82713,1986834,0
+2019,US,Education,83818,2005373,0
+2020,US,Education,84870,2030424,0
+2021,US,Education,89364,2059222,0
+2022,US,Education,89354,2006695,0
+2023,US,Education,87230,1958168,0
+2024,US,Education,87881,1947164,0
+1984,LAC,Biology,3704,56606,1
+1985,LAC,Biology,3591,55495,1
+1986,LAC,Biology,3604,54986,1
+1987,LAC,Biology,3179,50591,1
+1988,LAC,Biology,3184,51872,1
+1989,LAC,Biology,2928,53188,1
+1990,LAC,Biology,3188,54939,1
+1991,LAC,Biology,3619,61742,1
+1992,LAC,Biology,3859,63553,1
+1993,LAC,Biology,4005,62891,1
+1994,LAC,Biology,4217,60478,1
+1995,LAC,Biology,4694,59794,1
+1996,LAC,Biology,5083,61233,1
+1997,LAC,Biology,5186,61496,1
+1998,LAC,Biology,5276,61636,1
+1999,LAC,Biology,5171,63340,1
+2000,LAC,Biology,5024,63918,1
+2001,LAC,Biology,4620,63899,1
+2002,LAC,Biology,4460,65319,1
+2003,LAC,Biology,4363,66942,1
+2004,LAC,Biology,4365,68419,1
+2005,LAC,Biology,4433,68755,1
+2006,LAC,Biology,4449,69953,1
+2007,LAC,Biology,4671,70136,1
+2008,LAC,Biology,4848,71796,1
+2009,LAC,Biology,4724,70940,1
+2010,LAC,Biology,4911,71725,1
+2011,LAC,Biology,5026,73301,1
+2012,LAC,Biology,5339,73790,1
+2013,LAC,Biology,5468,74292,1
+2014,LAC,Biology,5592,74650,1
+2015,LAC,Biology,5735,74713,1
+2016,LAC,Biology,5874,73887,1
+2017,LAC,Biology,5761,73561,1
+2018,LAC,Biology,5722,73334,1
+2019,LAC,Biology,5346,72733,1
+2020,LAC,Biology,5317,72662,1
+2021,LAC,Biology,5306,68921,1
+2022,LAC,Biology,5304,69993,1
+2023,LAC,Biology,5096,66929,1
+2024,LAC,Biology,4726,65410,1
+1984,LAC,Biochemistry & molecular biology,0,56606,0
+1985,LAC,Biochemistry & molecular biology,0,55495,0
+1986,LAC,Biochemistry & molecular biology,0,54986,0
+1987,LAC,Biochemistry & molecular biology,0,50591,0
+1988,LAC,Biochemistry & molecular biology,0,51872,0
+1989,LAC,Biochemistry & molecular biology,0,53188,0
+1990,LAC,Biochemistry & molecular biology,0,54939,0
+1991,LAC,Biochemistry & molecular biology,0,61742,0
+1992,LAC,Biochemistry & molecular biology,150,63553,0
+1993,LAC,Biochemistry & molecular biology,180,62891,0
+1994,LAC,Biochemistry & molecular biology,194,60478,0
+1995,LAC,Biochemistry & molecular biology,241,59794,1
+1996,LAC,Biochemistry & molecular biology,336,61233,1
+1997,LAC,Biochemistry & molecular biology,368,61496,1
+1998,LAC,Biochemistry & molecular biology,343,61636,1
+1999,LAC,Biochemistry & molecular biology,321,63340,1
+2000,LAC,Biochemistry & molecular biology,355,63918,1
+2001,LAC,Biochemistry & molecular biology,378,63899,1
+2002,LAC,Biochemistry & molecular biology,316,65319,1
+2003,LAC,Biochemistry & molecular biology,473,66942,1
+2004,LAC,Biochemistry & molecular biology,504,68419,1
+2005,LAC,Biochemistry & molecular biology,541,68755,1
+2006,LAC,Biochemistry & molecular biology,620,69953,1
+2007,LAC,Biochemistry & molecular biology,660,70136,1
+2008,LAC,Biochemistry & molecular biology,692,71796,1
+2009,LAC,Biochemistry & molecular biology,702,70940,1
+2010,LAC,Biochemistry & molecular biology,766,71725,1
+2011,LAC,Biochemistry & molecular biology,816,73301,1
+2012,LAC,Biochemistry & molecular biology,882,73790,1
+2013,LAC,Biochemistry & molecular biology,928,74292,1
+2014,LAC,Biochemistry & molecular biology,966,74650,1
+2015,LAC,Biochemistry & molecular biology,1061,74713,1
+2016,LAC,Biochemistry & molecular biology,1126,73887,1
+2017,LAC,Biochemistry & molecular biology,1108,73561,1
+2018,LAC,Biochemistry & molecular biology,1125,73334,1
+2019,LAC,Biochemistry & molecular biology,1191,72733,1
+2020,LAC,Biochemistry & molecular biology,1222,72662,1
+2021,LAC,Biochemistry & molecular biology,1171,68921,1
+2022,LAC,Biochemistry & molecular biology,1267,69993,1
+2023,LAC,Biochemistry & molecular biology,1180,66929,1
+2024,LAC,Biochemistry & molecular biology,1180,65410,1
+1984,LAC,Chemistry,1631,56606,1
+1985,LAC,Chemistry,1549,55495,1
+1986,LAC,Chemistry,1364,54986,1
+1987,LAC,Chemistry,1214,50591,1
+1988,LAC,Chemistry,1180,51872,1
+1989,LAC,Chemistry,1096,53188,1
+1990,LAC,Chemistry,1062,54939,1
+1991,LAC,Chemistry,1187,61742,1
+1992,LAC,Chemistry,1258,63553,1
+1993,LAC,Chemistry,1199,62891,1
+1994,LAC,Chemistry,1206,60478,1
+1995,LAC,Chemistry,1318,59794,1
+1996,LAC,Chemistry,1413,61233,1
+1997,LAC,Chemistry,1477,61496,1
+1998,LAC,Chemistry,1323,61636,1
+1999,LAC,Chemistry,1311,63340,1
+2000,LAC,Chemistry,1339,63918,1
+2001,LAC,Chemistry,1269,63899,1
+2002,LAC,Chemistry,1162,65319,1
+2003,LAC,Chemistry,1195,66942,1
+2004,LAC,Chemistry,1225,68419,1
+2005,LAC,Chemistry,1302,68755,1
+2006,LAC,Chemistry,1269,69953,1
+2007,LAC,Chemistry,1301,70136,1
+2008,LAC,Chemistry,1314,71796,1
+2009,LAC,Chemistry,1403,70940,1
+2010,LAC,Chemistry,1380,71725,1
+2011,LAC,Chemistry,1360,73301,1
+2012,LAC,Chemistry,1419,73790,1
+2013,LAC,Chemistry,1556,74292,1
+2014,LAC,Chemistry,1531,74650,1
+2015,LAC,Chemistry,1548,74713,1
+2016,LAC,Chemistry,1581,73887,1
+2017,LAC,Chemistry,1574,73561,1
+2018,LAC,Chemistry,1545,73334,1
+2019,LAC,Chemistry,1450,72733,1
+2020,LAC,Chemistry,1400,72662,1
+2021,LAC,Chemistry,1330,68921,1
+2022,LAC,Chemistry,1335,69993,1
+2023,LAC,Chemistry,1175,66929,1
+2024,LAC,Chemistry,1175,65410,1
+1984,LAC,Physics,670,56606,1
+1985,LAC,Physics,659,55495,1
+1986,LAC,Physics,651,54986,1
+1987,LAC,Physics,575,50591,1
+1988,LAC,Physics,589,51872,1
+1989,LAC,Physics,623,53188,1
+1990,LAC,Physics,562,54939,1
+1991,LAC,Physics,700,61742,1
+1992,LAC,Physics,681,63553,1
+1993,LAC,Physics,690,62891,1
+1994,LAC,Physics,608,60478,1
+1995,LAC,Physics,642,59794,1
+1996,LAC,Physics,609,61233,1
+1997,LAC,Physics,602,61496,1
+1998,LAC,Physics,602,61636,1
+1999,LAC,Physics,572,63340,1
+2000,LAC,Physics,584,63918,1
+2001,LAC,Physics,639,63899,1
+2002,LAC,Physics,641,65319,1
+2003,LAC,Physics,650,66942,1
+2004,LAC,Physics,699,68419,1
+2005,LAC,Physics,630,68755,1
+2006,LAC,Physics,743,69953,1
+2007,LAC,Physics,728,70136,1
+2008,LAC,Physics,786,71796,1
+2009,LAC,Physics,747,70940,1
+2010,LAC,Physics,738,71725,1
+2011,LAC,Physics,745,73301,1
+2012,LAC,Physics,830,73790,1
+2013,LAC,Physics,862,74292,1
+2014,LAC,Physics,849,74650,1
+2015,LAC,Physics,954,74713,1
+2016,LAC,Physics,991,73887,1
+2017,LAC,Physics,1004,73561,1
+2018,LAC,Physics,1035,73334,1
+2019,LAC,Physics,1023,72733,1
+2020,LAC,Physics,1011,72662,1
+2021,LAC,Physics,946,68921,1
+2022,LAC,Physics,930,69993,1
+2023,LAC,Physics,898,66929,1
+2024,LAC,Physics,833,65410,1
+1984,LAC,"Physical sciences, general/other",153,56606,1
+1985,LAC,"Physical sciences, general/other",325,55495,1
+1986,LAC,"Physical sciences, general/other",221,54986,1
+1987,LAC,"Physical sciences, general/other",285,50591,1
+1988,LAC,"Physical sciences, general/other",131,51872,1
+1989,LAC,"Physical sciences, general/other",131,53188,1
+1990,LAC,"Physical sciences, general/other",108,54939,1
+1991,LAC,"Physical sciences, general/other",113,61742,1
+1992,LAC,"Physical sciences, general/other",98,63553,1
+1993,LAC,"Physical sciences, general/other",102,62891,1
+1994,LAC,"Physical sciences, general/other",102,60478,1
+1995,LAC,"Physical sciences, general/other",92,59794,1
+1996,LAC,"Physical sciences, general/other",64,61233,1
+1997,LAC,"Physical sciences, general/other",103,61496,0
+1998,LAC,"Physical sciences, general/other",75,61636,0
+1999,LAC,"Physical sciences, general/other",63,63340,0
+2000,LAC,"Physical sciences, general/other",70,63918,0
+2001,LAC,"Physical sciences, general/other",65,63899,0
+2002,LAC,"Physical sciences, general/other",70,65319,0
+2003,LAC,"Physical sciences, general/other",76,66942,0
+2004,LAC,"Physical sciences, general/other",60,68419,0
+2005,LAC,"Physical sciences, general/other",72,68755,0
+2006,LAC,"Physical sciences, general/other",61,69953,0
+2007,LAC,"Physical sciences, general/other",58,70136,0
+2008,LAC,"Physical sciences, general/other",72,71796,0
+2009,LAC,"Physical sciences, general/other",65,70940,0
+2010,LAC,"Physical sciences, general/other",89,71725,0
+2011,LAC,"Physical sciences, general/other",111,73301,0
+2012,LAC,"Physical sciences, general/other",84,73790,0
+2013,LAC,"Physical sciences, general/other",96,74292,0
+2014,LAC,"Physical sciences, general/other",100,74650,0
+2015,LAC,"Physical sciences, general/other",111,74713,0
+2016,LAC,"Physical sciences, general/other",90,73887,0
+2017,LAC,"Physical sciences, general/other",105,73561,0
+2018,LAC,"Physical sciences, general/other",62,73334,0
+2019,LAC,"Physical sciences, general/other",61,72733,0
+2020,LAC,"Physical sciences, general/other",65,72662,0
+2021,LAC,"Physical sciences, general/other",68,68921,0
+2022,LAC,"Physical sciences, general/other",61,69993,0
+2023,LAC,"Physical sciences, general/other",61,66929,0
+2024,LAC,"Physical sciences, general/other",59,65410,0
+1984,LAC,Mathematics,1564,56606,1
+1985,LAC,Mathematics,1516,55495,1
+1986,LAC,Mathematics,1614,54986,1
+1987,LAC,Mathematics,1387,50591,1
+1988,LAC,Mathematics,1389,51872,1
+1989,LAC,Mathematics,1310,53188,1
+1990,LAC,Mathematics,1254,54939,1
+1991,LAC,Mathematics,1318,61742,1
+1992,LAC,Mathematics,1419,63553,1
+1993,LAC,Mathematics,1361,62891,1
+1994,LAC,Mathematics,1325,60478,1
+1995,LAC,Mathematics,1252,59794,1
+1996,LAC,Mathematics,1128,61233,1
+1997,LAC,Mathematics,1213,61496,1
+1998,LAC,Mathematics,1210,61636,1
+1999,LAC,Mathematics,1255,63340,1
+2000,LAC,Mathematics,1167,63918,1
+2001,LAC,Mathematics,1233,63899,1
+2002,LAC,Mathematics,1344,65319,1
+2003,LAC,Mathematics,1363,66942,1
+2004,LAC,Mathematics,1370,68419,1
+2005,LAC,Mathematics,1471,68755,1
+2006,LAC,Mathematics,1463,69953,1
+2007,LAC,Mathematics,1447,70136,1
+2008,LAC,Mathematics,1450,71796,1
+2009,LAC,Mathematics,1370,70940,1
+2010,LAC,Mathematics,1476,71725,1
+2011,LAC,Mathematics,1523,73301,1
+2012,LAC,Mathematics,1585,73790,1
+2013,LAC,Mathematics,1772,74292,1
+2014,LAC,Mathematics,1704,74650,1
+2015,LAC,Mathematics,1698,74713,1
+2016,LAC,Mathematics,1788,73887,1
+2017,LAC,Mathematics,1778,73561,1
+2018,LAC,Mathematics,1836,73334,1
+2019,LAC,Mathematics,1806,72733,1
+2020,LAC,Mathematics,1709,72662,1
+2021,LAC,Mathematics,1549,68921,1
+2022,LAC,Mathematics,1563,69993,1
+2023,LAC,Mathematics,1514,66929,1
+2024,LAC,Mathematics,1297,65410,1
+1984,LAC,Computer science,869,56606,0
+1985,LAC,Computer science,1045,55495,0
+1986,LAC,Computer science,1129,54986,1
+1987,LAC,Computer science,876,50591,1
+1988,LAC,Computer science,794,51872,1
+1989,LAC,Computer science,682,53188,1
+1990,LAC,Computer science,669,54939,1
+1991,LAC,Computer science,704,61742,1
+1992,LAC,Computer science,697,63553,1
+1993,LAC,Computer science,744,62891,1
+1994,LAC,Computer science,672,60478,1
+1995,LAC,Computer science,629,59794,1
+1996,LAC,Computer science,748,61233,1
+1997,LAC,Computer science,845,61496,1
+1998,LAC,Computer science,824,61636,1
+1999,LAC,Computer science,1006,63340,1
+2000,LAC,Computer science,1196,63918,1
+2001,LAC,Computer science,1394,63899,1
+2002,LAC,Computer science,1548,65319,1
+2003,LAC,Computer science,1616,66942,1
+2004,LAC,Computer science,1529,68419,1
+2005,LAC,Computer science,1311,68755,1
+2006,LAC,Computer science,1020,69953,1
+2007,LAC,Computer science,934,70136,1
+2008,LAC,Computer science,860,71796,1
+2009,LAC,Computer science,884,70940,1
+2010,LAC,Computer science,882,71725,1
+2011,LAC,Computer science,973,73301,1
+2012,LAC,Computer science,1050,73790,1
+2013,LAC,Computer science,1133,74292,1
+2014,LAC,Computer science,1346,74650,1
+2015,LAC,Computer science,1600,74713,1
+2016,LAC,Computer science,1799,73887,1
+2017,LAC,Computer science,1882,73561,1
+2018,LAC,Computer science,2099,73334,1
+2019,LAC,Computer science,2397,72733,1
+2020,LAC,Computer science,2571,72662,1
+2021,LAC,Computer science,2446,68921,1
+2022,LAC,Computer science,2516,69993,1
+2023,LAC,Computer science,2644,66929,1
+2024,LAC,Computer science,2677,65410,1
+1984,LAC,Computer science & mathematics,0,56606,0
+1985,LAC,Computer science & mathematics,0,55495,0
+1986,LAC,Computer science & mathematics,0,54986,0
+1987,LAC,Computer science & mathematics,31,50591,0
+1988,LAC,Computer science & mathematics,61,51872,0
+1989,LAC,Computer science & mathematics,43,53188,0
+1990,LAC,Computer science & mathematics,41,54939,0
+1991,LAC,Computer science & mathematics,49,61742,0
+1992,LAC,Computer science & mathematics,79,63553,0
+1993,LAC,Computer science & mathematics,56,62891,0
+1994,LAC,Computer science & mathematics,81,60478,0
+1995,LAC,Computer science & mathematics,76,59794,0
+1996,LAC,Computer science & mathematics,66,61233,0
+1997,LAC,Computer science & mathematics,50,61496,0
+1998,LAC,Computer science & mathematics,55,61636,0
+1999,LAC,Computer science & mathematics,72,63340,0
+2000,LAC,Computer science & mathematics,61,63918,0
+2001,LAC,Computer science & mathematics,58,63899,0
+2002,LAC,Computer science & mathematics,55,65319,0
+2003,LAC,Computer science & mathematics,55,66942,0
+2004,LAC,Computer science & mathematics,70,68419,0
+2005,LAC,Computer science & mathematics,43,68755,0
+2006,LAC,Computer science & mathematics,40,69953,0
+2007,LAC,Computer science & mathematics,40,70136,0
+2008,LAC,Computer science & mathematics,32,71796,0
+2009,LAC,Computer science & mathematics,29,70940,0
+2010,LAC,Computer science & mathematics,19,71725,0
+2011,LAC,Computer science & mathematics,23,73301,0
+2012,LAC,Computer science & mathematics,21,73790,0
+2013,LAC,Computer science & mathematics,31,74292,1
+2014,LAC,Computer science & mathematics,29,74650,1
+2015,LAC,Computer science & mathematics,43,74713,1
+2016,LAC,Computer science & mathematics,43,73887,1
+2017,LAC,Computer science & mathematics,48,73561,1
+2018,LAC,Computer science & mathematics,44,73334,1
+2019,LAC,Computer science & mathematics,62,72733,1
+2020,LAC,Computer science & mathematics,71,72662,1
+2021,LAC,Computer science & mathematics,72,68921,1
+2022,LAC,Computer science & mathematics,91,69993,1
+2023,LAC,Computer science & mathematics,78,66929,1
+2024,LAC,Computer science & mathematics,95,65410,1
+1984,LAC,Environmental studies,0,56606,0
+1985,LAC,Environmental studies,0,55495,0
+1986,LAC,Environmental studies,0,54986,0
+1987,LAC,Environmental studies,0,50591,0
+1988,LAC,Environmental studies,0,51872,0
+1989,LAC,Environmental studies,0,53188,0
+1990,LAC,Environmental studies,0,54939,0
+1991,LAC,Environmental studies,0,61742,0
+1992,LAC,Environmental studies,47,63553,0
+1993,LAC,Environmental studies,104,62891,0
+1994,LAC,Environmental studies,152,60478,0
+1995,LAC,Environmental studies,271,59794,0
+1996,LAC,Environmental studies,312,61233,0
+1997,LAC,Environmental studies,394,61496,0
+1998,LAC,Environmental studies,479,61636,0
+1999,LAC,Environmental studies,548,63340,1
+2000,LAC,Environmental studies,596,63918,1
+2001,LAC,Environmental studies,571,63899,1
+2002,LAC,Environmental studies,542,65319,1
+2003,LAC,Environmental studies,315,66942,1
+2004,LAC,Environmental studies,621,68419,1
+2005,LAC,Environmental studies,609,68755,1
+2006,LAC,Environmental studies,682,69953,1
+2007,LAC,Environmental studies,669,70136,1
+2008,LAC,Environmental studies,773,71796,1
+2009,LAC,Environmental studies,840,70940,1
+2010,LAC,Environmental studies,937,71725,1
+2011,LAC,Environmental studies,1149,73301,1
+2012,LAC,Environmental studies,1246,73790,1
+2013,LAC,Environmental studies,1396,74292,1
+2014,LAC,Environmental studies,1380,74650,1
+2015,LAC,Environmental studies,1443,74713,1
+2016,LAC,Environmental studies,1477,73887,1
+2017,LAC,Environmental studies,1471,73561,1
+2018,LAC,Environmental studies,1559,73334,1
+2019,LAC,Environmental studies,1572,72733,1
+2020,LAC,Environmental studies,1622,72662,1
+2021,LAC,Environmental studies,1637,68921,1
+2022,LAC,Environmental studies,1686,69993,1
+2023,LAC,Environmental studies,1674,66929,1
+2024,LAC,Environmental studies,1673,65410,1
+1984,LAC,East Asian studies,107,56606,0
+1985,LAC,East Asian studies,128,55495,0
+1986,LAC,East Asian studies,189,54986,0
+1987,LAC,East Asian studies,149,50591,0
+1988,LAC,East Asian studies,161,51872,0
+1989,LAC,East Asian studies,221,53188,0
+1990,LAC,East Asian studies,258,54939,0
+1991,LAC,East Asian studies,316,61742,0
+1992,LAC,East Asian studies,355,63553,0
+1993,LAC,East Asian studies,311,62891,0
+1994,LAC,East Asian studies,261,60478,0
+1995,LAC,East Asian studies,227,59794,1
+1996,LAC,East Asian studies,255,61233,1
+1997,LAC,East Asian studies,267,61496,1
+1998,LAC,East Asian studies,257,61636,1
+1999,LAC,East Asian studies,245,63340,1
+2000,LAC,East Asian studies,257,63918,1
+2001,LAC,East Asian studies,204,63899,1
+2002,LAC,East Asian studies,232,65319,1
+2003,LAC,East Asian studies,188,66942,1
+2004,LAC,East Asian studies,206,68419,1
+2005,LAC,East Asian studies,240,68755,1
+2006,LAC,East Asian studies,229,69953,1
+2007,LAC,East Asian studies,289,70136,1
+2008,LAC,East Asian studies,291,71796,1
+2009,LAC,East Asian studies,323,70940,1
+2010,LAC,East Asian studies,317,71725,1
+2011,LAC,East Asian studies,300,73301,1
+2012,LAC,East Asian studies,295,73790,1
+2013,LAC,East Asian studies,289,74292,1
+2014,LAC,East Asian studies,269,74650,1
+2015,LAC,East Asian studies,238,74713,1
+2016,LAC,East Asian studies,221,73887,1
+2017,LAC,East Asian studies,210,73561,1
+2018,LAC,East Asian studies,192,73334,1
+2019,LAC,East Asian studies,180,72733,1
+2020,LAC,East Asian studies,164,72662,1
+2021,LAC,East Asian studies,149,68921,1
+2022,LAC,East Asian studies,133,69993,1
+2023,LAC,East Asian studies,120,66929,1
+2024,LAC,East Asian studies,120,65410,1
+1984,LAC,English,4012,56606,1
+1985,LAC,English,3800,55495,1
+1986,LAC,English,4026,54986,1
+1987,LAC,English,3755,50591,1
+1988,LAC,English,3966,51872,1
+1989,LAC,English,4264,53188,1
+1990,LAC,English,4583,54939,1
+1991,LAC,English,5289,61742,1
+1992,LAC,English,5346,63553,1
+1993,LAC,English,5286,62891,1
+1994,LAC,English,4746,60478,1
+1995,LAC,English,4517,59794,1
+1996,LAC,English,4689,61233,1
+1997,LAC,English,4423,61496,1
+1998,LAC,English,4352,61636,1
+1999,LAC,English,4432,63340,1
+2000,LAC,English,4493,63918,1
+2001,LAC,English,4476,63899,1
+2002,LAC,English,4344,65319,1
+2003,LAC,English,4412,66942,1
+2004,LAC,English,4577,68419,1
+2005,LAC,English,4503,68755,1
+2006,LAC,English,4583,69953,1
+2007,LAC,English,4521,70136,1
+2008,LAC,English,4436,71796,1
+2009,LAC,English,4212,70940,1
+2010,LAC,English,4204,71725,1
+2011,LAC,English,4265,73301,1
+2012,LAC,English,4157,73790,1
+2013,LAC,English,4023,74292,1
+2014,LAC,English,3619,74650,1
+2015,LAC,English,3446,74713,1
+2016,LAC,English,3251,73887,1
+2017,LAC,English,3090,73561,1
+2018,LAC,English,2975,73334,1
+2019,LAC,English,2811,72733,1
+2020,LAC,English,2789,72662,1
+2021,LAC,English,2509,68921,1
+2022,LAC,English,2335,69993,1
+2023,LAC,English,2211,66929,1
+2024,LAC,English,2086,65410,1
+1984,LAC,World languages (general),106,56606,1
+1985,LAC,World languages (general),99,55495,1
+1986,LAC,World languages (general),93,54986,1
+1987,LAC,World languages (general),82,50591,1
+1988,LAC,World languages (general),85,51872,1
+1989,LAC,World languages (general),60,53188,1
+1990,LAC,World languages (general),113,54939,1
+1991,LAC,World languages (general),113,61742,1
+1992,LAC,World languages (general),128,63553,1
+1993,LAC,World languages (general),123,62891,1
+1994,LAC,World languages (general),122,60478,1
+1995,LAC,World languages (general),124,59794,1
+1996,LAC,World languages (general),125,61233,1
+1997,LAC,World languages (general),113,61496,1
+1998,LAC,World languages (general),114,61636,1
+1999,LAC,World languages (general),104,63340,1
+2000,LAC,World languages (general),133,63918,1
+2001,LAC,World languages (general),116,63899,1
+2002,LAC,World languages (general),128,65319,1
+2003,LAC,World languages (general),253,66942,1
+2004,LAC,World languages (general),250,68419,1
+2005,LAC,World languages (general),253,68755,1
+2006,LAC,World languages (general),288,69953,1
+2007,LAC,World languages (general),355,70136,1
+2008,LAC,World languages (general),345,71796,1
+2009,LAC,World languages (general),238,70940,1
+2010,LAC,World languages (general),249,71725,1
+2011,LAC,World languages (general),272,73301,1
+2012,LAC,World languages (general),263,73790,1
+2013,LAC,World languages (general),255,74292,1
+2014,LAC,World languages (general),206,74650,1
+2015,LAC,World languages (general),243,74713,1
+2016,LAC,World languages (general),235,73887,1
+2017,LAC,World languages (general),173,73561,1
+2018,LAC,World languages (general),216,73334,1
+2019,LAC,World languages (general),244,72733,1
+2020,LAC,World languages (general),212,72662,1
+2021,LAC,World languages (general),187,68921,1
+2022,LAC,World languages (general),205,69993,1
+2023,LAC,World languages (general),180,66929,1
+2024,LAC,World languages (general),175,65410,1
+1984,LAC,French,584,56606,1
+1985,LAC,French,620,55495,1
+1986,LAC,French,602,54986,1
+1987,LAC,French,474,50591,1
+1988,LAC,French,492,51872,1
+1989,LAC,French,570,53188,1
+1990,LAC,French,523,54939,1
+1991,LAC,French,710,61742,1
+1992,LAC,French,656,63553,1
+1993,LAC,French,589,62891,1
+1994,LAC,French,577,60478,1
+1995,LAC,French,537,59794,1
+1996,LAC,French,487,61233,1
+1997,LAC,French,512,61496,1
+1998,LAC,French,495,61636,1
+1999,LAC,French,491,63340,1
+2000,LAC,French,476,63918,1
+2001,LAC,French,441,63899,1
+2002,LAC,French,473,65319,1
+2003,LAC,French,440,66942,1
+2004,LAC,French,473,68419,1
+2005,LAC,French,481,68755,1
+2006,LAC,French,487,69953,1
+2007,LAC,French,471,70136,1
+2008,LAC,French,487,71796,1
+2009,LAC,French,468,70940,1
+2010,LAC,French,493,71725,1
+2011,LAC,French,494,73301,1
+2012,LAC,French,441,73790,1
+2013,LAC,French,445,74292,1
+2014,LAC,French,419,74650,1
+2015,LAC,French,421,74713,1
+2016,LAC,French,348,73887,1
+2017,LAC,French,338,73561,1
+2018,LAC,French,332,73334,1
+2019,LAC,French,293,72733,1
+2020,LAC,French,279,72662,1
+2021,LAC,French,265,68921,1
+2022,LAC,French,216,69993,1
+2023,LAC,French,206,66929,1
+2024,LAC,French,165,65410,1
+1984,LAC,German,257,56606,1
+1985,LAC,German,277,55495,1
+1986,LAC,German,278,54986,1
+1987,LAC,German,213,50591,1
+1988,LAC,German,235,51872,1
+1989,LAC,German,247,53188,1
+1990,LAC,German,226,54939,1
+1991,LAC,German,297,61742,1
+1992,LAC,German,328,63553,1
+1993,LAC,German,300,62891,1
+1994,LAC,German,290,60478,1
+1995,LAC,German,228,59794,1
+1996,LAC,German,220,61233,1
+1997,LAC,German,230,61496,1
+1998,LAC,German,213,61636,1
+1999,LAC,German,245,63340,1
+2000,LAC,German,192,63918,1
+2001,LAC,German,212,63899,1
+2002,LAC,German,191,65319,1
+2003,LAC,German,191,66942,1
+2004,LAC,German,210,68419,1
+2005,LAC,German,187,68755,1
+2006,LAC,German,196,69953,1
+2007,LAC,German,199,70136,1
+2008,LAC,German,171,71796,1
+2009,LAC,German,199,70940,1
+2010,LAC,German,189,71725,1
+2011,LAC,German,186,73301,1
+2012,LAC,German,198,73790,1
+2013,LAC,German,161,74292,1
+2014,LAC,German,185,74650,1
+2015,LAC,German,158,74713,1
+2016,LAC,German,165,73887,1
+2017,LAC,German,147,73561,1
+2018,LAC,German,134,73334,1
+2019,LAC,German,143,72733,1
+2020,LAC,German,131,72662,1
+2021,LAC,German,108,68921,1
+2022,LAC,German,108,69993,1
+2023,LAC,German,76,66929,1
+2024,LAC,German,97,65410,1
+1984,LAC,Hispanic studies (Spanish),441,56606,1
+1985,LAC,Hispanic studies (Spanish),488,55495,1
+1986,LAC,Hispanic studies (Spanish),483,54986,1
+1987,LAC,Hispanic studies (Spanish),410,50591,1
+1988,LAC,Hispanic studies (Spanish),400,51872,1
+1989,LAC,Hispanic studies (Spanish),446,53188,1
+1990,LAC,Hispanic studies (Spanish),516,54939,1
+1991,LAC,Hispanic studies (Spanish),583,61742,1
+1992,LAC,Hispanic studies (Spanish),636,63553,1
+1993,LAC,Hispanic studies (Spanish),639,62891,1
+1994,LAC,Hispanic studies (Spanish),621,60478,1
+1995,LAC,Hispanic studies (Spanish),599,59794,1
+1996,LAC,Hispanic studies (Spanish),703,61233,1
+1997,LAC,Hispanic studies (Spanish),743,61496,1
+1998,LAC,Hispanic studies (Spanish),777,61636,1
+1999,LAC,Hispanic studies (Spanish),776,63340,1
+2000,LAC,Hispanic studies (Spanish),791,63918,1
+2001,LAC,Hispanic studies (Spanish),799,63899,1
+2002,LAC,Hispanic studies (Spanish),753,65319,1
+2003,LAC,Hispanic studies (Spanish),805,66942,1
+2004,LAC,Hispanic studies (Spanish),853,68419,1
+2005,LAC,Hispanic studies (Spanish),874,68755,1
+2006,LAC,Hispanic studies (Spanish),935,69953,1
+2007,LAC,Hispanic studies (Spanish),942,70136,1
+2008,LAC,Hispanic studies (Spanish),983,71796,1
+2009,LAC,Hispanic studies (Spanish),982,70940,1
+2010,LAC,Hispanic studies (Spanish),910,71725,1
+2011,LAC,Hispanic studies (Spanish),929,73301,1
+2012,LAC,Hispanic studies (Spanish),836,73790,1
+2013,LAC,Hispanic studies (Spanish),857,74292,1
+2014,LAC,Hispanic studies (Spanish),791,74650,1
+2015,LAC,Hispanic studies (Spanish),809,74713,1
+2016,LAC,Hispanic studies (Spanish),689,73887,1
+2017,LAC,Hispanic studies (Spanish),695,73561,1
+2018,LAC,Hispanic studies (Spanish),664,73334,1
+2019,LAC,Hispanic studies (Spanish),568,72733,1
+2020,LAC,Hispanic studies (Spanish),604,72662,1
+2021,LAC,Hispanic studies (Spanish),562,68921,1
+2022,LAC,Hispanic studies (Spanish),488,69993,1
+2023,LAC,Hispanic studies (Spanish),443,66929,1
+2024,LAC,Hispanic studies (Spanish),347,65410,1
+1984,LAC,Classics,0,56606,0
+1985,LAC,Classics,0,55495,0
+1986,LAC,Classics,0,54986,0
+1987,LAC,Classics,0,50591,0
+1988,LAC,Classics,0,51872,0
+1989,LAC,Classics,0,53188,0
+1990,LAC,Classics,0,54939,0
+1991,LAC,Classics,0,61742,0
+1992,LAC,Classics,208,63553,0
+1993,LAC,Classics,229,62891,0
+1994,LAC,Classics,221,60478,0
+1995,LAC,Classics,204,59794,0
+1996,LAC,Classics,207,61233,0
+1997,LAC,Classics,217,61496,0
+1998,LAC,Classics,220,61636,0
+1999,LAC,Classics,233,63340,0
+2000,LAC,Classics,239,63918,0
+2001,LAC,Classics,248,63899,0
+2002,LAC,Classics,286,65319,0
+2003,LAC,Classics,278,66942,0
+2004,LAC,Classics,296,68419,0
+2005,LAC,Classics,301,68755,0
+2006,LAC,Classics,314,69953,0
+2007,LAC,Classics,363,70136,0
+2008,LAC,Classics,342,71796,0
+2009,LAC,Classics,323,70940,0
+2010,LAC,Classics,337,71725,0
+2011,LAC,Classics,343,73301,0
+2012,LAC,Classics,329,73790,0
+2013,LAC,Classics,320,74292,1
+2014,LAC,Classics,262,74650,1
+2015,LAC,Classics,296,74713,1
+2016,LAC,Classics,270,73887,1
+2017,LAC,Classics,264,73561,1
+2018,LAC,Classics,270,73334,1
+2019,LAC,Classics,249,72733,1
+2020,LAC,Classics,254,72662,1
+2021,LAC,Classics,241,68921,1
+2022,LAC,Classics,246,69993,1
+2023,LAC,Classics,207,66929,1
+2024,LAC,Classics,203,65410,1
+1984,LAC,Liberal arts & student-designed,2810,56606,1
+1985,LAC,Liberal arts & student-designed,2479,55495,1
+1986,LAC,Liberal arts & student-designed,2707,54986,1
+1987,LAC,Liberal arts & student-designed,2632,50591,1
+1988,LAC,Liberal arts & student-designed,2670,51872,1
+1989,LAC,Liberal arts & student-designed,2894,53188,1
+1990,LAC,Liberal arts & student-designed,2816,54939,1
+1991,LAC,Liberal arts & student-designed,3006,61742,1
+1992,LAC,Liberal arts & student-designed,3152,63553,1
+1993,LAC,Liberal arts & student-designed,3563,62891,1
+1994,LAC,Liberal arts & student-designed,3476,60478,1
+1995,LAC,Liberal arts & student-designed,3497,59794,1
+1996,LAC,Liberal arts & student-designed,3290,61233,1
+1997,LAC,Liberal arts & student-designed,3077,61496,1
+1998,LAC,Liberal arts & student-designed,3526,61636,1
+1999,LAC,Liberal arts & student-designed,3548,63340,1
+2000,LAC,Liberal arts & student-designed,3462,63918,1
+2001,LAC,Liberal arts & student-designed,3343,63899,1
+2002,LAC,Liberal arts & student-designed,3499,65319,1
+2003,LAC,Liberal arts & student-designed,2572,66942,1
+2004,LAC,Liberal arts & student-designed,2644,68419,1
+2005,LAC,Liberal arts & student-designed,2671,68755,1
+2006,LAC,Liberal arts & student-designed,2965,69953,1
+2007,LAC,Liberal arts & student-designed,2983,70136,1
+2008,LAC,Liberal arts & student-designed,2973,71796,1
+2009,LAC,Liberal arts & student-designed,2969,70940,1
+2010,LAC,Liberal arts & student-designed,2855,71725,1
+2011,LAC,Liberal arts & student-designed,2985,73301,1
+2012,LAC,Liberal arts & student-designed,3090,73790,1
+2013,LAC,Liberal arts & student-designed,3048,74292,1
+2014,LAC,Liberal arts & student-designed,2954,74650,1
+2015,LAC,Liberal arts & student-designed,2897,74713,1
+2016,LAC,Liberal arts & student-designed,2682,73887,1
+2017,LAC,Liberal arts & student-designed,2795,73561,1
+2018,LAC,Liberal arts & student-designed,2768,73334,1
+2019,LAC,Liberal arts & student-designed,2547,72733,0
+2020,LAC,Liberal arts & student-designed,2420,72662,0
+2021,LAC,Liberal arts & student-designed,2208,68921,0
+2022,LAC,Liberal arts & student-designed,2119,69993,0
+2023,LAC,Liberal arts & student-designed,1936,66929,0
+2024,LAC,Liberal arts & student-designed,1957,65410,0
+1984,LAC,Philosophy,653,56606,1
+1985,LAC,Philosophy,659,55495,1
+1986,LAC,Philosophy,646,54986,1
+1987,LAC,Philosophy,541,50591,1
+1988,LAC,Philosophy,660,51872,1
+1989,LAC,Philosophy,707,53188,1
+1990,LAC,Philosophy,800,54939,1
+1991,LAC,Philosophy,977,61742,1
+1992,LAC,Philosophy,904,63553,1
+1993,LAC,Philosophy,872,62891,1
+1994,LAC,Philosophy,778,60478,1
+1995,LAC,Philosophy,746,59794,1
+1996,LAC,Philosophy,750,61233,1
+1997,LAC,Philosophy,782,61496,1
+1998,LAC,Philosophy,765,61636,1
+1999,LAC,Philosophy,764,63340,1
+2000,LAC,Philosophy,770,63918,1
+2001,LAC,Philosophy,767,63899,1
+2002,LAC,Philosophy,814,65319,1
+2003,LAC,Philosophy,867,66942,1
+2004,LAC,Philosophy,979,68419,1
+2005,LAC,Philosophy,984,68755,1
+2006,LAC,Philosophy,985,69953,1
+2007,LAC,Philosophy,960,70136,1
+2008,LAC,Philosophy,1032,71796,1
+2009,LAC,Philosophy,1034,70940,1
+2010,LAC,Philosophy,950,71725,1
+2011,LAC,Philosophy,964,73301,1
+2012,LAC,Philosophy,938,73790,1
+2013,LAC,Philosophy,990,74292,1
+2014,LAC,Philosophy,883,74650,1
+2015,LAC,Philosophy,823,74713,1
+2016,LAC,Philosophy,764,73887,1
+2017,LAC,Philosophy,707,73561,1
+2018,LAC,Philosophy,728,73334,1
+2019,LAC,Philosophy,755,72733,1
+2020,LAC,Philosophy,751,72662,1
+2021,LAC,Philosophy,696,68921,1
+2022,LAC,Philosophy,721,69993,1
+2023,LAC,Philosophy,678,66929,1
+2024,LAC,Philosophy,610,65410,1
+1984,LAC,Religious studies,601,56606,1
+1985,LAC,Religious studies,637,55495,1
+1986,LAC,Religious studies,522,54986,1
+1987,LAC,Religious studies,497,50591,1
+1988,LAC,Religious studies,427,51872,1
+1989,LAC,Religious studies,471,53188,1
+1990,LAC,Religious studies,458,54939,1
+1991,LAC,Religious studies,602,61742,1
+1992,LAC,Religious studies,623,63553,1
+1993,LAC,Religious studies,679,62891,1
+1994,LAC,Religious studies,648,60478,1
+1995,LAC,Religious studies,576,59794,1
+1996,LAC,Religious studies,602,61233,1
+1997,LAC,Religious studies,622,61496,1
+1998,LAC,Religious studies,702,61636,1
+1999,LAC,Religious studies,712,63340,1
+2000,LAC,Religious studies,715,63918,1
+2001,LAC,Religious studies,682,63899,1
+2002,LAC,Religious studies,804,65319,1
+2003,LAC,Religious studies,846,66942,1
+2004,LAC,Religious studies,953,68419,1
+2005,LAC,Religious studies,915,68755,1
+2006,LAC,Religious studies,959,69953,1
+2007,LAC,Religious studies,922,70136,1
+2008,LAC,Religious studies,897,71796,1
+2009,LAC,Religious studies,877,70940,1
+2010,LAC,Religious studies,862,71725,1
+2011,LAC,Religious studies,947,73301,1
+2012,LAC,Religious studies,748,73790,1
+2013,LAC,Religious studies,761,74292,1
+2014,LAC,Religious studies,809,74650,1
+2015,LAC,Religious studies,653,74713,1
+2016,LAC,Religious studies,601,73887,1
+2017,LAC,Religious studies,539,73561,1
+2018,LAC,Religious studies,515,73334,1
+2019,LAC,Religious studies,478,72733,1
+2020,LAC,Religious studies,483,72662,1
+2021,LAC,Religious studies,436,68921,1
+2022,LAC,Religious studies,386,69993,1
+2023,LAC,Religious studies,322,66929,1
+2024,LAC,Religious studies,267,65410,1
+1984,LAC,Psychology,3576,56606,1
+1985,LAC,Psychology,3604,55495,1
+1986,LAC,Psychology,3648,54986,1
+1987,LAC,Psychology,3338,50591,1
+1988,LAC,Psychology,3570,51872,1
+1989,LAC,Psychology,3708,53188,1
+1990,LAC,Psychology,3925,54939,1
+1991,LAC,Psychology,4684,61742,1
+1992,LAC,Psychology,4833,63553,1
+1993,LAC,Psychology,4830,62891,1
+1994,LAC,Psychology,4926,60478,1
+1995,LAC,Psychology,5186,59794,1
+1996,LAC,Psychology,5365,61233,1
+1997,LAC,Psychology,5309,61496,1
+1998,LAC,Psychology,5103,61636,1
+1999,LAC,Psychology,5347,63340,1
+2000,LAC,Psychology,5130,63918,1
+2001,LAC,Psychology,5148,63899,1
+2002,LAC,Psychology,5303,65319,1
+2003,LAC,Psychology,5400,66942,1
+2004,LAC,Psychology,5628,68419,1
+2005,LAC,Psychology,5683,68755,1
+2006,LAC,Psychology,5729,69953,1
+2007,LAC,Psychology,5597,70136,1
+2008,LAC,Psychology,5759,71796,1
+2009,LAC,Psychology,5749,70940,1
+2010,LAC,Psychology,5483,71725,1
+2011,LAC,Psychology,5645,73301,1
+2012,LAC,Psychology,5945,73790,1
+2013,LAC,Psychology,6258,74292,1
+2014,LAC,Psychology,6309,74650,1
+2015,LAC,Psychology,6116,74713,1
+2016,LAC,Psychology,6109,73887,1
+2017,LAC,Psychology,6091,73561,1
+2018,LAC,Psychology,5711,73334,1
+2019,LAC,Psychology,5785,72733,1
+2020,LAC,Psychology,5754,72662,1
+2021,LAC,Psychology,5780,68921,1
+2022,LAC,Psychology,5953,69993,1
+2023,LAC,Psychology,5676,66929,1
+2024,LAC,Psychology,5573,65410,1
+1984,LAC,Economics,4348,56606,1
+1985,LAC,Economics,4161,55495,1
+1986,LAC,Economics,4240,54986,1
+1987,LAC,Economics,3732,50591,1
+1988,LAC,Economics,3811,51872,1
+1989,LAC,Economics,3766,53188,1
+1990,LAC,Economics,3654,54939,1
+1991,LAC,Economics,3815,61742,1
+1992,LAC,Economics,3887,63553,1
+1993,LAC,Economics,3465,62891,1
+1994,LAC,Economics,3237,60478,1
+1995,LAC,Economics,2985,59794,1
+1996,LAC,Economics,3025,61233,1
+1997,LAC,Economics,3163,61496,1
+1998,LAC,Economics,3180,61636,1
+1999,LAC,Economics,3454,63340,1
+2000,LAC,Economics,3524,63918,1
+2001,LAC,Economics,3690,63899,1
+2002,LAC,Economics,3772,65319,1
+2003,LAC,Economics,4007,66942,1
+2004,LAC,Economics,3895,68419,1
+2005,LAC,Economics,3806,68755,1
+2006,LAC,Economics,3722,69953,1
+2007,LAC,Economics,3879,70136,1
+2008,LAC,Economics,4129,71796,1
+2009,LAC,Economics,4162,70940,1
+2010,LAC,Economics,4138,71725,1
+2011,LAC,Economics,4196,73301,1
+2012,LAC,Economics,3999,73790,1
+2013,LAC,Economics,4011,74292,1
+2014,LAC,Economics,4275,74650,1
+2015,LAC,Economics,4626,74713,1
+2016,LAC,Economics,4627,73887,1
+2017,LAC,Economics,4670,73561,1
+2018,LAC,Economics,4592,73334,1
+2019,LAC,Economics,4473,72733,1
+2020,LAC,Economics,4433,72662,1
+2021,LAC,Economics,4121,68921,1
+2022,LAC,Economics,4317,69993,1
+2023,LAC,Economics,4141,66929,1
+2024,LAC,Economics,3857,65410,1
+1984,LAC,History,2716,56606,1
+1985,LAC,History,2669,55495,1
+1986,LAC,History,2730,54986,1
+1987,LAC,History,2428,50591,1
+1988,LAC,History,2635,51872,1
+1989,LAC,History,2777,53188,1
+1990,LAC,History,3124,54939,1
+1991,LAC,History,3568,61742,1
+1992,LAC,History,3894,63553,1
+1993,LAC,History,3752,62891,1
+1994,LAC,History,3425,60478,1
+1995,LAC,History,3237,59794,1
+1996,LAC,History,3253,61233,1
+1997,LAC,History,3070,61496,1
+1998,LAC,History,3125,61636,1
+1999,LAC,History,2871,63340,1
+2000,LAC,History,3087,63918,1
+2001,LAC,History,2876,63899,1
+2002,LAC,History,2958,65319,1
+2003,LAC,History,3128,66942,1
+2004,LAC,History,3317,68419,1
+2005,LAC,History,3464,68755,1
+2006,LAC,History,3414,69953,1
+2007,LAC,History,3534,70136,1
+2008,LAC,History,3567,71796,1
+2009,LAC,History,3550,70940,1
+2010,LAC,History,3453,71725,1
+2011,LAC,History,3368,73301,1
+2012,LAC,History,3395,73790,1
+2013,LAC,History,3181,74292,1
+2014,LAC,History,3025,74650,1
+2015,LAC,History,2713,74713,1
+2016,LAC,History,2443,73887,1
+2017,LAC,History,2271,73561,1
+2018,LAC,History,2245,73334,1
+2019,LAC,History,2226,72733,1
+2020,LAC,History,2154,72662,1
+2021,LAC,History,2107,68921,1
+2022,LAC,History,1968,69993,1
+2023,LAC,History,1819,66929,1
+2024,LAC,History,1788,65410,1
+1984,LAC,International affairs,369,56606,1
+1985,LAC,International affairs,407,55495,1
+1986,LAC,International affairs,423,54986,1
+1987,LAC,International affairs,332,50591,1
+1988,LAC,International affairs,407,51872,1
+1989,LAC,International affairs,467,53188,1
+1990,LAC,International affairs,504,54939,1
+1991,LAC,International affairs,585,61742,1
+1992,LAC,International affairs,641,63553,1
+1993,LAC,International affairs,677,62891,1
+1994,LAC,International affairs,623,60478,1
+1995,LAC,International affairs,624,59794,1
+1996,LAC,International affairs,659,61233,1
+1997,LAC,International affairs,613,61496,1
+1998,LAC,International affairs,614,61636,1
+1999,LAC,International affairs,615,63340,1
+2000,LAC,International affairs,708,63918,1
+2001,LAC,International affairs,723,63899,1
+2002,LAC,International affairs,653,65319,1
+2003,LAC,International affairs,760,66942,1
+2004,LAC,International affairs,791,68419,1
+2005,LAC,International affairs,820,68755,1
+2006,LAC,International affairs,846,69953,1
+2007,LAC,International affairs,864,70136,1
+2008,LAC,International affairs,838,71796,1
+2009,LAC,International affairs,829,70940,1
+2010,LAC,International affairs,949,71725,1
+2011,LAC,International affairs,1021,73301,1
+2012,LAC,International affairs,985,73790,1
+2013,LAC,International affairs,1008,74292,1
+2014,LAC,International affairs,1043,74650,1
+2015,LAC,International affairs,977,74713,1
+2016,LAC,International affairs,965,73887,1
+2017,LAC,International affairs,884,73561,1
+2018,LAC,International affairs,903,73334,1
+2019,LAC,International affairs,910,72733,1
+2020,LAC,International affairs,818,72662,1
+2021,LAC,International affairs,815,68921,1
+2022,LAC,International affairs,776,69993,1
+2023,LAC,International affairs,745,66929,1
+2024,LAC,International affairs,687,65410,1
+1984,LAC,Political science,3518,56606,1
+1985,LAC,Political science,3440,55495,1
+1986,LAC,Political science,3507,54986,1
+1987,LAC,Political science,3313,50591,1
+1988,LAC,Political science,3302,51872,1
+1989,LAC,Political science,3674,53188,1
+1990,LAC,Political science,3917,54939,1
+1991,LAC,Political science,4486,61742,1
+1992,LAC,Political science,4591,63553,1
+1993,LAC,Political science,4528,62891,1
+1994,LAC,Political science,3983,60478,1
+1995,LAC,Political science,3679,59794,1
+1996,LAC,Political science,3472,61233,1
+1997,LAC,Political science,3308,61496,1
+1998,LAC,Political science,3305,61636,1
+1999,LAC,Political science,3471,63340,1
+2000,LAC,Political science,3465,63918,1
+2001,LAC,Political science,3571,63899,1
+2002,LAC,Political science,3543,65319,1
+2003,LAC,Political science,4000,66942,1
+2004,LAC,Political science,4236,68419,1
+2005,LAC,Political science,4238,68755,1
+2006,LAC,Political science,4431,69953,1
+2007,LAC,Political science,4122,70136,1
+2008,LAC,Political science,4107,71796,1
+2009,LAC,Political science,4042,70940,1
+2010,LAC,Political science,3907,71725,1
+2011,LAC,Political science,3962,73301,1
+2012,LAC,Political science,3750,73790,1
+2013,LAC,Political science,3728,74292,1
+2014,LAC,Political science,3654,74650,1
+2015,LAC,Political science,3502,74713,1
+2016,LAC,Political science,3426,73887,1
+2017,LAC,Political science,3502,73561,1
+2018,LAC,Political science,3486,73334,1
+2019,LAC,Political science,3564,72733,1
+2020,LAC,Political science,3612,72662,1
+2021,LAC,Political science,3461,68921,1
+2022,LAC,Political science,3503,69993,1
+2023,LAC,Political science,3280,66929,1
+2024,LAC,Political science,3078,65410,1
+1984,LAC,Sociology & anthropology,1572,56606,1
+1985,LAC,Sociology & anthropology,1487,55495,1
+1986,LAC,Sociology & anthropology,1583,54986,1
+1987,LAC,Sociology & anthropology,1355,50591,1
+1988,LAC,Sociology & anthropology,1580,51872,1
+1989,LAC,Sociology & anthropology,1693,53188,1
+1990,LAC,Sociology & anthropology,1836,54939,1
+1991,LAC,Sociology & anthropology,2251,61742,1
+1992,LAC,Sociology & anthropology,2276,63553,1
+1993,LAC,Sociology & anthropology,2346,62891,1
+1994,LAC,Sociology & anthropology,2411,60478,1
+1995,LAC,Sociology & anthropology,2356,59794,1
+1996,LAC,Sociology & anthropology,2588,61233,1
+1997,LAC,Sociology & anthropology,2694,61496,1
+1998,LAC,Sociology & anthropology,2441,61636,1
+1999,LAC,Sociology & anthropology,2701,63340,1
+2000,LAC,Sociology & anthropology,2695,63918,1
+2001,LAC,Sociology & anthropology,2602,63899,1
+2002,LAC,Sociology & anthropology,2589,65319,1
+2003,LAC,Sociology & anthropology,2829,66942,1
+2004,LAC,Sociology & anthropology,2806,68419,1
+2005,LAC,Sociology & anthropology,2685,68755,1
+2006,LAC,Sociology & anthropology,2706,69953,1
+2007,LAC,Sociology & anthropology,2763,70136,1
+2008,LAC,Sociology & anthropology,2864,71796,1
+2009,LAC,Sociology & anthropology,2847,70940,1
+2010,LAC,Sociology & anthropology,3006,71725,1
+2011,LAC,Sociology & anthropology,2988,73301,1
+2012,LAC,Sociology & anthropology,3093,73790,1
+2013,LAC,Sociology & anthropology,3026,74292,1
+2014,LAC,Sociology & anthropology,3054,74650,1
+2015,LAC,Sociology & anthropology,2885,74713,1
+2016,LAC,Sociology & anthropology,2549,73887,1
+2017,LAC,Sociology & anthropology,2530,73561,1
+2018,LAC,Sociology & anthropology,2447,73334,1
+2019,LAC,Sociology & anthropology,2373,72733,1
+2020,LAC,Sociology & anthropology,2389,72662,1
+2021,LAC,Sociology & anthropology,2242,68921,1
+2022,LAC,Sociology & anthropology,2170,69993,1
+2023,LAC,Sociology & anthropology,2180,66929,1
+2024,LAC,Sociology & anthropology,1905,65410,1
+1984,LAC,Communication / rhetoric & media,526,56606,1
+1985,LAC,Communication / rhetoric & media,541,55495,1
+1986,LAC,Communication / rhetoric & media,600,54986,1
+1987,LAC,Communication / rhetoric & media,630,50591,1
+1988,LAC,Communication / rhetoric & media,704,51872,1
+1989,LAC,Communication / rhetoric & media,721,53188,1
+1990,LAC,Communication / rhetoric & media,744,54939,1
+1991,LAC,Communication / rhetoric & media,868,61742,1
+1992,LAC,Communication / rhetoric & media,900,63553,1
+1993,LAC,Communication / rhetoric & media,824,62891,1
+1994,LAC,Communication / rhetoric & media,814,60478,1
+1995,LAC,Communication / rhetoric & media,758,59794,1
+1996,LAC,Communication / rhetoric & media,790,61233,1
+1997,LAC,Communication / rhetoric & media,822,61496,1
+1998,LAC,Communication / rhetoric & media,926,61636,1
+1999,LAC,Communication / rhetoric & media,917,63340,1
+2000,LAC,Communication / rhetoric & media,987,63918,1
+2001,LAC,Communication / rhetoric & media,1007,63899,1
+2002,LAC,Communication / rhetoric & media,1143,65319,1
+2003,LAC,Communication / rhetoric & media,1550,66942,1
+2004,LAC,Communication / rhetoric & media,1702,68419,1
+2005,LAC,Communication / rhetoric & media,1750,68755,1
+2006,LAC,Communication / rhetoric & media,1777,69953,1
+2007,LAC,Communication / rhetoric & media,1853,70136,1
+2008,LAC,Communication / rhetoric & media,1879,71796,1
+2009,LAC,Communication / rhetoric & media,1795,70940,1
+2010,LAC,Communication / rhetoric & media,2008,71725,1
+2011,LAC,Communication / rhetoric & media,1943,73301,1
+2012,LAC,Communication / rhetoric & media,2072,73790,1
+2013,LAC,Communication / rhetoric & media,2038,74292,1
+2014,LAC,Communication / rhetoric & media,2073,74650,1
+2015,LAC,Communication / rhetoric & media,2047,74713,1
+2016,LAC,Communication / rhetoric & media,2075,73887,1
+2017,LAC,Communication / rhetoric & media,2062,73561,1
+2018,LAC,Communication / rhetoric & media,1881,73334,1
+2019,LAC,Communication / rhetoric & media,2076,72733,1
+2020,LAC,Communication / rhetoric & media,2052,72662,1
+2021,LAC,Communication / rhetoric & media,1863,68921,1
+2022,LAC,Communication / rhetoric & media,1901,69993,1
+2023,LAC,Communication / rhetoric & media,1630,66929,1
+2024,LAC,Communication / rhetoric & media,1548,65410,1
+1984,LAC,Theatre,456,56606,1
+1985,LAC,Theatre,440,55495,1
+1986,LAC,Theatre,388,54986,1
+1987,LAC,Theatre,363,50591,1
+1988,LAC,Theatre,390,51872,1
+1989,LAC,Theatre,441,53188,1
+1990,LAC,Theatre,404,54939,1
+1991,LAC,Theatre,513,61742,1
+1992,LAC,Theatre,526,63553,1
+1993,LAC,Theatre,567,62891,1
+1994,LAC,Theatre,599,60478,1
+1995,LAC,Theatre,598,59794,1
+1996,LAC,Theatre,582,61233,1
+1997,LAC,Theatre,628,61496,1
+1998,LAC,Theatre,705,61636,1
+1999,LAC,Theatre,716,63340,1
+2000,LAC,Theatre,786,63918,1
+2001,LAC,Theatre,837,63899,1
+2002,LAC,Theatre,930,65319,1
+2003,LAC,Theatre,871,66942,1
+2004,LAC,Theatre,943,68419,1
+2005,LAC,Theatre,859,68755,1
+2006,LAC,Theatre,914,69953,1
+2007,LAC,Theatre,890,70136,1
+2008,LAC,Theatre,934,71796,1
+2009,LAC,Theatre,939,70940,1
+2010,LAC,Theatre,945,71725,1
+2011,LAC,Theatre,958,73301,1
+2012,LAC,Theatre,1003,73790,1
+2013,LAC,Theatre,946,74292,1
+2014,LAC,Theatre,994,74650,1
+2015,LAC,Theatre,978,74713,1
+2016,LAC,Theatre,926,73887,1
+2017,LAC,Theatre,938,73561,1
+2018,LAC,Theatre,1039,73334,1
+2019,LAC,Theatre,1037,72733,1
+2020,LAC,Theatre,1019,72662,1
+2021,LAC,Theatre,920,68921,1
+2022,LAC,Theatre,847,69993,1
+2023,LAC,Theatre,824,66929,1
+2024,LAC,Theatre,781,65410,1
+1984,LAC,Art & art history,1500,56606,1
+1985,LAC,Art & art history,1365,55495,1
+1986,LAC,Art & art history,1391,54986,1
+1987,LAC,Art & art history,1286,50591,1
+1988,LAC,Art & art history,1255,51872,1
+1989,LAC,Art & art history,1297,53188,1
+1990,LAC,Art & art history,1539,54939,1
+1991,LAC,Art & art history,1871,61742,1
+1992,LAC,Art & art history,1925,63553,1
+1993,LAC,Art & art history,1841,62891,1
+1994,LAC,Art & art history,1806,60478,1
+1995,LAC,Art & art history,1773,59794,1
+1996,LAC,Art & art history,1831,61233,1
+1997,LAC,Art & art history,1776,61496,1
+1998,LAC,Art & art history,1918,61636,1
+1999,LAC,Art & art history,1915,63340,1
+2000,LAC,Art & art history,2057,63918,1
+2001,LAC,Art & art history,1980,63899,1
+2002,LAC,Art & art history,2217,65319,1
+2003,LAC,Art & art history,2349,66942,1
+2004,LAC,Art & art history,2268,68419,1
+2005,LAC,Art & art history,2313,68755,1
+2006,LAC,Art & art history,2445,69953,1
+2007,LAC,Art & art history,2308,70136,1
+2008,LAC,Art & art history,2444,71796,1
+2009,LAC,Art & art history,2338,70940,1
+2010,LAC,Art & art history,2362,71725,1
+2011,LAC,Art & art history,2335,73301,1
+2012,LAC,Art & art history,2304,73790,1
+2013,LAC,Art & art history,2243,74292,1
+2014,LAC,Art & art history,2182,74650,1
+2015,LAC,Art & art history,2053,74713,1
+2016,LAC,Art & art history,1970,73887,1
+2017,LAC,Art & art history,1870,73561,1
+2018,LAC,Art & art history,1785,73334,1
+2019,LAC,Art & art history,1758,72733,1
+2020,LAC,Art & art history,1744,72662,1
+2021,LAC,Art & art history,1540,68921,1
+2022,LAC,Art & art history,1662,69993,1
+2023,LAC,Art & art history,1495,66929,1
+2024,LAC,Art & art history,1531,65410,1
+1984,LAC,Music,720,56606,1
+1985,LAC,Music,692,55495,1
+1986,LAC,Music,672,54986,1
+1987,LAC,Music,516,50591,1
+1988,LAC,Music,606,51872,1
+1989,LAC,Music,538,53188,1
+1990,LAC,Music,614,54939,1
+1991,LAC,Music,724,61742,1
+1992,LAC,Music,708,63553,1
+1993,LAC,Music,735,62891,1
+1994,LAC,Music,763,60478,1
+1995,LAC,Music,828,59794,1
+1996,LAC,Music,818,61233,1
+1997,LAC,Music,885,61496,1
+1998,LAC,Music,901,61636,1
+1999,LAC,Music,910,63340,1
+2000,LAC,Music,975,63918,1
+2001,LAC,Music,999,63899,1
+2002,LAC,Music,1079,65319,1
+2003,LAC,Music,1014,66942,1
+2004,LAC,Music,1196,68419,1
+2005,LAC,Music,1140,68755,1
+2006,LAC,Music,1158,69953,1
+2007,LAC,Music,1188,70136,1
+2008,LAC,Music,1175,71796,1
+2009,LAC,Music,1170,70940,1
+2010,LAC,Music,1168,71725,1
+2011,LAC,Music,1214,73301,1
+2012,LAC,Music,1172,73790,1
+2013,LAC,Music,1235,74292,1
+2014,LAC,Music,1163,74650,1
+2015,LAC,Music,1168,74713,1
+2016,LAC,Music,1066,73887,1
+2017,LAC,Music,986,73561,1
+2018,LAC,Music,1088,73334,1
+2019,LAC,Music,1073,72733,1
+2020,LAC,Music,1055,72662,1
+2021,LAC,Music,916,68921,1
+2022,LAC,Music,947,69993,1
+2023,LAC,Music,927,66929,1
+2024,LAC,Music,911,65410,1
+1984,LAC,Business,7627,56606,1
+1985,LAC,Business,7596,55495,1
+1986,LAC,Business,7299,54986,1
+1987,LAC,Business,7088,50591,1
+1988,LAC,Business,7055,51872,1
+1989,LAC,Business,7029,53188,1
+1990,LAC,Business,6878,54939,1
+1991,LAC,Business,7485,61742,1
+1992,LAC,Business,7584,63553,1
+1993,LAC,Business,7098,62891,1
+1994,LAC,Business,6554,60478,1
+1995,LAC,Business,6149,59794,1
+1996,LAC,Business,6202,61233,1
+1997,LAC,Business,6374,61496,1
+1998,LAC,Business,6377,61636,1
+1999,LAC,Business,6631,63340,1
+2000,LAC,Business,6852,63918,1
+2001,LAC,Business,7006,63899,1
+2002,LAC,Business,7207,65319,1
+2003,LAC,Business,7500,66942,1
+2004,LAC,Business,7256,68419,1
+2005,LAC,Business,7281,68755,1
+2006,LAC,Business,7127,69953,1
+2007,LAC,Business,7179,70136,1
+2008,LAC,Business,7645,71796,0
+2009,LAC,Business,7457,70940,0
+2010,LAC,Business,7623,71725,0
+2011,LAC,Business,7542,73301,0
+2012,LAC,Business,7249,73790,0
+2013,LAC,Business,6886,74292,0
+2014,LAC,Business,7105,74650,0
+2015,LAC,Business,7306,74713,0
+2016,LAC,Business,7534,73887,0
+2017,LAC,Business,7730,73561,0
+2018,LAC,Business,7991,73334,0
+2019,LAC,Business,7892,72733,0
+2020,LAC,Business,7893,72662,0
+2021,LAC,Business,7328,68921,0
+2022,LAC,Business,7312,69993,0
+2023,LAC,Business,7081,66929,0
+2024,LAC,Business,7278,65410,0
+1984,LAC,Education,2494,56606,1
+1985,LAC,Education,2185,55495,1
+1986,LAC,Education,2129,54986,1
+1987,LAC,Education,1796,50591,1
+1988,LAC,Education,1955,51872,1
+1989,LAC,Education,1908,53188,1
+1990,LAC,Education,2335,54939,1
+1991,LAC,Education,2604,61742,1
+1992,LAC,Education,2605,63553,1
+1993,LAC,Education,2653,62891,1
+1994,LAC,Education,2659,60478,1
+1995,LAC,Education,2524,59794,1
+1996,LAC,Education,2673,61233,1
+1997,LAC,Education,2569,61496,1
+1998,LAC,Education,2526,61636,1
+1999,LAC,Education,2680,63340,1
+2000,LAC,Education,2546,63918,1
+2001,LAC,Education,2510,63899,1
+2002,LAC,Education,2496,65319,1
+2003,LAC,Education,2377,66942,1
+2004,LAC,Education,2370,68419,0
+2005,LAC,Education,2378,68755,0
+2006,LAC,Education,2449,69953,0
+2007,LAC,Education,2248,70136,0
+2008,LAC,Education,2268,71796,0
+2009,LAC,Education,2050,70940,0
+2010,LAC,Education,2201,71725,0
+2011,LAC,Education,2164,73301,0
+2012,LAC,Education,2166,73790,0
+2013,LAC,Education,2203,74292,0
+2014,LAC,Education,2054,74650,0
+2015,LAC,Education,1975,74713,0
+2016,LAC,Education,1882,73887,0
+2017,LAC,Education,1781,73561,0
+2018,LAC,Education,1784,73334,0
+2019,LAC,Education,1718,72733,0
+2020,LAC,Education,1727,72662,0
+2021,LAC,Education,1802,68921,0
+2022,LAC,Education,1912,69993,0
+2023,LAC,Education,1836,66929,0
+2024,LAC,Education,1833,65410,0
+1984,PEERS,Biology,640,14019,1
+1985,PEERS,Biology,653,13831,1
+1986,PEERS,Biology,638,14069,1
+1987,PEERS,Biology,630,14178,1
+1988,PEERS,Biology,668,14718,1
+1989,PEERS,Biology,630,14888,1
+1990,PEERS,Biology,660,15297,1
+1991,PEERS,Biology,686,16333,1
+1992,PEERS,Biology,782,16370,1
+1993,PEERS,Biology,750,16508,1
+1994,PEERS,Biology,823,16296,1
+1995,PEERS,Biology,868,15894,1
+1996,PEERS,Biology,905,16200,1
+1997,PEERS,Biology,950,15994,1
+1998,PEERS,Biology,965,15833,1
+1999,PEERS,Biology,1061,16012,1
+2000,PEERS,Biology,1020,16130,1
+2001,PEERS,Biology,955,15950,1
+2002,PEERS,Biology,934,16680,1
+2003,PEERS,Biology,940,17580,1
+2004,PEERS,Biology,901,17942,1
+2005,PEERS,Biology,941,18141,1
+2006,PEERS,Biology,1034,18576,1
+2007,PEERS,Biology,1040,18995,1
+2008,PEERS,Biology,1073,18845,1
+2009,PEERS,Biology,1047,18590,1
+2010,PEERS,Biology,1059,18790,1
+2011,PEERS,Biology,978,18795,1
+2012,PEERS,Biology,1119,19270,1
+2013,PEERS,Biology,1168,19538,1
+2014,PEERS,Biology,1218,20099,1
+2015,PEERS,Biology,1245,20271,1
+2016,PEERS,Biology,1274,20437,1
+2017,PEERS,Biology,1273,20338,1
+2018,PEERS,Biology,1260,20080,1
+2019,PEERS,Biology,1225,20182,1
+2020,PEERS,Biology,1248,20005,1
+2021,PEERS,Biology,1287,19293,1
+2022,PEERS,Biology,1232,19419,1
+2023,PEERS,Biology,1248,18713,1
+2024,PEERS,Biology,998,17440,1
+1984,PEERS,Biochemistry & molecular biology,0,14019,0
+1985,PEERS,Biochemistry & molecular biology,0,13831,0
+1986,PEERS,Biochemistry & molecular biology,0,14069,0
+1987,PEERS,Biochemistry & molecular biology,0,14178,0
+1988,PEERS,Biochemistry & molecular biology,0,14718,0
+1989,PEERS,Biochemistry & molecular biology,0,14888,0
+1990,PEERS,Biochemistry & molecular biology,0,15297,0
+1991,PEERS,Biochemistry & molecular biology,0,16333,0
+1992,PEERS,Biochemistry & molecular biology,25,16370,0
+1993,PEERS,Biochemistry & molecular biology,37,16508,0
+1994,PEERS,Biochemistry & molecular biology,45,16296,0
+1995,PEERS,Biochemistry & molecular biology,52,15894,1
+1996,PEERS,Biochemistry & molecular biology,76,16200,1
+1997,PEERS,Biochemistry & molecular biology,72,15994,1
+1998,PEERS,Biochemistry & molecular biology,65,15833,1
+1999,PEERS,Biochemistry & molecular biology,74,16012,1
+2000,PEERS,Biochemistry & molecular biology,76,16130,1
+2001,PEERS,Biochemistry & molecular biology,76,15950,1
+2002,PEERS,Biochemistry & molecular biology,84,16680,1
+2003,PEERS,Biochemistry & molecular biology,107,17580,1
+2004,PEERS,Biochemistry & molecular biology,101,17942,1
+2005,PEERS,Biochemistry & molecular biology,116,18141,1
+2006,PEERS,Biochemistry & molecular biology,103,18576,1
+2007,PEERS,Biochemistry & molecular biology,115,18995,1
+2008,PEERS,Biochemistry & molecular biology,135,18845,1
+2009,PEERS,Biochemistry & molecular biology,141,18590,1
+2010,PEERS,Biochemistry & molecular biology,151,18790,1
+2011,PEERS,Biochemistry & molecular biology,175,18795,1
+2012,PEERS,Biochemistry & molecular biology,185,19270,1
+2013,PEERS,Biochemistry & molecular biology,207,19538,1
+2014,PEERS,Biochemistry & molecular biology,203,20099,1
+2015,PEERS,Biochemistry & molecular biology,208,20271,1
+2016,PEERS,Biochemistry & molecular biology,243,20437,1
+2017,PEERS,Biochemistry & molecular biology,238,20338,1
+2018,PEERS,Biochemistry & molecular biology,228,20080,1
+2019,PEERS,Biochemistry & molecular biology,239,20182,1
+2020,PEERS,Biochemistry & molecular biology,230,20005,1
+2021,PEERS,Biochemistry & molecular biology,215,19293,1
+2022,PEERS,Biochemistry & molecular biology,233,19419,1
+2023,PEERS,Biochemistry & molecular biology,232,18713,1
+2024,PEERS,Biochemistry & molecular biology,176,17440,1
+1984,PEERS,Chemistry,319,14019,1
+1985,PEERS,Chemistry,309,13831,1
+1986,PEERS,Chemistry,262,14069,1
+1987,PEERS,Chemistry,236,14178,1
+1988,PEERS,Chemistry,248,14718,1
+1989,PEERS,Chemistry,234,14888,1
+1990,PEERS,Chemistry,199,15297,1
+1991,PEERS,Chemistry,265,16333,1
+1992,PEERS,Chemistry,251,16370,1
+1993,PEERS,Chemistry,240,16508,1
+1994,PEERS,Chemistry,181,16296,1
+1995,PEERS,Chemistry,233,15894,1
+1996,PEERS,Chemistry,246,16200,1
+1997,PEERS,Chemistry,257,15994,1
+1998,PEERS,Chemistry,231,15833,1
+1999,PEERS,Chemistry,236,16012,1
+2000,PEERS,Chemistry,268,16130,1
+2001,PEERS,Chemistry,236,15950,1
+2002,PEERS,Chemistry,243,16680,1
+2003,PEERS,Chemistry,233,17580,1
+2004,PEERS,Chemistry,246,17942,1
+2005,PEERS,Chemistry,250,18141,1
+2006,PEERS,Chemistry,265,18576,1
+2007,PEERS,Chemistry,296,18995,1
+2008,PEERS,Chemistry,267,18845,1
+2009,PEERS,Chemistry,303,18590,1
+2010,PEERS,Chemistry,338,18790,1
+2011,PEERS,Chemistry,306,18795,1
+2012,PEERS,Chemistry,344,19270,1
+2013,PEERS,Chemistry,367,19538,1
+2014,PEERS,Chemistry,406,20099,1
+2015,PEERS,Chemistry,351,20271,1
+2016,PEERS,Chemistry,401,20437,1
+2017,PEERS,Chemistry,410,20338,1
+2018,PEERS,Chemistry,355,20080,1
+2019,PEERS,Chemistry,367,20182,1
+2020,PEERS,Chemistry,347,20005,1
+2021,PEERS,Chemistry,360,19293,1
+2022,PEERS,Chemistry,328,19419,1
+2023,PEERS,Chemistry,310,18713,1
+2024,PEERS,Chemistry,233,17440,1
+1984,PEERS,Physics,162,14019,1
+1985,PEERS,Physics,166,13831,1
+1986,PEERS,Physics,162,14069,1
+1987,PEERS,Physics,133,14178,1
+1988,PEERS,Physics,141,14718,1
+1989,PEERS,Physics,139,14888,1
+1990,PEERS,Physics,122,15297,1
+1991,PEERS,Physics,150,16333,1
+1992,PEERS,Physics,146,16370,1
+1993,PEERS,Physics,139,16508,1
+1994,PEERS,Physics,107,16296,1
+1995,PEERS,Physics,121,15894,1
+1996,PEERS,Physics,111,16200,1
+1997,PEERS,Physics,146,15994,1
+1998,PEERS,Physics,144,15833,1
+1999,PEERS,Physics,126,16012,1
+2000,PEERS,Physics,113,16130,1
+2001,PEERS,Physics,134,15950,1
+2002,PEERS,Physics,127,16680,1
+2003,PEERS,Physics,144,17580,1
+2004,PEERS,Physics,153,17942,1
+2005,PEERS,Physics,118,18141,1
+2006,PEERS,Physics,149,18576,1
+2007,PEERS,Physics,144,18995,1
+2008,PEERS,Physics,177,18845,1
+2009,PEERS,Physics,135,18590,1
+2010,PEERS,Physics,139,18790,1
+2011,PEERS,Physics,171,18795,1
+2012,PEERS,Physics,163,19270,1
+2013,PEERS,Physics,175,19538,1
+2014,PEERS,Physics,204,20099,1
+2015,PEERS,Physics,212,20271,1
+2016,PEERS,Physics,228,20437,1
+2017,PEERS,Physics,234,20338,1
+2018,PEERS,Physics,260,20080,1
+2019,PEERS,Physics,240,20182,1
+2020,PEERS,Physics,191,20005,1
+2021,PEERS,Physics,201,19293,1
+2022,PEERS,Physics,198,19419,1
+2023,PEERS,Physics,182,18713,1
+2024,PEERS,Physics,153,17440,1
+1984,PEERS,"Physical sciences, general/other",14,14019,1
+1985,PEERS,"Physical sciences, general/other",10,13831,1
+1986,PEERS,"Physical sciences, general/other",12,14069,1
+1987,PEERS,"Physical sciences, general/other",8,14178,1
+1988,PEERS,"Physical sciences, general/other",17,14718,1
+1989,PEERS,"Physical sciences, general/other",23,14888,1
+1990,PEERS,"Physical sciences, general/other",0,15297,1
+1991,PEERS,"Physical sciences, general/other",10,16333,1
+1992,PEERS,"Physical sciences, general/other",15,16370,1
+1993,PEERS,"Physical sciences, general/other",8,16508,1
+1994,PEERS,"Physical sciences, general/other",20,16296,1
+1995,PEERS,"Physical sciences, general/other",20,15894,1
+1996,PEERS,"Physical sciences, general/other",0,16200,1
+1997,PEERS,"Physical sciences, general/other",0,15994,0
+1998,PEERS,"Physical sciences, general/other",3,15833,0
+1999,PEERS,"Physical sciences, general/other",2,16012,0
+2000,PEERS,"Physical sciences, general/other",6,16130,0
+2001,PEERS,"Physical sciences, general/other",2,15950,0
+2002,PEERS,"Physical sciences, general/other",1,16680,0
+2003,PEERS,"Physical sciences, general/other",13,17580,0
+2004,PEERS,"Physical sciences, general/other",33,17942,0
+2005,PEERS,"Physical sciences, general/other",23,18141,0
+2006,PEERS,"Physical sciences, general/other",19,18576,0
+2007,PEERS,"Physical sciences, general/other",18,18995,0
+2008,PEERS,"Physical sciences, general/other",12,18845,0
+2009,PEERS,"Physical sciences, general/other",17,18590,0
+2010,PEERS,"Physical sciences, general/other",23,18790,0
+2011,PEERS,"Physical sciences, general/other",27,18795,0
+2012,PEERS,"Physical sciences, general/other",27,19270,0
+2013,PEERS,"Physical sciences, general/other",35,19538,0
+2014,PEERS,"Physical sciences, general/other",36,20099,0
+2015,PEERS,"Physical sciences, general/other",23,20271,0
+2016,PEERS,"Physical sciences, general/other",16,20437,0
+2017,PEERS,"Physical sciences, general/other",13,20338,0
+2018,PEERS,"Physical sciences, general/other",4,20080,0
+2019,PEERS,"Physical sciences, general/other",0,20182,0
+2020,PEERS,"Physical sciences, general/other",0,20005,0
+2021,PEERS,"Physical sciences, general/other",1,19293,0
+2022,PEERS,"Physical sciences, general/other",0,19419,0
+2023,PEERS,"Physical sciences, general/other",0,18713,0
+2024,PEERS,"Physical sciences, general/other",1,17440,0
+1984,PEERS,Mathematics,299,14019,1
+1985,PEERS,Mathematics,277,13831,1
+1986,PEERS,Mathematics,339,14069,1
+1987,PEERS,Mathematics,289,14178,1
+1988,PEERS,Mathematics,285,14718,1
+1989,PEERS,Mathematics,261,14888,1
+1990,PEERS,Mathematics,304,15297,1
+1991,PEERS,Mathematics,305,16333,1
+1992,PEERS,Mathematics,297,16370,1
+1993,PEERS,Mathematics,285,16508,1
+1994,PEERS,Mathematics,255,16296,1
+1995,PEERS,Mathematics,257,15894,1
+1996,PEERS,Mathematics,231,16200,1
+1997,PEERS,Mathematics,247,15994,1
+1998,PEERS,Mathematics,247,15833,1
+1999,PEERS,Mathematics,241,16012,1
+2000,PEERS,Mathematics,198,16130,1
+2001,PEERS,Mathematics,227,15950,1
+2002,PEERS,Mathematics,246,16680,1
+2003,PEERS,Mathematics,243,17580,1
+2004,PEERS,Mathematics,236,17942,1
+2005,PEERS,Mathematics,244,18141,1
+2006,PEERS,Mathematics,272,18576,1
+2007,PEERS,Mathematics,273,18995,1
+2008,PEERS,Mathematics,277,18845,1
+2009,PEERS,Mathematics,265,18590,1
+2010,PEERS,Mathematics,298,18790,1
+2011,PEERS,Mathematics,285,18795,1
+2012,PEERS,Mathematics,299,19270,1
+2013,PEERS,Mathematics,288,19538,1
+2014,PEERS,Mathematics,356,20099,1
+2015,PEERS,Mathematics,309,20271,1
+2016,PEERS,Mathematics,379,20437,1
+2017,PEERS,Mathematics,348,20338,1
+2018,PEERS,Mathematics,318,20080,1
+2019,PEERS,Mathematics,355,20182,1
+2020,PEERS,Mathematics,312,20005,1
+2021,PEERS,Mathematics,288,19293,1
+2022,PEERS,Mathematics,287,19419,1
+2023,PEERS,Mathematics,264,18713,1
+2024,PEERS,Mathematics,277,17440,1
+1984,PEERS,Computer science,215,14019,0
+1985,PEERS,Computer science,284,13831,0
+1986,PEERS,Computer science,316,14069,1
+1987,PEERS,Computer science,322,14178,1
+1988,PEERS,Computer science,287,14718,1
+1989,PEERS,Computer science,215,14888,1
+1990,PEERS,Computer science,177,15297,1
+1991,PEERS,Computer science,170,16333,1
+1992,PEERS,Computer science,198,16370,1
+1993,PEERS,Computer science,180,16508,1
+1994,PEERS,Computer science,149,16296,1
+1995,PEERS,Computer science,157,15894,1
+1996,PEERS,Computer science,164,16200,1
+1997,PEERS,Computer science,183,15994,1
+1998,PEERS,Computer science,185,15833,1
+1999,PEERS,Computer science,223,16012,1
+2000,PEERS,Computer science,288,16130,1
+2001,PEERS,Computer science,242,15950,1
+2002,PEERS,Computer science,336,16680,1
+2003,PEERS,Computer science,299,17580,1
+2004,PEERS,Computer science,305,17942,1
+2005,PEERS,Computer science,246,18141,1
+2006,PEERS,Computer science,195,18576,1
+2007,PEERS,Computer science,151,18995,1
+2008,PEERS,Computer science,135,18845,1
+2009,PEERS,Computer science,124,18590,1
+2010,PEERS,Computer science,133,18790,1
+2011,PEERS,Computer science,155,18795,1
+2012,PEERS,Computer science,166,19270,1
+2013,PEERS,Computer science,156,19538,1
+2014,PEERS,Computer science,208,20099,1
+2015,PEERS,Computer science,274,20271,1
+2016,PEERS,Computer science,327,20437,1
+2017,PEERS,Computer science,358,20338,1
+2018,PEERS,Computer science,422,20080,1
+2019,PEERS,Computer science,554,20182,1
+2020,PEERS,Computer science,560,20005,1
+2021,PEERS,Computer science,586,19293,1
+2022,PEERS,Computer science,615,19419,1
+2023,PEERS,Computer science,633,18713,1
+2024,PEERS,Computer science,644,17440,1
+1984,PEERS,Computer science & mathematics,0,14019,0
+1985,PEERS,Computer science & mathematics,0,13831,0
+1986,PEERS,Computer science & mathematics,0,14069,0
+1987,PEERS,Computer science & mathematics,19,14178,0
+1988,PEERS,Computer science & mathematics,30,14718,0
+1989,PEERS,Computer science & mathematics,18,14888,0
+1990,PEERS,Computer science & mathematics,21,15297,0
+1991,PEERS,Computer science & mathematics,34,16333,0
+1992,PEERS,Computer science & mathematics,27,16370,0
+1993,PEERS,Computer science & mathematics,10,16508,0
+1994,PEERS,Computer science & mathematics,18,16296,0
+1995,PEERS,Computer science & mathematics,9,15894,0
+1996,PEERS,Computer science & mathematics,1,16200,0
+1997,PEERS,Computer science & mathematics,0,15994,0
+1998,PEERS,Computer science & mathematics,1,15833,0
+1999,PEERS,Computer science & mathematics,3,16012,0
+2000,PEERS,Computer science & mathematics,2,16130,0
+2001,PEERS,Computer science & mathematics,6,15950,0
+2002,PEERS,Computer science & mathematics,11,16680,0
+2003,PEERS,Computer science & mathematics,10,17580,0
+2004,PEERS,Computer science & mathematics,8,17942,0
+2005,PEERS,Computer science & mathematics,8,18141,0
+2006,PEERS,Computer science & mathematics,4,18576,0
+2007,PEERS,Computer science & mathematics,2,18995,0
+2008,PEERS,Computer science & mathematics,4,18845,0
+2009,PEERS,Computer science & mathematics,1,18590,0
+2010,PEERS,Computer science & mathematics,1,18790,0
+2011,PEERS,Computer science & mathematics,1,18795,0
+2012,PEERS,Computer science & mathematics,1,19270,0
+2013,PEERS,Computer science & mathematics,3,19538,1
+2014,PEERS,Computer science & mathematics,2,20099,1
+2015,PEERS,Computer science & mathematics,3,20271,1
+2016,PEERS,Computer science & mathematics,6,20437,1
+2017,PEERS,Computer science & mathematics,4,20338,1
+2018,PEERS,Computer science & mathematics,4,20080,1
+2019,PEERS,Computer science & mathematics,9,20182,1
+2020,PEERS,Computer science & mathematics,9,20005,1
+2021,PEERS,Computer science & mathematics,16,19293,1
+2022,PEERS,Computer science & mathematics,15,19419,1
+2023,PEERS,Computer science & mathematics,10,18713,1
+2024,PEERS,Computer science & mathematics,17,17440,1
+1984,PEERS,Environmental studies,0,14019,0
+1985,PEERS,Environmental studies,0,13831,0
+1986,PEERS,Environmental studies,0,14069,0
+1987,PEERS,Environmental studies,0,14178,0
+1988,PEERS,Environmental studies,0,14718,0
+1989,PEERS,Environmental studies,0,14888,0
+1990,PEERS,Environmental studies,0,15297,0
+1991,PEERS,Environmental studies,0,16333,0
+1992,PEERS,Environmental studies,6,16370,0
+1993,PEERS,Environmental studies,10,16508,0
+1994,PEERS,Environmental studies,16,16296,0
+1995,PEERS,Environmental studies,36,15894,0
+1996,PEERS,Environmental studies,73,16200,0
+1997,PEERS,Environmental studies,87,15994,0
+1998,PEERS,Environmental studies,98,15833,0
+1999,PEERS,Environmental studies,112,16012,1
+2000,PEERS,Environmental studies,102,16130,1
+2001,PEERS,Environmental studies,99,15950,1
+2002,PEERS,Environmental studies,111,16680,1
+2003,PEERS,Environmental studies,57,17580,1
+2004,PEERS,Environmental studies,135,17942,1
+2005,PEERS,Environmental studies,147,18141,1
+2006,PEERS,Environmental studies,152,18576,1
+2007,PEERS,Environmental studies,148,18995,1
+2008,PEERS,Environmental studies,158,18845,1
+2009,PEERS,Environmental studies,162,18590,1
+2010,PEERS,Environmental studies,203,18790,1
+2011,PEERS,Environmental studies,203,18795,1
+2012,PEERS,Environmental studies,266,19270,1
+2013,PEERS,Environmental studies,345,19538,1
+2014,PEERS,Environmental studies,330,20099,1
+2015,PEERS,Environmental studies,345,20271,1
+2016,PEERS,Environmental studies,386,20437,1
+2017,PEERS,Environmental studies,349,20338,1
+2018,PEERS,Environmental studies,375,20080,1
+2019,PEERS,Environmental studies,397,20182,1
+2020,PEERS,Environmental studies,413,20005,1
+2021,PEERS,Environmental studies,417,19293,1
+2022,PEERS,Environmental studies,425,19419,1
+2023,PEERS,Environmental studies,433,18713,1
+2024,PEERS,Environmental studies,387,17440,1
+1984,PEERS,East Asian studies,15,14019,0
+1985,PEERS,East Asian studies,4,13831,0
+1986,PEERS,East Asian studies,20,14069,0
+1987,PEERS,East Asian studies,21,14178,0
+1988,PEERS,East Asian studies,20,14718,0
+1989,PEERS,East Asian studies,26,14888,0
+1990,PEERS,East Asian studies,30,15297,0
+1991,PEERS,East Asian studies,28,16333,0
+1992,PEERS,East Asian studies,48,16370,0
+1993,PEERS,East Asian studies,33,16508,0
+1994,PEERS,East Asian studies,30,16296,0
+1995,PEERS,East Asian studies,39,15894,1
+1996,PEERS,East Asian studies,33,16200,1
+1997,PEERS,East Asian studies,36,15994,1
+1998,PEERS,East Asian studies,30,15833,1
+1999,PEERS,East Asian studies,36,16012,1
+2000,PEERS,East Asian studies,50,16130,1
+2001,PEERS,East Asian studies,37,15950,1
+2002,PEERS,East Asian studies,32,16680,1
+2003,PEERS,East Asian studies,36,17580,1
+2004,PEERS,East Asian studies,31,17942,1
+2005,PEERS,East Asian studies,53,18141,1
+2006,PEERS,East Asian studies,44,18576,1
+2007,PEERS,East Asian studies,60,18995,1
+2008,PEERS,East Asian studies,51,18845,1
+2009,PEERS,East Asian studies,61,18590,1
+2010,PEERS,East Asian studies,58,18790,1
+2011,PEERS,East Asian studies,47,18795,1
+2012,PEERS,East Asian studies,45,19270,1
+2013,PEERS,East Asian studies,47,19538,1
+2014,PEERS,East Asian studies,41,20099,1
+2015,PEERS,East Asian studies,37,20271,1
+2016,PEERS,East Asian studies,55,20437,1
+2017,PEERS,East Asian studies,34,20338,1
+2018,PEERS,East Asian studies,28,20080,1
+2019,PEERS,East Asian studies,31,20182,1
+2020,PEERS,East Asian studies,24,20005,1
+2021,PEERS,East Asian studies,29,19293,1
+2022,PEERS,East Asian studies,21,19419,1
+2023,PEERS,East Asian studies,19,18713,1
+2024,PEERS,East Asian studies,19,17440,1
+1984,PEERS,English,702,14019,1
+1985,PEERS,English,663,13831,1
+1986,PEERS,English,704,14069,1
+1987,PEERS,English,738,14178,1
+1988,PEERS,English,766,14718,1
+1989,PEERS,English,888,14888,1
+1990,PEERS,English,1014,15297,1
+1991,PEERS,English,1057,16333,1
+1992,PEERS,English,957,16370,1
+1993,PEERS,English,1152,16508,1
+1994,PEERS,English,967,16296,1
+1995,PEERS,English,968,15894,1
+1996,PEERS,English,981,16200,1
+1997,PEERS,English,877,15994,1
+1998,PEERS,English,881,15833,1
+1999,PEERS,English,914,16012,1
+2000,PEERS,English,911,16130,1
+2001,PEERS,English,925,15950,1
+2002,PEERS,English,940,16680,1
+2003,PEERS,English,917,17580,1
+2004,PEERS,English,936,17942,1
+2005,PEERS,English,958,18141,1
+2006,PEERS,English,927,18576,1
+2007,PEERS,English,872,18995,1
+2008,PEERS,English,889,18845,1
+2009,PEERS,English,877,18590,1
+2010,PEERS,English,876,18790,1
+2011,PEERS,English,864,18795,1
+2012,PEERS,English,854,19270,1
+2013,PEERS,English,831,19538,1
+2014,PEERS,English,741,20099,1
+2015,PEERS,English,731,20271,1
+2016,PEERS,English,694,20437,1
+2017,PEERS,English,689,20338,1
+2018,PEERS,English,638,20080,1
+2019,PEERS,English,579,20182,1
+2020,PEERS,English,626,20005,1
+2021,PEERS,English,508,19293,1
+2022,PEERS,English,490,19419,1
+2023,PEERS,English,491,18713,1
+2024,PEERS,English,469,17440,1
+1984,PEERS,World languages (general),35,14019,1
+1985,PEERS,World languages (general),36,13831,1
+1986,PEERS,World languages (general),36,14069,1
+1987,PEERS,World languages (general),27,14178,1
+1988,PEERS,World languages (general),29,14718,1
+1989,PEERS,World languages (general),34,14888,1
+1990,PEERS,World languages (general),39,15297,1
+1991,PEERS,World languages (general),59,16333,1
+1992,PEERS,World languages (general),61,16370,1
+1993,PEERS,World languages (general),76,16508,1
+1994,PEERS,World languages (general),77,16296,1
+1995,PEERS,World languages (general),73,15894,1
+1996,PEERS,World languages (general),65,16200,1
+1997,PEERS,World languages (general),67,15994,1
+1998,PEERS,World languages (general),91,15833,1
+1999,PEERS,World languages (general),71,16012,1
+2000,PEERS,World languages (general),48,16130,1
+2001,PEERS,World languages (general),49,15950,1
+2002,PEERS,World languages (general),41,16680,1
+2003,PEERS,World languages (general),35,17580,1
+2004,PEERS,World languages (general),49,17942,1
+2005,PEERS,World languages (general),47,18141,1
+2006,PEERS,World languages (general),52,18576,1
+2007,PEERS,World languages (general),66,18995,1
+2008,PEERS,World languages (general),62,18845,1
+2009,PEERS,World languages (general),63,18590,1
+2010,PEERS,World languages (general),63,18790,1
+2011,PEERS,World languages (general),64,18795,1
+2012,PEERS,World languages (general),72,19270,1
+2013,PEERS,World languages (general),53,19538,1
+2014,PEERS,World languages (general),42,20099,1
+2015,PEERS,World languages (general),41,20271,1
+2016,PEERS,World languages (general),34,20437,1
+2017,PEERS,World languages (general),45,20338,1
+2018,PEERS,World languages (general),45,20080,1
+2019,PEERS,World languages (general),55,20182,1
+2020,PEERS,World languages (general),50,20005,1
+2021,PEERS,World languages (general),41,19293,1
+2022,PEERS,World languages (general),49,19419,1
+2023,PEERS,World languages (general),60,18713,1
+2024,PEERS,World languages (general),40,17440,1
+1984,PEERS,French,84,14019,1
+1985,PEERS,French,88,13831,1
+1986,PEERS,French,86,14069,1
+1987,PEERS,French,55,14178,1
+1988,PEERS,French,92,14718,1
+1989,PEERS,French,86,14888,1
+1990,PEERS,French,87,15297,1
+1991,PEERS,French,102,16333,1
+1992,PEERS,French,91,16370,1
+1993,PEERS,French,97,16508,1
+1994,PEERS,French,82,16296,1
+1995,PEERS,French,73,15894,1
+1996,PEERS,French,69,16200,1
+1997,PEERS,French,67,15994,1
+1998,PEERS,French,89,15833,1
+1999,PEERS,French,87,16012,1
+2000,PEERS,French,76,16130,1
+2001,PEERS,French,60,15950,1
+2002,PEERS,French,92,16680,1
+2003,PEERS,French,69,17580,1
+2004,PEERS,French,87,17942,1
+2005,PEERS,French,83,18141,1
+2006,PEERS,French,79,18576,1
+2007,PEERS,French,79,18995,1
+2008,PEERS,French,92,18845,1
+2009,PEERS,French,95,18590,1
+2010,PEERS,French,82,18790,1
+2011,PEERS,French,100,18795,1
+2012,PEERS,French,77,19270,1
+2013,PEERS,French,99,19538,1
+2014,PEERS,French,81,20099,1
+2015,PEERS,French,77,20271,1
+2016,PEERS,French,64,20437,1
+2017,PEERS,French,62,20338,1
+2018,PEERS,French,59,20080,1
+2019,PEERS,French,59,20182,1
+2020,PEERS,French,57,20005,1
+2021,PEERS,French,59,19293,1
+2022,PEERS,French,33,19419,1
+2023,PEERS,French,40,18713,1
+2024,PEERS,French,37,17440,1
+1984,PEERS,German,31,14019,1
+1985,PEERS,German,46,13831,1
+1986,PEERS,German,42,14069,1
+1987,PEERS,German,29,14178,1
+1988,PEERS,German,36,14718,1
+1989,PEERS,German,46,14888,1
+1990,PEERS,German,37,15297,1
+1991,PEERS,German,46,16333,1
+1992,PEERS,German,59,16370,1
+1993,PEERS,German,46,16508,1
+1994,PEERS,German,43,16296,1
+1995,PEERS,German,34,15894,1
+1996,PEERS,German,31,16200,1
+1997,PEERS,German,34,15994,1
+1998,PEERS,German,27,15833,1
+1999,PEERS,German,27,16012,1
+2000,PEERS,German,36,16130,1
+2001,PEERS,German,41,15950,1
+2002,PEERS,German,34,16680,1
+2003,PEERS,German,26,17580,1
+2004,PEERS,German,21,17942,1
+2005,PEERS,German,26,18141,1
+2006,PEERS,German,45,18576,1
+2007,PEERS,German,40,18995,1
+2008,PEERS,German,32,18845,1
+2009,PEERS,German,40,18590,1
+2010,PEERS,German,37,18790,1
+2011,PEERS,German,34,18795,1
+2012,PEERS,German,38,19270,1
+2013,PEERS,German,22,19538,1
+2014,PEERS,German,32,20099,1
+2015,PEERS,German,33,20271,1
+2016,PEERS,German,34,20437,1
+2017,PEERS,German,16,20338,1
+2018,PEERS,German,15,20080,1
+2019,PEERS,German,42,20182,1
+2020,PEERS,German,26,20005,1
+2021,PEERS,German,20,19293,1
+2022,PEERS,German,28,19419,1
+2023,PEERS,German,18,18713,1
+2024,PEERS,German,18,17440,1
+1984,PEERS,Hispanic studies (Spanish),63,14019,1
+1985,PEERS,Hispanic studies (Spanish),63,13831,1
+1986,PEERS,Hispanic studies (Spanish),72,14069,1
+1987,PEERS,Hispanic studies (Spanish),49,14178,1
+1988,PEERS,Hispanic studies (Spanish),60,14718,1
+1989,PEERS,Hispanic studies (Spanish),73,14888,1
+1990,PEERS,Hispanic studies (Spanish),89,15297,1
+1991,PEERS,Hispanic studies (Spanish),97,16333,1
+1992,PEERS,Hispanic studies (Spanish),114,16370,1
+1993,PEERS,Hispanic studies (Spanish),91,16508,1
+1994,PEERS,Hispanic studies (Spanish),112,16296,1
+1995,PEERS,Hispanic studies (Spanish),111,15894,1
+1996,PEERS,Hispanic studies (Spanish),114,16200,1
+1997,PEERS,Hispanic studies (Spanish),137,15994,1
+1998,PEERS,Hispanic studies (Spanish),138,15833,1
+1999,PEERS,Hispanic studies (Spanish),153,16012,1
+2000,PEERS,Hispanic studies (Spanish),144,16130,1
+2001,PEERS,Hispanic studies (Spanish),145,15950,1
+2002,PEERS,Hispanic studies (Spanish),140,16680,1
+2003,PEERS,Hispanic studies (Spanish),156,17580,1
+2004,PEERS,Hispanic studies (Spanish),163,17942,1
+2005,PEERS,Hispanic studies (Spanish),186,18141,1
+2006,PEERS,Hispanic studies (Spanish),202,18576,1
+2007,PEERS,Hispanic studies (Spanish),184,18995,1
+2008,PEERS,Hispanic studies (Spanish),232,18845,1
+2009,PEERS,Hispanic studies (Spanish),175,18590,1
+2010,PEERS,Hispanic studies (Spanish),203,18790,1
+2011,PEERS,Hispanic studies (Spanish),179,18795,1
+2012,PEERS,Hispanic studies (Spanish),161,19270,1
+2013,PEERS,Hispanic studies (Spanish),196,19538,1
+2014,PEERS,Hispanic studies (Spanish),160,20099,1
+2015,PEERS,Hispanic studies (Spanish),197,20271,1
+2016,PEERS,Hispanic studies (Spanish),135,20437,1
+2017,PEERS,Hispanic studies (Spanish),165,20338,1
+2018,PEERS,Hispanic studies (Spanish),136,20080,1
+2019,PEERS,Hispanic studies (Spanish),122,20182,1
+2020,PEERS,Hispanic studies (Spanish),122,20005,1
+2021,PEERS,Hispanic studies (Spanish),128,19293,1
+2022,PEERS,Hispanic studies (Spanish),127,19419,1
+2023,PEERS,Hispanic studies (Spanish),115,18713,1
+2024,PEERS,Hispanic studies (Spanish),73,17440,1
+1984,PEERS,Classics,0,14019,0
+1985,PEERS,Classics,0,13831,0
+1986,PEERS,Classics,0,14069,0
+1987,PEERS,Classics,0,14178,0
+1988,PEERS,Classics,0,14718,0
+1989,PEERS,Classics,0,14888,0
+1990,PEERS,Classics,0,15297,0
+1991,PEERS,Classics,0,16333,0
+1992,PEERS,Classics,23,16370,0
+1993,PEERS,Classics,22,16508,0
+1994,PEERS,Classics,37,16296,0
+1995,PEERS,Classics,28,15894,0
+1996,PEERS,Classics,22,16200,0
+1997,PEERS,Classics,28,15994,0
+1998,PEERS,Classics,28,15833,0
+1999,PEERS,Classics,31,16012,0
+2000,PEERS,Classics,46,16130,0
+2001,PEERS,Classics,42,15950,0
+2002,PEERS,Classics,45,16680,0
+2003,PEERS,Classics,34,17580,0
+2004,PEERS,Classics,42,17942,0
+2005,PEERS,Classics,48,18141,0
+2006,PEERS,Classics,62,18576,0
+2007,PEERS,Classics,79,18995,0
+2008,PEERS,Classics,64,18845,0
+2009,PEERS,Classics,82,18590,0
+2010,PEERS,Classics,78,18790,0
+2011,PEERS,Classics,60,18795,0
+2012,PEERS,Classics,58,19270,0
+2013,PEERS,Classics,67,19538,1
+2014,PEERS,Classics,51,20099,1
+2015,PEERS,Classics,65,20271,1
+2016,PEERS,Classics,65,20437,1
+2017,PEERS,Classics,50,20338,1
+2018,PEERS,Classics,47,20080,1
+2019,PEERS,Classics,60,20182,1
+2020,PEERS,Classics,48,20005,1
+2021,PEERS,Classics,43,19293,1
+2022,PEERS,Classics,50,19419,1
+2023,PEERS,Classics,34,18713,1
+2024,PEERS,Classics,29,17440,1
+1984,PEERS,Liberal arts & student-designed,752,14019,1
+1985,PEERS,Liberal arts & student-designed,711,13831,1
+1986,PEERS,Liberal arts & student-designed,680,14069,1
+1987,PEERS,Liberal arts & student-designed,655,14178,1
+1988,PEERS,Liberal arts & student-designed,669,14718,1
+1989,PEERS,Liberal arts & student-designed,750,14888,1
+1990,PEERS,Liberal arts & student-designed,760,15297,1
+1991,PEERS,Liberal arts & student-designed,765,16333,1
+1992,PEERS,Liberal arts & student-designed,791,16370,1
+1993,PEERS,Liberal arts & student-designed,781,16508,1
+1994,PEERS,Liberal arts & student-designed,734,16296,1
+1995,PEERS,Liberal arts & student-designed,752,15894,1
+1996,PEERS,Liberal arts & student-designed,744,16200,1
+1997,PEERS,Liberal arts & student-designed,677,15994,1
+1998,PEERS,Liberal arts & student-designed,755,15833,1
+1999,PEERS,Liberal arts & student-designed,693,16012,1
+2000,PEERS,Liberal arts & student-designed,805,16130,1
+2001,PEERS,Liberal arts & student-designed,808,15950,1
+2002,PEERS,Liberal arts & student-designed,933,16680,1
+2003,PEERS,Liberal arts & student-designed,882,17580,1
+2004,PEERS,Liberal arts & student-designed,949,17942,1
+2005,PEERS,Liberal arts & student-designed,907,18141,1
+2006,PEERS,Liberal arts & student-designed,1013,18576,1
+2007,PEERS,Liberal arts & student-designed,904,18995,1
+2008,PEERS,Liberal arts & student-designed,844,18845,1
+2009,PEERS,Liberal arts & student-designed,851,18590,1
+2010,PEERS,Liberal arts & student-designed,832,18790,1
+2011,PEERS,Liberal arts & student-designed,726,18795,1
+2012,PEERS,Liberal arts & student-designed,812,19270,1
+2013,PEERS,Liberal arts & student-designed,727,19538,1
+2014,PEERS,Liberal arts & student-designed,761,20099,1
+2015,PEERS,Liberal arts & student-designed,725,20271,1
+2016,PEERS,Liberal arts & student-designed,649,20437,1
+2017,PEERS,Liberal arts & student-designed,726,20338,1
+2018,PEERS,Liberal arts & student-designed,735,20080,1
+2019,PEERS,Liberal arts & student-designed,695,20182,0
+2020,PEERS,Liberal arts & student-designed,705,20005,0
+2021,PEERS,Liberal arts & student-designed,723,19293,0
+2022,PEERS,Liberal arts & student-designed,577,19419,0
+2023,PEERS,Liberal arts & student-designed,633,18713,0
+2024,PEERS,Liberal arts & student-designed,584,17440,0
+1984,PEERS,Philosophy,122,14019,1
+1985,PEERS,Philosophy,124,13831,1
+1986,PEERS,Philosophy,136,14069,1
+1987,PEERS,Philosophy,125,14178,1
+1988,PEERS,Philosophy,122,14718,1
+1989,PEERS,Philosophy,144,14888,1
+1990,PEERS,Philosophy,171,15297,1
+1991,PEERS,Philosophy,214,16333,1
+1992,PEERS,Philosophy,191,16370,1
+1993,PEERS,Philosophy,180,16508,1
+1994,PEERS,Philosophy,202,16296,1
+1995,PEERS,Philosophy,185,15894,1
+1996,PEERS,Philosophy,193,16200,1
+1997,PEERS,Philosophy,184,15994,1
+1998,PEERS,Philosophy,197,15833,1
+1999,PEERS,Philosophy,173,16012,1
+2000,PEERS,Philosophy,189,16130,1
+2001,PEERS,Philosophy,171,15950,1
+2002,PEERS,Philosophy,182,16680,1
+2003,PEERS,Philosophy,216,17580,1
+2004,PEERS,Philosophy,230,17942,1
+2005,PEERS,Philosophy,239,18141,1
+2006,PEERS,Philosophy,236,18576,1
+2007,PEERS,Philosophy,243,18995,1
+2008,PEERS,Philosophy,242,18845,1
+2009,PEERS,Philosophy,241,18590,1
+2010,PEERS,Philosophy,229,18790,1
+2011,PEERS,Philosophy,227,18795,1
+2012,PEERS,Philosophy,249,19270,1
+2013,PEERS,Philosophy,274,19538,1
+2014,PEERS,Philosophy,206,20099,1
+2015,PEERS,Philosophy,203,20271,1
+2016,PEERS,Philosophy,191,20437,1
+2017,PEERS,Philosophy,178,20338,1
+2018,PEERS,Philosophy,192,20080,1
+2019,PEERS,Philosophy,191,20182,1
+2020,PEERS,Philosophy,208,20005,1
+2021,PEERS,Philosophy,174,19293,1
+2022,PEERS,Philosophy,203,19419,1
+2023,PEERS,Philosophy,169,18713,1
+2024,PEERS,Philosophy,148,17440,1
+1984,PEERS,Religious studies,115,14019,1
+1985,PEERS,Religious studies,119,13831,1
+1986,PEERS,Religious studies,102,14069,1
+1987,PEERS,Religious studies,91,14178,1
+1988,PEERS,Religious studies,93,14718,1
+1989,PEERS,Religious studies,94,14888,1
+1990,PEERS,Religious studies,87,15297,1
+1991,PEERS,Religious studies,100,16333,1
+1992,PEERS,Religious studies,104,16370,1
+1993,PEERS,Religious studies,107,16508,1
+1994,PEERS,Religious studies,108,16296,1
+1995,PEERS,Religious studies,110,15894,1
+1996,PEERS,Religious studies,86,16200,1
+1997,PEERS,Religious studies,124,15994,1
+1998,PEERS,Religious studies,126,15833,1
+1999,PEERS,Religious studies,121,16012,1
+2000,PEERS,Religious studies,132,16130,1
+2001,PEERS,Religious studies,134,15950,1
+2002,PEERS,Religious studies,139,16680,1
+2003,PEERS,Religious studies,152,17580,1
+2004,PEERS,Religious studies,162,17942,1
+2005,PEERS,Religious studies,154,18141,1
+2006,PEERS,Religious studies,159,18576,1
+2007,PEERS,Religious studies,190,18995,1
+2008,PEERS,Religious studies,157,18845,1
+2009,PEERS,Religious studies,165,18590,1
+2010,PEERS,Religious studies,173,18790,1
+2011,PEERS,Religious studies,148,18795,1
+2012,PEERS,Religious studies,136,19270,1
+2013,PEERS,Religious studies,136,19538,1
+2014,PEERS,Religious studies,141,20099,1
+2015,PEERS,Religious studies,126,20271,1
+2016,PEERS,Religious studies,109,20437,1
+2017,PEERS,Religious studies,130,20338,1
+2018,PEERS,Religious studies,102,20080,1
+2019,PEERS,Religious studies,113,20182,1
+2020,PEERS,Religious studies,86,20005,1
+2021,PEERS,Religious studies,85,19293,1
+2022,PEERS,Religious studies,71,19419,1
+2023,PEERS,Religious studies,60,18713,1
+2024,PEERS,Religious studies,49,17440,1
+1984,PEERS,Psychology,872,14019,1
+1985,PEERS,Psychology,869,13831,1
+1986,PEERS,Psychology,818,14069,1
+1987,PEERS,Psychology,875,14178,1
+1988,PEERS,Psychology,1040,14718,1
+1989,PEERS,Psychology,1070,14888,1
+1990,PEERS,Psychology,1071,15297,1
+1991,PEERS,Psychology,1176,16333,1
+1992,PEERS,Psychology,1206,16370,1
+1993,PEERS,Psychology,1357,16508,1
+1994,PEERS,Psychology,1308,16296,1
+1995,PEERS,Psychology,1256,15894,1
+1996,PEERS,Psychology,1376,16200,1
+1997,PEERS,Psychology,1312,15994,1
+1998,PEERS,Psychology,1205,15833,1
+1999,PEERS,Psychology,1218,16012,1
+2000,PEERS,Psychology,1232,16130,1
+2001,PEERS,Psychology,1225,15950,1
+2002,PEERS,Psychology,1303,16680,1
+2003,PEERS,Psychology,1312,17580,1
+2004,PEERS,Psychology,1447,17942,1
+2005,PEERS,Psychology,1407,18141,1
+2006,PEERS,Psychology,1385,18576,1
+2007,PEERS,Psychology,1484,18995,1
+2008,PEERS,Psychology,1516,18845,1
+2009,PEERS,Psychology,1451,18590,1
+2010,PEERS,Psychology,1437,18790,1
+2011,PEERS,Psychology,1368,18795,1
+2012,PEERS,Psychology,1488,19270,1
+2013,PEERS,Psychology,1571,19538,1
+2014,PEERS,Psychology,1628,20099,1
+2015,PEERS,Psychology,1626,20271,1
+2016,PEERS,Psychology,1610,20437,1
+2017,PEERS,Psychology,1650,20338,1
+2018,PEERS,Psychology,1427,20080,1
+2019,PEERS,Psychology,1518,20182,1
+2020,PEERS,Psychology,1547,20005,1
+2021,PEERS,Psychology,1491,19293,1
+2022,PEERS,Psychology,1591,19419,1
+2023,PEERS,Psychology,1600,18713,1
+2024,PEERS,Psychology,1526,17440,1
+1984,PEERS,Economics,477,14019,1
+1985,PEERS,Economics,548,13831,1
+1986,PEERS,Economics,557,14069,1
+1987,PEERS,Economics,609,14178,1
+1988,PEERS,Economics,608,14718,1
+1989,PEERS,Economics,535,14888,1
+1990,PEERS,Economics,536,15297,1
+1991,PEERS,Economics,587,16333,1
+1992,PEERS,Economics,508,16370,1
+1993,PEERS,Economics,471,16508,1
+1994,PEERS,Economics,441,16296,1
+1995,PEERS,Economics,424,15894,1
+1996,PEERS,Economics,419,16200,1
+1997,PEERS,Economics,430,15994,1
+1998,PEERS,Economics,444,15833,1
+1999,PEERS,Economics,473,16012,1
+2000,PEERS,Economics,498,16130,1
+2001,PEERS,Economics,485,15950,1
+2002,PEERS,Economics,553,16680,1
+2003,PEERS,Economics,552,17580,1
+2004,PEERS,Economics,622,17942,1
+2005,PEERS,Economics,616,18141,1
+2006,PEERS,Economics,585,18576,1
+2007,PEERS,Economics,565,18995,1
+2008,PEERS,Economics,616,18845,1
+2009,PEERS,Economics,684,18590,1
+2010,PEERS,Economics,621,18790,1
+2011,PEERS,Economics,687,18795,1
+2012,PEERS,Economics,633,19270,1
+2013,PEERS,Economics,654,19538,1
+2014,PEERS,Economics,746,20099,1
+2015,PEERS,Economics,779,20271,1
+2016,PEERS,Economics,764,20437,1
+2017,PEERS,Economics,741,20338,1
+2018,PEERS,Economics,763,20080,1
+2019,PEERS,Economics,798,20182,1
+2020,PEERS,Economics,800,20005,1
+2021,PEERS,Economics,674,19293,1
+2022,PEERS,Economics,710,19419,1
+2023,PEERS,Economics,654,18713,1
+2024,PEERS,Economics,560,17440,1
+1984,PEERS,History,428,14019,1
+1985,PEERS,History,398,13831,1
+1986,PEERS,History,371,14069,1
+1987,PEERS,History,419,14178,1
+1988,PEERS,History,477,14718,1
+1989,PEERS,History,478,14888,1
+1990,PEERS,History,508,15297,1
+1991,PEERS,History,565,16333,1
+1992,PEERS,History,637,16370,1
+1993,PEERS,History,673,16508,1
+1994,PEERS,History,591,16296,1
+1995,PEERS,History,548,15894,1
+1996,PEERS,History,611,16200,1
+1997,PEERS,History,528,15994,1
+1998,PEERS,History,535,15833,1
+1999,PEERS,History,538,16012,1
+2000,PEERS,History,578,16130,1
+2001,PEERS,History,528,15950,1
+2002,PEERS,History,576,16680,1
+2003,PEERS,History,620,17580,1
+2004,PEERS,History,609,17942,1
+2005,PEERS,History,627,18141,1
+2006,PEERS,History,667,18576,1
+2007,PEERS,History,777,18995,1
+2008,PEERS,History,696,18845,1
+2009,PEERS,History,686,18590,1
+2010,PEERS,History,725,18790,1
+2011,PEERS,History,643,18795,1
+2012,PEERS,History,695,19270,1
+2013,PEERS,History,599,19538,1
+2014,PEERS,History,565,20099,1
+2015,PEERS,History,554,20271,1
+2016,PEERS,History,464,20437,1
+2017,PEERS,History,459,20338,1
+2018,PEERS,History,409,20080,1
+2019,PEERS,History,446,20182,1
+2020,PEERS,History,398,20005,1
+2021,PEERS,History,379,19293,1
+2022,PEERS,History,388,19419,1
+2023,PEERS,History,404,18713,1
+2024,PEERS,History,379,17440,1
+1984,PEERS,International affairs,56,14019,1
+1985,PEERS,International affairs,33,13831,1
+1986,PEERS,International affairs,55,14069,1
+1987,PEERS,International affairs,58,14178,1
+1988,PEERS,International affairs,85,14718,1
+1989,PEERS,International affairs,113,14888,1
+1990,PEERS,International affairs,119,15297,1
+1991,PEERS,International affairs,103,16333,1
+1992,PEERS,International affairs,139,16370,1
+1993,PEERS,International affairs,124,16508,1
+1994,PEERS,International affairs,130,16296,1
+1995,PEERS,International affairs,105,15894,1
+1996,PEERS,International affairs,117,16200,1
+1997,PEERS,International affairs,112,15994,1
+1998,PEERS,International affairs,118,15833,1
+1999,PEERS,International affairs,92,16012,1
+2000,PEERS,International affairs,95,16130,1
+2001,PEERS,International affairs,99,15950,1
+2002,PEERS,International affairs,110,16680,1
+2003,PEERS,International affairs,123,17580,1
+2004,PEERS,International affairs,129,17942,1
+2005,PEERS,International affairs,137,18141,1
+2006,PEERS,International affairs,159,18576,1
+2007,PEERS,International affairs,143,18995,1
+2008,PEERS,International affairs,137,18845,1
+2009,PEERS,International affairs,136,18590,1
+2010,PEERS,International affairs,181,18790,1
+2011,PEERS,International affairs,184,18795,1
+2012,PEERS,International affairs,188,19270,1
+2013,PEERS,International affairs,211,19538,1
+2014,PEERS,International affairs,217,20099,1
+2015,PEERS,International affairs,219,20271,1
+2016,PEERS,International affairs,201,20437,1
+2017,PEERS,International affairs,166,20338,1
+2018,PEERS,International affairs,177,20080,1
+2019,PEERS,International affairs,158,20182,1
+2020,PEERS,International affairs,162,20005,1
+2021,PEERS,International affairs,162,19293,1
+2022,PEERS,International affairs,151,19419,1
+2023,PEERS,International affairs,143,18713,1
+2024,PEERS,International affairs,99,17440,1
+1984,PEERS,Political science,739,14019,1
+1985,PEERS,Political science,649,13831,1
+1986,PEERS,Political science,707,14069,1
+1987,PEERS,Political science,750,14178,1
+1988,PEERS,Political science,729,14718,1
+1989,PEERS,Political science,811,14888,1
+1990,PEERS,Political science,906,15297,1
+1991,PEERS,Political science,921,16333,1
+1992,PEERS,Political science,953,16370,1
+1993,PEERS,Political science,988,16508,1
+1994,PEERS,Political science,916,16296,1
+1995,PEERS,Political science,804,15894,1
+1996,PEERS,Political science,750,16200,1
+1997,PEERS,Political science,725,15994,1
+1998,PEERS,Political science,706,15833,1
+1999,PEERS,Political science,717,16012,1
+2000,PEERS,Political science,766,16130,1
+2001,PEERS,Political science,745,15950,1
+2002,PEERS,Political science,756,16680,1
+2003,PEERS,Political science,856,17580,1
+2004,PEERS,Political science,855,17942,1
+2005,PEERS,Political science,936,18141,1
+2006,PEERS,Political science,941,18576,1
+2007,PEERS,Political science,954,18995,1
+2008,PEERS,Political science,939,18845,1
+2009,PEERS,Political science,899,18590,1
+2010,PEERS,Political science,899,18790,1
+2011,PEERS,Political science,913,18795,1
+2012,PEERS,Political science,897,19270,1
+2013,PEERS,Political science,852,19538,1
+2014,PEERS,Political science,798,20099,1
+2015,PEERS,Political science,769,20271,1
+2016,PEERS,Political science,781,20437,1
+2017,PEERS,Political science,776,20338,1
+2018,PEERS,Political science,734,20080,1
+2019,PEERS,Political science,800,20182,1
+2020,PEERS,Political science,803,20005,1
+2021,PEERS,Political science,796,19293,1
+2022,PEERS,Political science,799,19419,1
+2023,PEERS,Political science,733,18713,1
+2024,PEERS,Political science,673,17440,1
+1984,PEERS,Sociology & anthropology,225,14019,1
+1985,PEERS,Sociology & anthropology,245,13831,1
+1986,PEERS,Sociology & anthropology,291,14069,1
+1987,PEERS,Sociology & anthropology,240,14178,1
+1988,PEERS,Sociology & anthropology,288,14718,1
+1989,PEERS,Sociology & anthropology,346,14888,1
+1990,PEERS,Sociology & anthropology,382,15297,1
+1991,PEERS,Sociology & anthropology,416,16333,1
+1992,PEERS,Sociology & anthropology,471,16370,1
+1993,PEERS,Sociology & anthropology,435,16508,1
+1994,PEERS,Sociology & anthropology,495,16296,1
+1995,PEERS,Sociology & anthropology,479,15894,1
+1996,PEERS,Sociology & anthropology,526,16200,1
+1997,PEERS,Sociology & anthropology,527,15994,1
+1998,PEERS,Sociology & anthropology,521,15833,1
+1999,PEERS,Sociology & anthropology,521,16012,1
+2000,PEERS,Sociology & anthropology,535,16130,1
+2001,PEERS,Sociology & anthropology,566,15950,1
+2002,PEERS,Sociology & anthropology,525,16680,1
+2003,PEERS,Sociology & anthropology,615,17580,1
+2004,PEERS,Sociology & anthropology,638,17942,1
+2005,PEERS,Sociology & anthropology,660,18141,1
+2006,PEERS,Sociology & anthropology,656,18576,1
+2007,PEERS,Sociology & anthropology,610,18995,1
+2008,PEERS,Sociology & anthropology,664,18845,1
+2009,PEERS,Sociology & anthropology,657,18590,1
+2010,PEERS,Sociology & anthropology,685,18790,1
+2011,PEERS,Sociology & anthropology,706,18795,1
+2012,PEERS,Sociology & anthropology,703,19270,1
+2013,PEERS,Sociology & anthropology,770,19538,1
+2014,PEERS,Sociology & anthropology,758,20099,1
+2015,PEERS,Sociology & anthropology,708,20271,1
+2016,PEERS,Sociology & anthropology,620,20437,1
+2017,PEERS,Sociology & anthropology,609,20338,1
+2018,PEERS,Sociology & anthropology,628,20080,1
+2019,PEERS,Sociology & anthropology,610,20182,1
+2020,PEERS,Sociology & anthropology,543,20005,1
+2021,PEERS,Sociology & anthropology,542,19293,1
+2022,PEERS,Sociology & anthropology,534,19419,1
+2023,PEERS,Sociology & anthropology,508,18713,1
+2024,PEERS,Sociology & anthropology,457,17440,1
+1984,PEERS,Communication / rhetoric & media,270,14019,1
+1985,PEERS,Communication / rhetoric & media,264,13831,1
+1986,PEERS,Communication / rhetoric & media,279,14069,1
+1987,PEERS,Communication / rhetoric & media,339,14178,1
+1988,PEERS,Communication / rhetoric & media,333,14718,1
+1989,PEERS,Communication / rhetoric & media,381,14888,1
+1990,PEERS,Communication / rhetoric & media,406,15297,1
+1991,PEERS,Communication / rhetoric & media,535,16333,1
+1992,PEERS,Communication / rhetoric & media,547,16370,1
+1993,PEERS,Communication / rhetoric & media,539,16508,1
+1994,PEERS,Communication / rhetoric & media,555,16296,1
+1995,PEERS,Communication / rhetoric & media,450,15894,1
+1996,PEERS,Communication / rhetoric & media,474,16200,1
+1997,PEERS,Communication / rhetoric & media,474,15994,1
+1998,PEERS,Communication / rhetoric & media,525,15833,1
+1999,PEERS,Communication / rhetoric & media,546,16012,1
+2000,PEERS,Communication / rhetoric & media,543,16130,1
+2001,PEERS,Communication / rhetoric & media,611,15950,1
+2002,PEERS,Communication / rhetoric & media,570,16680,1
+2003,PEERS,Communication / rhetoric & media,648,17580,1
+2004,PEERS,Communication / rhetoric & media,685,17942,1
+2005,PEERS,Communication / rhetoric & media,753,18141,1
+2006,PEERS,Communication / rhetoric & media,651,18576,1
+2007,PEERS,Communication / rhetoric & media,710,18995,1
+2008,PEERS,Communication / rhetoric & media,743,18845,1
+2009,PEERS,Communication / rhetoric & media,742,18590,1
+2010,PEERS,Communication / rhetoric & media,640,18790,1
+2011,PEERS,Communication / rhetoric & media,615,18795,1
+2012,PEERS,Communication / rhetoric & media,585,19270,1
+2013,PEERS,Communication / rhetoric & media,637,19538,1
+2014,PEERS,Communication / rhetoric & media,630,20099,1
+2015,PEERS,Communication / rhetoric & media,576,20271,1
+2016,PEERS,Communication / rhetoric & media,569,20437,1
+2017,PEERS,Communication / rhetoric & media,553,20338,1
+2018,PEERS,Communication / rhetoric & media,522,20080,1
+2019,PEERS,Communication / rhetoric & media,479,20182,1
+2020,PEERS,Communication / rhetoric & media,454,20005,1
+2021,PEERS,Communication / rhetoric & media,480,19293,1
+2022,PEERS,Communication / rhetoric & media,407,19419,1
+2023,PEERS,Communication / rhetoric & media,329,18713,1
+2024,PEERS,Communication / rhetoric & media,346,17440,1
+1984,PEERS,Theatre,78,14019,1
+1985,PEERS,Theatre,97,13831,1
+1986,PEERS,Theatre,82,14069,1
+1987,PEERS,Theatre,85,14178,1
+1988,PEERS,Theatre,93,14718,1
+1989,PEERS,Theatre,96,14888,1
+1990,PEERS,Theatre,101,15297,1
+1991,PEERS,Theatre,137,16333,1
+1992,PEERS,Theatre,130,16370,1
+1993,PEERS,Theatre,118,16508,1
+1994,PEERS,Theatre,133,16296,1
+1995,PEERS,Theatre,133,15894,1
+1996,PEERS,Theatre,106,16200,1
+1997,PEERS,Theatre,131,15994,1
+1998,PEERS,Theatre,160,15833,1
+1999,PEERS,Theatre,133,16012,1
+2000,PEERS,Theatre,143,16130,1
+2001,PEERS,Theatre,170,15950,1
+2002,PEERS,Theatre,203,16680,1
+2003,PEERS,Theatre,174,17580,1
+2004,PEERS,Theatre,189,17942,1
+2005,PEERS,Theatre,194,18141,1
+2006,PEERS,Theatre,192,18576,1
+2007,PEERS,Theatre,214,18995,1
+2008,PEERS,Theatre,216,18845,1
+2009,PEERS,Theatre,235,18590,1
+2010,PEERS,Theatre,241,18790,1
+2011,PEERS,Theatre,216,18795,1
+2012,PEERS,Theatre,198,19270,1
+2013,PEERS,Theatre,224,19538,1
+2014,PEERS,Theatre,220,20099,1
+2015,PEERS,Theatre,250,20271,1
+2016,PEERS,Theatre,214,20437,1
+2017,PEERS,Theatre,228,20338,1
+2018,PEERS,Theatre,235,20080,1
+2019,PEERS,Theatre,231,20182,1
+2020,PEERS,Theatre,201,20005,1
+2021,PEERS,Theatre,201,19293,1
+2022,PEERS,Theatre,198,19419,1
+2023,PEERS,Theatre,157,18713,1
+2024,PEERS,Theatre,159,17440,1
+1984,PEERS,Art & art history,206,14019,1
+1985,PEERS,Art & art history,200,13831,1
+1986,PEERS,Art & art history,242,14069,1
+1987,PEERS,Art & art history,203,14178,1
+1988,PEERS,Art & art history,261,14718,1
+1989,PEERS,Art & art history,252,14888,1
+1990,PEERS,Art & art history,316,15297,1
+1991,PEERS,Art & art history,306,16333,1
+1992,PEERS,Art & art history,367,16370,1
+1993,PEERS,Art & art history,390,16508,1
+1994,PEERS,Art & art history,369,16296,1
+1995,PEERS,Art & art history,354,15894,1
+1996,PEERS,Art & art history,381,16200,1
+1997,PEERS,Art & art history,345,15994,1
+1998,PEERS,Art & art history,365,15833,1
+1999,PEERS,Art & art history,373,16012,1
+2000,PEERS,Art & art history,426,16130,1
+2001,PEERS,Art & art history,405,15950,1
+2002,PEERS,Art & art history,468,16680,1
+2003,PEERS,Art & art history,480,17580,1
+2004,PEERS,Art & art history,496,17942,1
+2005,PEERS,Art & art history,521,18141,1
+2006,PEERS,Art & art history,524,18576,1
+2007,PEERS,Art & art history,522,18995,1
+2008,PEERS,Art & art history,514,18845,1
+2009,PEERS,Art & art history,501,18590,1
+2010,PEERS,Art & art history,490,18790,1
+2011,PEERS,Art & art history,523,18795,1
+2012,PEERS,Art & art history,469,19270,1
+2013,PEERS,Art & art history,450,19538,1
+2014,PEERS,Art & art history,494,20099,1
+2015,PEERS,Art & art history,415,20271,1
+2016,PEERS,Art & art history,362,20437,1
+2017,PEERS,Art & art history,397,20338,1
+2018,PEERS,Art & art history,331,20080,1
+2019,PEERS,Art & art history,356,20182,1
+2020,PEERS,Art & art history,349,20005,1
+2021,PEERS,Art & art history,297,19293,1
+2022,PEERS,Art & art history,331,19419,1
+2023,PEERS,Art & art history,296,18713,1
+2024,PEERS,Art & art history,299,17440,1
+1984,PEERS,Music,143,14019,1
+1985,PEERS,Music,135,13831,1
+1986,PEERS,Music,128,14069,1
+1987,PEERS,Music,123,14178,1
+1988,PEERS,Music,121,14718,1
+1989,PEERS,Music,99,14888,1
+1990,PEERS,Music,139,15297,1
+1991,PEERS,Music,171,16333,1
+1992,PEERS,Music,138,16370,1
+1993,PEERS,Music,173,16508,1
+1994,PEERS,Music,168,16296,1
+1995,PEERS,Music,159,15894,1
+1996,PEERS,Music,205,16200,1
+1997,PEERS,Music,198,15994,1
+1998,PEERS,Music,200,15833,1
+1999,PEERS,Music,242,16012,1
+2000,PEERS,Music,214,16130,1
+2001,PEERS,Music,237,15950,1
+2002,PEERS,Music,261,16680,1
+2003,PEERS,Music,268,17580,1
+2004,PEERS,Music,301,17942,1
+2005,PEERS,Music,285,18141,1
+2006,PEERS,Music,284,18576,1
+2007,PEERS,Music,291,18995,1
+2008,PEERS,Music,298,18845,1
+2009,PEERS,Music,290,18590,1
+2010,PEERS,Music,360,18790,1
+2011,PEERS,Music,385,18795,1
+2012,PEERS,Music,387,19270,1
+2013,PEERS,Music,372,19538,1
+2014,PEERS,Music,361,20099,1
+2015,PEERS,Music,319,20271,1
+2016,PEERS,Music,338,20437,1
+2017,PEERS,Music,304,20338,1
+2018,PEERS,Music,293,20080,1
+2019,PEERS,Music,309,20182,1
+2020,PEERS,Music,312,20005,1
+2021,PEERS,Music,276,19293,1
+2022,PEERS,Music,273,19419,1
+2023,PEERS,Music,278,18713,1
+2024,PEERS,Music,274,17440,1
+1984,PEERS,Business,3498,14019,1
+1985,PEERS,Business,3488,13831,1
+1986,PEERS,Business,3412,14069,1
+1987,PEERS,Business,3457,14178,1
+1988,PEERS,Business,3565,14718,1
+1989,PEERS,Business,3606,14888,1
+1990,PEERS,Business,3533,15297,1
+1991,PEERS,Business,3251,16333,1
+1992,PEERS,Business,3290,16370,1
+1993,PEERS,Business,3509,16508,1
+1994,PEERS,Business,3546,16296,1
+1995,PEERS,Business,3156,15894,1
+1996,PEERS,Business,3214,16200,1
+1997,PEERS,Business,3126,15994,1
+1998,PEERS,Business,2939,15833,1
+1999,PEERS,Business,3071,16012,1
+2000,PEERS,Business,3045,16130,1
+2001,PEERS,Business,3076,15950,1
+2002,PEERS,Business,3133,16680,1
+2003,PEERS,Business,3491,17580,1
+2004,PEERS,Business,3340,17942,1
+2005,PEERS,Business,3467,18141,1
+2006,PEERS,Business,3371,18576,1
+2007,PEERS,Business,3352,18995,1
+2008,PEERS,Business,3155,18845,0
+2009,PEERS,Business,2988,18590,0
+2010,PEERS,Business,2933,18790,0
+2011,PEERS,Business,3089,18795,0
+2012,PEERS,Business,3134,19270,0
+2013,PEERS,Business,3083,19538,0
+2014,PEERS,Business,3250,20099,0
+2015,PEERS,Business,3437,20271,0
+2016,PEERS,Business,3665,20437,0
+2017,PEERS,Business,3582,20338,0
+2018,PEERS,Business,3691,20080,0
+2019,PEERS,Business,3635,20182,0
+2020,PEERS,Business,3567,20005,0
+2021,PEERS,Business,3406,19293,0
+2022,PEERS,Business,3158,19419,0
+2023,PEERS,Business,3035,18713,0
+2024,PEERS,Business,2863,17440,0
+1984,PEERS,Education,693,14019,1
+1985,PEERS,Education,631,13831,1
+1986,PEERS,Education,669,14069,1
+1987,PEERS,Education,596,14178,1
+1988,PEERS,Education,627,14718,1
+1989,PEERS,Education,620,14888,1
+1990,PEERS,Education,712,15297,1
+1991,PEERS,Education,777,16333,1
+1992,PEERS,Education,710,16370,1
+1993,PEERS,Education,720,16508,1
+1994,PEERS,Education,707,16296,1
+1995,PEERS,Education,872,15894,1
+1996,PEERS,Education,817,16200,1
+1997,PEERS,Education,741,15994,1
+1998,PEERS,Education,657,15833,1
+1999,PEERS,Education,719,16012,1
+2000,PEERS,Education,688,16130,1
+2001,PEERS,Education,595,15950,1
+2002,PEERS,Education,724,16680,1
+2003,PEERS,Education,731,17580,1
+2004,PEERS,Education,663,17942,0
+2005,PEERS,Education,616,18141,0
+2006,PEERS,Education,598,18576,0
+2007,PEERS,Education,574,18995,0
+2008,PEERS,Education,519,18845,0
+2009,PEERS,Education,515,18590,0
+2010,PEERS,Education,532,18790,0
+2011,PEERS,Education,593,18795,0
+2012,PEERS,Education,561,19270,0
+2013,PEERS,Education,572,19538,0
+2014,PEERS,Education,546,20099,0
+2015,PEERS,Education,547,20271,0
+2016,PEERS,Education,583,20437,0
+2017,PEERS,Education,572,20338,0
+2018,PEERS,Education,630,20080,0
+2019,PEERS,Education,530,20182,0
+2020,PEERS,Education,585,20005,0
+2021,PEERS,Education,578,19293,0
+2022,PEERS,Education,665,19419,0
+2023,PEERS,Education,572,18713,0
+2024,PEERS,Education,500,17440,0

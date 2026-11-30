@@ -1,0 +1,1081 @@
+year,segment,field,degrees,segment_total
+2015,LC,Biology,47,508
+2016,LC,Biology,39,464
+2017,LC,Biology,38,431
+2018,LC,Biology,50,461
+2019,LC,Biology,45,520
+2020,LC,Biology,33,432
+2021,LC,Biology,34,403
+2022,LC,Biology,40,424
+2023,LC,Biology,42,426
+2024,LC,Biology,44,436
+2015,LC,Biochemistry & molecular biology,14,508
+2016,LC,Biochemistry & molecular biology,17,464
+2017,LC,Biochemistry & molecular biology,20,431
+2018,LC,Biochemistry & molecular biology,12,461
+2019,LC,Biochemistry & molecular biology,28,520
+2020,LC,Biochemistry & molecular biology,18,432
+2021,LC,Biochemistry & molecular biology,11,403
+2022,LC,Biochemistry & molecular biology,21,424
+2023,LC,Biochemistry & molecular biology,18,426
+2024,LC,Biochemistry & molecular biology,18,436
+2015,LC,Chemistry,11,508
+2016,LC,Chemistry,8,464
+2017,LC,Chemistry,7,431
+2018,LC,Chemistry,16,461
+2019,LC,Chemistry,18,520
+2020,LC,Chemistry,12,432
+2021,LC,Chemistry,7,403
+2022,LC,Chemistry,8,424
+2023,LC,Chemistry,3,426
+2024,LC,Chemistry,7,436
+2015,LC,Physics,14,508
+2016,LC,Physics,12,464
+2017,LC,Physics,9,431
+2018,LC,Physics,19,461
+2019,LC,Physics,9,520
+2020,LC,Physics,7,432
+2021,LC,Physics,7,403
+2022,LC,Physics,12,424
+2023,LC,Physics,4,426
+2024,LC,Physics,5,436
+2015,LC,Mathematics,22,508
+2016,LC,Mathematics,7,464
+2017,LC,Mathematics,21,431
+2018,LC,Mathematics,13,461
+2019,LC,Mathematics,14,520
+2020,LC,Mathematics,13,432
+2021,LC,Mathematics,15,403
+2022,LC,Mathematics,16,424
+2023,LC,Mathematics,7,426
+2024,LC,Mathematics,9,436
+2015,LC,Computer science,8,508
+2016,LC,Computer science,10,464
+2017,LC,Computer science,7,431
+2018,LC,Computer science,10,461
+2019,LC,Computer science,12,520
+2020,LC,Computer science,10,432
+2021,LC,Computer science,8,403
+2022,LC,Computer science,4,424
+2023,LC,Computer science,14,426
+2024,LC,Computer science,20,436
+2015,LC,Computer science & mathematics,8,508
+2016,LC,Computer science & mathematics,5,464
+2017,LC,Computer science & mathematics,10,431
+2018,LC,Computer science & mathematics,13,461
+2019,LC,Computer science & mathematics,11,520
+2020,LC,Computer science & mathematics,19,432
+2021,LC,Computer science & mathematics,6,403
+2022,LC,Computer science & mathematics,9,424
+2023,LC,Computer science & mathematics,6,426
+2024,LC,Computer science & mathematics,7,436
+2015,LC,Environmental studies,14,508
+2016,LC,Environmental studies,13,464
+2017,LC,Environmental studies,17,431
+2018,LC,Environmental studies,16,461
+2019,LC,Environmental studies,15,520
+2020,LC,Environmental studies,15,432
+2021,LC,Environmental studies,15,403
+2022,LC,Environmental studies,27,424
+2023,LC,Environmental studies,25,426
+2024,LC,Environmental studies,24,436
+2015,LC,East Asian studies,5,508
+2016,LC,East Asian studies,2,464
+2017,LC,East Asian studies,6,431
+2018,LC,East Asian studies,2,461
+2019,LC,East Asian studies,2,520
+2020,LC,East Asian studies,3,432
+2021,LC,East Asian studies,1,403
+2022,LC,East Asian studies,2,424
+2023,LC,East Asian studies,1,426
+2024,LC,East Asian studies,1,436
+2015,LC,English,34,508
+2016,LC,English,24,464
+2017,LC,English,28,431
+2018,LC,English,34,461
+2019,LC,English,45,520
+2020,LC,English,25,432
+2021,LC,English,25,403
+2022,LC,English,22,424
+2023,LC,English,29,426
+2024,LC,English,28,436
+2015,LC,World languages (general),17,508
+2016,LC,World languages (general),11,464
+2017,LC,World languages (general),12,431
+2018,LC,World languages (general),8,461
+2019,LC,World languages (general),8,520
+2020,LC,World languages (general),3,432
+2021,LC,World languages (general),7,403
+2022,LC,World languages (general),6,424
+2023,LC,World languages (general),5,426
+2024,LC,World languages (general),6,436
+2015,LC,French,7,508
+2016,LC,French,3,464
+2017,LC,French,2,431
+2018,LC,French,8,461
+2019,LC,French,4,520
+2020,LC,French,1,432
+2021,LC,French,0,403
+2022,LC,French,2,424
+2023,LC,French,2,426
+2024,LC,French,1,436
+2015,LC,German,5,508
+2016,LC,German,3,464
+2017,LC,German,3,431
+2018,LC,German,2,461
+2019,LC,German,4,520
+2020,LC,German,3,432
+2021,LC,German,3,403
+2022,LC,German,2,424
+2023,LC,German,3,426
+2024,LC,German,2,436
+2015,LC,Hispanic studies (Spanish),6,508
+2016,LC,Hispanic studies (Spanish),10,464
+2017,LC,Hispanic studies (Spanish),6,431
+2018,LC,Hispanic studies (Spanish),7,461
+2019,LC,Hispanic studies (Spanish),9,520
+2020,LC,Hispanic studies (Spanish),6,432
+2021,LC,Hispanic studies (Spanish),11,403
+2022,LC,Hispanic studies (Spanish),6,424
+2023,LC,Hispanic studies (Spanish),7,426
+2024,LC,Hispanic studies (Spanish),6,436
+2015,LC,Classics,4,508
+2016,LC,Classics,2,464
+2017,LC,Classics,2,431
+2018,LC,Classics,3,461
+2019,LC,Classics,3,520
+2020,LC,Classics,2,432
+2021,LC,Classics,1,403
+2022,LC,Classics,3,424
+2023,LC,Classics,1,426
+2024,LC,Classics,4,436
+2015,LC,Philosophy,12,508
+2016,LC,Philosophy,10,464
+2017,LC,Philosophy,11,431
+2018,LC,Philosophy,3,461
+2019,LC,Philosophy,10,520
+2020,LC,Philosophy,5,432
+2021,LC,Philosophy,2,403
+2022,LC,Philosophy,10,424
+2023,LC,Philosophy,9,426
+2024,LC,Philosophy,8,436
+2015,LC,Religious studies,6,508
+2016,LC,Religious studies,2,464
+2017,LC,Religious studies,3,431
+2018,LC,Religious studies,1,461
+2019,LC,Religious studies,7,520
+2020,LC,Religious studies,5,432
+2021,LC,Religious studies,4,403
+2022,LC,Religious studies,3,424
+2023,LC,Religious studies,8,426
+2024,LC,Religious studies,2,436
+2015,LC,Psychology,79,508
+2016,LC,Psychology,64,464
+2017,LC,Psychology,57,431
+2018,LC,Psychology,62,461
+2019,LC,Psychology,73,520
+2020,LC,Psychology,66,432
+2021,LC,Psychology,69,403
+2022,LC,Psychology,64,424
+2023,LC,Psychology,63,426
+2024,LC,Psychology,82,436
+2015,LC,Economics,25,508
+2016,LC,Economics,24,464
+2017,LC,Economics,22,431
+2018,LC,Economics,14,461
+2019,LC,Economics,26,520
+2020,LC,Economics,18,432
+2021,LC,Economics,25,403
+2022,LC,Economics,13,424
+2023,LC,Economics,20,426
+2024,LC,Economics,12,436
+2015,LC,History,28,508
+2016,LC,History,24,464
+2017,LC,History,15,431
+2018,LC,History,20,461
+2019,LC,History,24,520
+2020,LC,History,7,432
+2021,LC,History,22,403
+2022,LC,History,16,424
+2023,LC,History,20,426
+2024,LC,History,17,436
+2015,LC,International affairs,44,508
+2016,LC,International affairs,35,464
+2017,LC,International affairs,33,431
+2018,LC,International affairs,33,461
+2019,LC,International affairs,37,520
+2020,LC,International affairs,38,432
+2021,LC,International affairs,26,403
+2022,LC,International affairs,36,424
+2023,LC,International affairs,37,426
+2024,LC,International affairs,30,436
+2015,LC,Political science,14,508
+2016,LC,Political science,15,464
+2017,LC,Political science,10,431
+2018,LC,Political science,13,461
+2019,LC,Political science,16,520
+2020,LC,Political science,21,432
+2021,LC,Political science,11,403
+2022,LC,Political science,13,424
+2023,LC,Political science,20,426
+2024,LC,Political science,13,436
+2015,LC,Sociology & anthropology,16,508
+2016,LC,Sociology & anthropology,43,464
+2017,LC,Sociology & anthropology,39,431
+2018,LC,Sociology & anthropology,33,461
+2019,LC,Sociology & anthropology,36,520
+2020,LC,Sociology & anthropology,42,432
+2021,LC,Sociology & anthropology,32,403
+2022,LC,Sociology & anthropology,33,424
+2023,LC,Sociology & anthropology,31,426
+2024,LC,Sociology & anthropology,33,436
+2015,LC,Communication / rhetoric & media,20,508
+2016,LC,Communication / rhetoric & media,38,464
+2017,LC,Communication / rhetoric & media,26,431
+2018,LC,Communication / rhetoric & media,25,461
+2019,LC,Communication / rhetoric & media,23,520
+2020,LC,Communication / rhetoric & media,26,432
+2021,LC,Communication / rhetoric & media,28,403
+2022,LC,Communication / rhetoric & media,21,424
+2023,LC,Communication / rhetoric & media,20,426
+2024,LC,Communication / rhetoric & media,24,436
+2015,LC,Theatre,12,508
+2016,LC,Theatre,12,464
+2017,LC,Theatre,8,431
+2018,LC,Theatre,11,461
+2019,LC,Theatre,4,520
+2020,LC,Theatre,5,432
+2021,LC,Theatre,4,403
+2022,LC,Theatre,14,424
+2023,LC,Theatre,14,426
+2024,LC,Theatre,7,436
+2015,LC,Art & art history,21,508
+2016,LC,Art & art history,22,464
+2017,LC,Art & art history,17,431
+2018,LC,Art & art history,16,461
+2019,LC,Art & art history,28,520
+2020,LC,Art & art history,20,432
+2021,LC,Art & art history,22,403
+2022,LC,Art & art history,18,424
+2023,LC,Art & art history,12,426
+2024,LC,Art & art history,20,436
+2015,LC,Music,12,508
+2016,LC,Music,7,464
+2017,LC,Music,1,431
+2018,LC,Music,15,461
+2019,LC,Music,9,520
+2020,LC,Music,9,432
+2021,LC,Music,7,403
+2022,LC,Music,3,424
+2023,LC,Music,5,426
+2024,LC,Music,6,436
+2015,US,Biology,74810,1896738
+2016,US,Biology,76941,1922517
+2017,US,Biology,78171,1958408
+2018,US,Biology,78449,1986834
+2019,US,Biology,79690,2005373
+2020,US,Biology,82549,2030424
+2021,US,Biology,85539,2059222
+2022,US,Biology,84039,2006695
+2023,US,Biology,82159,1958168
+2024,US,Biology,79888,1947164
+2015,US,Biochemistry & molecular biology,9223,1896738
+2016,US,Biochemistry & molecular biology,10150,1922517
+2017,US,Biochemistry & molecular biology,10561,1958408
+2018,US,Biochemistry & molecular biology,10775,1986834
+2019,US,Biochemistry & molecular biology,10770,2005373
+2020,US,Biochemistry & molecular biology,11102,2030424
+2021,US,Biochemistry & molecular biology,11445,2059222
+2022,US,Biochemistry & molecular biology,11206,2006695
+2023,US,Biochemistry & molecular biology,11015,1958168
+2024,US,Biochemistry & molecular biology,10571,1947164
+2015,US,Chemistry,14446,1896738
+2016,US,Chemistry,14492,1922517
+2017,US,Chemistry,14962,1958408
+2018,US,Chemistry,14737,1986834
+2019,US,Chemistry,14331,2005373
+2020,US,Chemistry,14247,2030424
+2021,US,Chemistry,13866,2059222
+2022,US,Chemistry,13172,2006695
+2023,US,Chemistry,12314,1958168
+2024,US,Chemistry,11651,1947164
+2015,US,Physics,6651,1896738
+2016,US,Physics,6946,1922517
+2017,US,Physics,7111,1958408
+2018,US,Physics,7505,1986834
+2019,US,Physics,7617,2005373
+2020,US,Physics,7620,2030424
+2021,US,Physics,7385,2059222
+2022,US,Physics,7040,2006695
+2023,US,Physics,6864,1958168
+2024,US,Physics,6320,1947164
+2015,US,Mathematics,17462,1896738
+2016,US,Mathematics,17639,1922517
+2017,US,Mathematics,18055,1958408
+2018,US,Mathematics,18316,1986834
+2019,US,Mathematics,18417,2005373
+2020,US,Mathematics,18712,2030424
+2021,US,Mathematics,18043,2059222
+2022,US,Mathematics,17174,2006695
+2023,US,Mathematics,16063,1958168
+2024,US,Mathematics,14464,1947164
+2015,US,Computer science,38843,1896738
+2016,US,Computer science,44787,1922517
+2017,US,Computer science,51316,1958408
+2018,US,Computer science,59147,1986834
+2019,US,Computer science,64936,2005373
+2020,US,Computer science,71138,2030424
+2021,US,Computer science,77226,2059222
+2022,US,Computer science,80401,2006695
+2023,US,Computer science,83813,1958168
+2024,US,Computer science,88714,1947164
+2015,US,Computer science & mathematics,273,1896738
+2016,US,Computer science & mathematics,286,1922517
+2017,US,Computer science & mathematics,423,1958408
+2018,US,Computer science & mathematics,650,1986834
+2019,US,Computer science & mathematics,846,2005373
+2020,US,Computer science & mathematics,883,2030424
+2021,US,Computer science & mathematics,907,2059222
+2022,US,Computer science & mathematics,998,2006695
+2023,US,Computer science & mathematics,1083,1958168
+2024,US,Computer science & mathematics,1086,1947164
+2015,US,Environmental studies,11694,1896738
+2016,US,Environmental studies,11954,1922517
+2017,US,Environmental studies,12126,1958408
+2018,US,Environmental studies,13216,1986834
+2019,US,Environmental studies,13639,2005373
+2020,US,Environmental studies,14339,2030424
+2021,US,Environmental studies,14328,2059222
+2022,US,Environmental studies,14343,2006695
+2023,US,Environmental studies,14821,1958168
+2024,US,Environmental studies,15257,1947164
+2015,US,East Asian studies,1096,1896738
+2016,US,East Asian studies,1078,1922517
+2017,US,East Asian studies,970,1958408
+2018,US,East Asian studies,958,1986834
+2019,US,East Asian studies,980,2005373
+2020,US,East Asian studies,933,2030424
+2021,US,East Asian studies,854,2059222
+2022,US,East Asian studies,733,2006695
+2023,US,East Asian studies,687,1958168
+2024,US,East Asian studies,639,1947164
+2015,US,English,37155,1896738
+2016,US,English,34656,1922517
+2017,US,English,33237,1958408
+2018,US,English,32104,1986834
+2019,US,English,31409,2005373
+2020,US,English,30557,2030424
+2021,US,English,28819,2059222
+2022,US,English,26493,2006695
+2023,US,English,24996,1958168
+2024,US,English,24123,1947164
+2015,US,World languages (general),4649,1896738
+2016,US,World languages (general),4604,1922517
+2017,US,World languages (general),4598,1958408
+2018,US,World languages (general),4634,1986834
+2019,US,World languages (general),4646,2005373
+2020,US,World languages (general),4560,2030424
+2021,US,World languages (general),4344,2059222
+2022,US,World languages (general),4092,2006695
+2023,US,World languages (general),3894,1958168
+2024,US,World languages (general),3772,1947164
+2015,US,French,1972,1896738
+2016,US,French,1803,1922517
+2017,US,French,1673,1958408
+2018,US,French,1488,1986834
+2019,US,French,1432,2005373
+2020,US,French,1323,2030424
+2021,US,French,1261,2059222
+2022,US,French,996,2006695
+2023,US,French,950,1958168
+2024,US,French,837,1947164
+2015,US,German,885,1896738
+2016,US,German,861,1922517
+2017,US,German,793,1958408
+2018,US,German,742,1986834
+2019,US,German,703,2005373
+2020,US,German,672,2030424
+2021,US,German,604,2059222
+2022,US,German,455,2006695
+2023,US,German,425,1958168
+2024,US,German,403,1947164
+2015,US,Hispanic studies (Spanish),7517,1896738
+2016,US,Hispanic studies (Spanish),6873,1922517
+2017,US,Hispanic studies (Spanish),6422,1958408
+2018,US,Hispanic studies (Spanish),6013,1986834
+2019,US,Hispanic studies (Spanish),5763,2005373
+2020,US,Hispanic studies (Spanish),5874,2030424
+2021,US,Hispanic studies (Spanish),5493,2059222
+2022,US,Hispanic studies (Spanish),4754,2006695
+2023,US,Hispanic studies (Spanish),4382,1958168
+2024,US,Hispanic studies (Spanish),4012,1947164
+2015,US,Classics,1095,1896738
+2016,US,Classics,974,1922517
+2017,US,Classics,933,1958408
+2018,US,Classics,913,1986834
+2019,US,Classics,859,2005373
+2020,US,Classics,808,2030424
+2021,US,Classics,811,2059222
+2022,US,Classics,777,2006695
+2023,US,Classics,766,1958168
+2024,US,Classics,734,1947164
+2015,US,Philosophy,6506,1896738
+2016,US,Philosophy,5930,1922517
+2017,US,Philosophy,5921,1958408
+2018,US,Philosophy,5951,1986834
+2019,US,Philosophy,6254,2005373
+2020,US,Philosophy,6338,2030424
+2021,US,Philosophy,6407,2059222
+2022,US,Philosophy,6039,2006695
+2023,US,Philosophy,5686,1958168
+2024,US,Philosophy,5463,1947164
+2015,US,Religious studies,4352,1896738
+2016,US,Religious studies,4038,1922517
+2017,US,Religious studies,3632,1958408
+2018,US,Religious studies,3468,1986834
+2019,US,Religious studies,3210,2005373
+2020,US,Religious studies,5283,2030424
+2021,US,Religious studies,5337,2059222
+2022,US,Religious studies,5059,2006695
+2023,US,Religious studies,4978,1958168
+2024,US,Religious studies,5011,1947164
+2015,US,Psychology,117526,1896738
+2016,US,Psychology,117427,1922517
+2017,US,Psychology,116868,1958408
+2018,US,Psychology,117058,1986834
+2019,US,Psychology,116297,2005373
+2020,US,Psychology,119707,2030424
+2021,US,Psychology,126624,2059222
+2022,US,Psychology,129264,2006695
+2023,US,Psychology,132595,1958168
+2024,US,Psychology,135546,1947164
+2015,US,Economics,32698,1896738
+2016,US,Economics,33481,1922517
+2017,US,Economics,34082,1958408
+2018,US,Economics,35359,1986834
+2019,US,Economics,35043,2005373
+2020,US,Economics,34835,2030424
+2021,US,Economics,34433,2059222
+2022,US,Economics,32569,2006695
+2023,US,Economics,31060,1958168
+2024,US,Economics,30089,1947164
+2015,US,History,28071,1896738
+2016,US,History,25607,1922517
+2017,US,History,24094,1958408
+2018,US,History,23416,1986834
+2019,US,History,23132,2005373
+2020,US,History,23195,2030424
+2021,US,History,22866,2059222
+2022,US,History,21362,2006695
+2023,US,History,21332,1958168
+2024,US,History,20797,1947164
+2015,US,International affairs,9033,1896738
+2016,US,International affairs,8926,1922517
+2017,US,International affairs,8596,1958408
+2018,US,International affairs,8551,1986834
+2019,US,International affairs,8701,2005373
+2020,US,International affairs,8477,2030424
+2021,US,International affairs,8053,2059222
+2022,US,International affairs,7416,2006695
+2023,US,International affairs,7083,1958168
+2024,US,International affairs,6523,1947164
+2015,US,Political science,35493,1896738
+2016,US,Political science,34008,1922517
+2017,US,Political science,34249,1958408
+2018,US,Political science,35024,1986834
+2019,US,Political science,36661,2005373
+2020,US,Political science,38033,2030424
+2021,US,Political science,38698,2059222
+2022,US,Political science,37098,2006695
+2023,US,Political science,36321,1958168
+2024,US,Political science,35303,1947164
+2015,US,Sociology & anthropology,39409,1896738
+2016,US,Sociology & anthropology,37499,1922517
+2017,US,Sociology & anthropology,36231,1958408
+2018,US,Sociology & anthropology,36144,1986834
+2019,US,Sociology & anthropology,35187,2005373
+2020,US,Sociology & anthropology,34864,2030424
+2021,US,Sociology & anthropology,34659,2059222
+2022,US,Sociology & anthropology,32153,2006695
+2023,US,Sociology & anthropology,30727,1958168
+2024,US,Sociology & anthropology,29071,1947164
+2015,US,Communication / rhetoric & media,53363,1896738
+2016,US,Communication / rhetoric & media,54359,1922517
+2017,US,Communication / rhetoric & media,54756,1958408
+2018,US,Communication / rhetoric & media,53309,1986834
+2019,US,Communication / rhetoric & media,52866,2005373
+2020,US,Communication / rhetoric & media,52468,2030424
+2021,US,Communication / rhetoric & media,51504,2059222
+2022,US,Communication / rhetoric & media,47850,2006695
+2023,US,Communication / rhetoric & media,42592,1958168
+2024,US,Communication / rhetoric & media,41657,1947164
+2015,US,Theatre,11359,1896738
+2016,US,Theatre,11386,1922517
+2017,US,Theatre,11783,1958408
+2018,US,Theatre,11676,1986834
+2019,US,Theatre,12019,2005373
+2020,US,Theatre,12499,2030424
+2021,US,Theatre,12305,2059222
+2022,US,Theatre,11939,2006695
+2023,US,Theatre,11694,1958168
+2024,US,Theatre,11339,1947164
+2015,US,Art & art history,28737,1896738
+2016,US,Art & art history,27288,1922517
+2017,US,Art & art history,25763,1958408
+2018,US,Art & art history,25013,1986834
+2019,US,Art & art history,24201,2005373
+2020,US,Art & art history,24213,2030424
+2021,US,Art & art history,23117,2059222
+2022,US,Art & art history,22930,2006695
+2023,US,Art & art history,22549,1958168
+2024,US,Art & art history,23002,1947164
+2015,US,Music,15432,1896738
+2016,US,Music,14873,1922517
+2017,US,Music,15195,1958408
+2018,US,Music,15038,1986834
+2019,US,Music,14686,2005373
+2020,US,Music,14827,2030424
+2021,US,Music,14339,2059222
+2022,US,Music,14407,2006695
+2023,US,Music,14246,1958168
+2024,US,Music,14198,1947164
+2015,LAC,Biology,5735,74713
+2016,LAC,Biology,5874,73887
+2017,LAC,Biology,5761,73561
+2018,LAC,Biology,5722,73334
+2019,LAC,Biology,5346,72733
+2020,LAC,Biology,5317,72662
+2021,LAC,Biology,5306,68921
+2022,LAC,Biology,5304,69993
+2023,LAC,Biology,5096,66929
+2024,LAC,Biology,4726,65410
+2015,LAC,Biochemistry & molecular biology,1061,74713
+2016,LAC,Biochemistry & molecular biology,1126,73887
+2017,LAC,Biochemistry & molecular biology,1108,73561
+2018,LAC,Biochemistry & molecular biology,1125,73334
+2019,LAC,Biochemistry & molecular biology,1191,72733
+2020,LAC,Biochemistry & molecular biology,1222,72662
+2021,LAC,Biochemistry & molecular biology,1171,68921
+2022,LAC,Biochemistry & molecular biology,1267,69993
+2023,LAC,Biochemistry & molecular biology,1180,66929
+2024,LAC,Biochemistry & molecular biology,1180,65410
+2015,LAC,Chemistry,1548,74713
+2016,LAC,Chemistry,1581,73887
+2017,LAC,Chemistry,1574,73561
+2018,LAC,Chemistry,1545,73334
+2019,LAC,Chemistry,1450,72733
+2020,LAC,Chemistry,1400,72662
+2021,LAC,Chemistry,1330,68921
+2022,LAC,Chemistry,1335,69993
+2023,LAC,Chemistry,1175,66929
+2024,LAC,Chemistry,1175,65410
+2015,LAC,Physics,954,74713
+2016,LAC,Physics,991,73887
+2017,LAC,Physics,1004,73561
+2018,LAC,Physics,1035,73334
+2019,LAC,Physics,1023,72733
+2020,LAC,Physics,1011,72662
+2021,LAC,Physics,946,68921
+2022,LAC,Physics,930,69993
+2023,LAC,Physics,898,66929
+2024,LAC,Physics,833,65410
+2015,LAC,Mathematics,1698,74713
+2016,LAC,Mathematics,1788,73887
+2017,LAC,Mathematics,1778,73561
+2018,LAC,Mathematics,1836,73334
+2019,LAC,Mathematics,1806,72733
+2020,LAC,Mathematics,1709,72662
+2021,LAC,Mathematics,1549,68921
+2022,LAC,Mathematics,1563,69993
+2023,LAC,Mathematics,1514,66929
+2024,LAC,Mathematics,1297,65410
+2015,LAC,Computer science,1600,74713
+2016,LAC,Computer science,1799,73887
+2017,LAC,Computer science,1882,73561
+2018,LAC,Computer science,2099,73334
+2019,LAC,Computer science,2397,72733
+2020,LAC,Computer science,2571,72662
+2021,LAC,Computer science,2446,68921
+2022,LAC,Computer science,2516,69993
+2023,LAC,Computer science,2644,66929
+2024,LAC,Computer science,2677,65410
+2015,LAC,Computer science & mathematics,43,74713
+2016,LAC,Computer science & mathematics,43,73887
+2017,LAC,Computer science & mathematics,48,73561
+2018,LAC,Computer science & mathematics,44,73334
+2019,LAC,Computer science & mathematics,62,72733
+2020,LAC,Computer science & mathematics,71,72662
+2021,LAC,Computer science & mathematics,72,68921
+2022,LAC,Computer science & mathematics,91,69993
+2023,LAC,Computer science & mathematics,78,66929
+2024,LAC,Computer science & mathematics,95,65410
+2015,LAC,Environmental studies,1443,74713
+2016,LAC,Environmental studies,1477,73887
+2017,LAC,Environmental studies,1471,73561
+2018,LAC,Environmental studies,1559,73334
+2019,LAC,Environmental studies,1572,72733
+2020,LAC,Environmental studies,1622,72662
+2021,LAC,Environmental studies,1637,68921
+2022,LAC,Environmental studies,1686,69993
+2023,LAC,Environmental studies,1674,66929
+2024,LAC,Environmental studies,1673,65410
+2015,LAC,East Asian studies,238,74713
+2016,LAC,East Asian studies,221,73887
+2017,LAC,East Asian studies,210,73561
+2018,LAC,East Asian studies,192,73334
+2019,LAC,East Asian studies,180,72733
+2020,LAC,East Asian studies,164,72662
+2021,LAC,East Asian studies,149,68921
+2022,LAC,East Asian studies,133,69993
+2023,LAC,East Asian studies,120,66929
+2024,LAC,East Asian studies,120,65410
+2015,LAC,English,3446,74713
+2016,LAC,English,3251,73887
+2017,LAC,English,3090,73561
+2018,LAC,English,2975,73334
+2019,LAC,English,2811,72733
+2020,LAC,English,2789,72662
+2021,LAC,English,2509,68921
+2022,LAC,English,2335,69993
+2023,LAC,English,2211,66929
+2024,LAC,English,2086,65410
+2015,LAC,World languages (general),243,74713
+2016,LAC,World languages (general),235,73887
+2017,LAC,World languages (general),173,73561
+2018,LAC,World languages (general),216,73334
+2019,LAC,World languages (general),244,72733
+2020,LAC,World languages (general),212,72662
+2021,LAC,World languages (general),187,68921
+2022,LAC,World languages (general),205,69993
+2023,LAC,World languages (general),180,66929
+2024,LAC,World languages (general),175,65410
+2015,LAC,French,421,74713
+2016,LAC,French,348,73887
+2017,LAC,French,338,73561
+2018,LAC,French,332,73334
+2019,LAC,French,293,72733
+2020,LAC,French,279,72662
+2021,LAC,French,265,68921
+2022,LAC,French,216,69993
+2023,LAC,French,206,66929
+2024,LAC,French,165,65410
+2015,LAC,German,158,74713
+2016,LAC,German,165,73887
+2017,LAC,German,147,73561
+2018,LAC,German,134,73334
+2019,LAC,German,143,72733
+2020,LAC,German,131,72662
+2021,LAC,German,108,68921
+2022,LAC,German,108,69993
+2023,LAC,German,76,66929
+2024,LAC,German,97,65410
+2015,LAC,Hispanic studies (Spanish),809,74713
+2016,LAC,Hispanic studies (Spanish),689,73887
+2017,LAC,Hispanic studies (Spanish),695,73561
+2018,LAC,Hispanic studies (Spanish),664,73334
+2019,LAC,Hispanic studies (Spanish),568,72733
+2020,LAC,Hispanic studies (Spanish),604,72662
+2021,LAC,Hispanic studies (Spanish),562,68921
+2022,LAC,Hispanic studies (Spanish),488,69993
+2023,LAC,Hispanic studies (Spanish),443,66929
+2024,LAC,Hispanic studies (Spanish),347,65410
+2015,LAC,Classics,296,74713
+2016,LAC,Classics,270,73887
+2017,LAC,Classics,264,73561
+2018,LAC,Classics,270,73334
+2019,LAC,Classics,249,72733
+2020,LAC,Classics,254,72662
+2021,LAC,Classics,241,68921
+2022,LAC,Classics,246,69993
+2023,LAC,Classics,207,66929
+2024,LAC,Classics,203,65410
+2015,LAC,Philosophy,823,74713
+2016,LAC,Philosophy,764,73887
+2017,LAC,Philosophy,707,73561
+2018,LAC,Philosophy,728,73334
+2019,LAC,Philosophy,755,72733
+2020,LAC,Philosophy,751,72662
+2021,LAC,Philosophy,696,68921
+2022,LAC,Philosophy,721,69993
+2023,LAC,Philosophy,678,66929
+2024,LAC,Philosophy,610,65410
+2015,LAC,Religious studies,653,74713
+2016,LAC,Religious studies,601,73887
+2017,LAC,Religious studies,539,73561
+2018,LAC,Religious studies,515,73334
+2019,LAC,Religious studies,478,72733
+2020,LAC,Religious studies,483,72662
+2021,LAC,Religious studies,436,68921
+2022,LAC,Religious studies,386,69993
+2023,LAC,Religious studies,322,66929
+2024,LAC,Religious studies,267,65410
+2015,LAC,Psychology,6116,74713
+2016,LAC,Psychology,6109,73887
+2017,LAC,Psychology,6091,73561
+2018,LAC,Psychology,5711,73334
+2019,LAC,Psychology,5785,72733
+2020,LAC,Psychology,5754,72662
+2021,LAC,Psychology,5780,68921
+2022,LAC,Psychology,5953,69993
+2023,LAC,Psychology,5676,66929
+2024,LAC,Psychology,5573,65410
+2015,LAC,Economics,4626,74713
+2016,LAC,Economics,4627,73887
+2017,LAC,Economics,4670,73561
+2018,LAC,Economics,4592,73334
+2019,LAC,Economics,4473,72733
+2020,LAC,Economics,4433,72662
+2021,LAC,Economics,4121,68921
+2022,LAC,Economics,4317,69993
+2023,LAC,Economics,4141,66929
+2024,LAC,Economics,3857,65410
+2015,LAC,History,2713,74713
+2016,LAC,History,2443,73887
+2017,LAC,History,2271,73561
+2018,LAC,History,2245,73334
+2019,LAC,History,2226,72733
+2020,LAC,History,2154,72662
+2021,LAC,History,2107,68921
+2022,LAC,History,1968,69993
+2023,LAC,History,1819,66929
+2024,LAC,History,1788,65410
+2015,LAC,International affairs,977,74713
+2016,LAC,International affairs,965,73887
+2017,LAC,International affairs,884,73561
+2018,LAC,International affairs,903,73334
+2019,LAC,International affairs,910,72733
+2020,LAC,International affairs,818,72662
+2021,LAC,International affairs,815,68921
+2022,LAC,International affairs,776,69993
+2023,LAC,International affairs,745,66929
+2024,LAC,International affairs,687,65410
+2015,LAC,Political science,3502,74713
+2016,LAC,Political science,3426,73887
+2017,LAC,Political science,3502,73561
+2018,LAC,Political science,3486,73334
+2019,LAC,Political science,3564,72733
+2020,LAC,Political science,3612,72662
+2021,LAC,Political science,3461,68921
+2022,LAC,Political science,3503,69993
+2023,LAC,Political science,3280,66929
+2024,LAC,Political science,3078,65410
+2015,LAC,Sociology & anthropology,2885,74713
+2016,LAC,Sociology & anthropology,2549,73887
+2017,LAC,Sociology & anthropology,2530,73561
+2018,LAC,Sociology & anthropology,2447,73334
+2019,LAC,Sociology & anthropology,2373,72733
+2020,LAC,Sociology & anthropology,2389,72662
+2021,LAC,Sociology & anthropology,2242,68921
+2022,LAC,Sociology & anthropology,2170,69993
+2023,LAC,Sociology & anthropology,2180,66929
+2024,LAC,Sociology & anthropology,1905,65410
+2015,LAC,Communication / rhetoric & media,2047,74713
+2016,LAC,Communication / rhetoric & media,2075,73887
+2017,LAC,Communication / rhetoric & media,2062,73561
+2018,LAC,Communication / rhetoric & media,1881,73334
+2019,LAC,Communication / rhetoric & media,2076,72733
+2020,LAC,Communication / rhetoric & media,2052,72662
+2021,LAC,Communication / rhetoric & media,1863,68921
+2022,LAC,Communication / rhetoric & media,1901,69993
+2023,LAC,Communication / rhetoric & media,1630,66929
+2024,LAC,Communication / rhetoric & media,1548,65410
+2015,LAC,Theatre,978,74713
+2016,LAC,Theatre,926,73887
+2017,LAC,Theatre,938,73561
+2018,LAC,Theatre,1039,73334
+2019,LAC,Theatre,1037,72733
+2020,LAC,Theatre,1019,72662
+2021,LAC,Theatre,920,68921
+2022,LAC,Theatre,847,69993
+2023,LAC,Theatre,824,66929
+2024,LAC,Theatre,781,65410
+2015,LAC,Art & art history,2053,74713
+2016,LAC,Art & art history,1970,73887
+2017,LAC,Art & art history,1870,73561
+2018,LAC,Art & art history,1785,73334
+2019,LAC,Art & art history,1758,72733
+2020,LAC,Art & art history,1744,72662
+2021,LAC,Art & art history,1540,68921
+2022,LAC,Art & art history,1662,69993
+2023,LAC,Art & art history,1495,66929
+2024,LAC,Art & art history,1531,65410
+2015,LAC,Music,1168,74713
+2016,LAC,Music,1066,73887
+2017,LAC,Music,986,73561
+2018,LAC,Music,1088,73334
+2019,LAC,Music,1073,72733
+2020,LAC,Music,1055,72662
+2021,LAC,Music,916,68921
+2022,LAC,Music,947,69993
+2023,LAC,Music,927,66929
+2024,LAC,Music,911,65410
+2015,PEERS,Biology,1245,20271
+2016,PEERS,Biology,1274,20437
+2017,PEERS,Biology,1273,20338
+2018,PEERS,Biology,1260,20080
+2019,PEERS,Biology,1225,20182
+2020,PEERS,Biology,1248,20005
+2021,PEERS,Biology,1287,19293
+2022,PEERS,Biology,1232,19419
+2023,PEERS,Biology,1248,18713
+2024,PEERS,Biology,998,17440
+2015,PEERS,Biochemistry & molecular biology,208,20271
+2016,PEERS,Biochemistry & molecular biology,243,20437
+2017,PEERS,Biochemistry & molecular biology,238,20338
+2018,PEERS,Biochemistry & molecular biology,228,20080
+2019,PEERS,Biochemistry & molecular biology,239,20182
+2020,PEERS,Biochemistry & molecular biology,230,20005
+2021,PEERS,Biochemistry & molecular biology,215,19293
+2022,PEERS,Biochemistry & molecular biology,233,19419
+2023,PEERS,Biochemistry & molecular biology,232,18713
+2024,PEERS,Biochemistry & molecular biology,176,17440
+2015,PEERS,Chemistry,351,20271
+2016,PEERS,Chemistry,401,20437
+2017,PEERS,Chemistry,410,20338
+2018,PEERS,Chemistry,355,20080
+2019,PEERS,Chemistry,367,20182
+2020,PEERS,Chemistry,347,20005
+2021,PEERS,Chemistry,360,19293
+2022,PEERS,Chemistry,328,19419
+2023,PEERS,Chemistry,310,18713
+2024,PEERS,Chemistry,233,17440
+2015,PEERS,Physics,212,20271
+2016,PEERS,Physics,228,20437
+2017,PEERS,Physics,234,20338
+2018,PEERS,Physics,260,20080
+2019,PEERS,Physics,240,20182
+2020,PEERS,Physics,191,20005
+2021,PEERS,Physics,201,19293
+2022,PEERS,Physics,198,19419
+2023,PEERS,Physics,182,18713
+2024,PEERS,Physics,153,17440
+2015,PEERS,Mathematics,309,20271
+2016,PEERS,Mathematics,379,20437
+2017,PEERS,Mathematics,348,20338
+2018,PEERS,Mathematics,318,20080
+2019,PEERS,Mathematics,355,20182
+2020,PEERS,Mathematics,312,20005
+2021,PEERS,Mathematics,288,19293
+2022,PEERS,Mathematics,287,19419
+2023,PEERS,Mathematics,264,18713
+2024,PEERS,Mathematics,277,17440
+2015,PEERS,Computer science,274,20271
+2016,PEERS,Computer science,327,20437
+2017,PEERS,Computer science,358,20338
+2018,PEERS,Computer science,422,20080
+2019,PEERS,Computer science,554,20182
+2020,PEERS,Computer science,560,20005
+2021,PEERS,Computer science,586,19293
+2022,PEERS,Computer science,615,19419
+2023,PEERS,Computer science,633,18713
+2024,PEERS,Computer science,644,17440
+2015,PEERS,Computer science & mathematics,3,20271
+2016,PEERS,Computer science & mathematics,6,20437
+2017,PEERS,Computer science & mathematics,4,20338
+2018,PEERS,Computer science & mathematics,4,20080
+2019,PEERS,Computer science & mathematics,9,20182
+2020,PEERS,Computer science & mathematics,9,20005
+2021,PEERS,Computer science & mathematics,16,19293
+2022,PEERS,Computer science & mathematics,15,19419
+2023,PEERS,Computer science & mathematics,10,18713
+2024,PEERS,Computer science & mathematics,17,17440
+2015,PEERS,Environmental studies,345,20271
+2016,PEERS,Environmental studies,386,20437
+2017,PEERS,Environmental studies,349,20338
+2018,PEERS,Environmental studies,375,20080
+2019,PEERS,Environmental studies,397,20182
+2020,PEERS,Environmental studies,413,20005
+2021,PEERS,Environmental studies,417,19293
+2022,PEERS,Environmental studies,425,19419
+2023,PEERS,Environmental studies,433,18713
+2024,PEERS,Environmental studies,387,17440
+2015,PEERS,East Asian studies,37,20271
+2016,PEERS,East Asian studies,55,20437
+2017,PEERS,East Asian studies,34,20338
+2018,PEERS,East Asian studies,28,20080
+2019,PEERS,East Asian studies,31,20182
+2020,PEERS,East Asian studies,24,20005
+2021,PEERS,East Asian studies,29,19293
+2022,PEERS,East Asian studies,21,19419
+2023,PEERS,East Asian studies,19,18713
+2024,PEERS,East Asian studies,19,17440
+2015,PEERS,English,731,20271
+2016,PEERS,English,694,20437
+2017,PEERS,English,689,20338
+2018,PEERS,English,638,20080
+2019,PEERS,English,579,20182
+2020,PEERS,English,626,20005
+2021,PEERS,English,508,19293
+2022,PEERS,English,490,19419
+2023,PEERS,English,491,18713
+2024,PEERS,English,469,17440
+2015,PEERS,World languages (general),41,20271
+2016,PEERS,World languages (general),34,20437
+2017,PEERS,World languages (general),45,20338
+2018,PEERS,World languages (general),45,20080
+2019,PEERS,World languages (general),55,20182
+2020,PEERS,World languages (general),50,20005
+2021,PEERS,World languages (general),41,19293
+2022,PEERS,World languages (general),49,19419
+2023,PEERS,World languages (general),60,18713
+2024,PEERS,World languages (general),40,17440
+2015,PEERS,French,77,20271
+2016,PEERS,French,64,20437
+2017,PEERS,French,62,20338
+2018,PEERS,French,59,20080
+2019,PEERS,French,59,20182
+2020,PEERS,French,57,20005
+2021,PEERS,French,59,19293
+2022,PEERS,French,33,19419
+2023,PEERS,French,40,18713
+2024,PEERS,French,37,17440
+2015,PEERS,German,33,20271
+2016,PEERS,German,34,20437
+2017,PEERS,German,16,20338
+2018,PEERS,German,15,20080
+2019,PEERS,German,42,20182
+2020,PEERS,German,26,20005
+2021,PEERS,German,20,19293
+2022,PEERS,German,28,19419
+2023,PEERS,German,18,18713
+2024,PEERS,German,18,17440
+2015,PEERS,Hispanic studies (Spanish),197,20271
+2016,PEERS,Hispanic studies (Spanish),135,20437
+2017,PEERS,Hispanic studies (Spanish),165,20338
+2018,PEERS,Hispanic studies (Spanish),136,20080
+2019,PEERS,Hispanic studies (Spanish),122,20182
+2020,PEERS,Hispanic studies (Spanish),122,20005
+2021,PEERS,Hispanic studies (Spanish),128,19293
+2022,PEERS,Hispanic studies (Spanish),127,19419
+2023,PEERS,Hispanic studies (Spanish),115,18713
+2024,PEERS,Hispanic studies (Spanish),73,17440
+2015,PEERS,Classics,65,20271
+2016,PEERS,Classics,65,20437
+2017,PEERS,Classics,50,20338
+2018,PEERS,Classics,47,20080
+2019,PEERS,Classics,60,20182
+2020,PEERS,Classics,48,20005
+2021,PEERS,Classics,43,19293
+2022,PEERS,Classics,50,19419
+2023,PEERS,Classics,34,18713
+2024,PEERS,Classics,29,17440
+2015,PEERS,Philosophy,203,20271
+2016,PEERS,Philosophy,191,20437
+2017,PEERS,Philosophy,178,20338
+2018,PEERS,Philosophy,192,20080
+2019,PEERS,Philosophy,191,20182
+2020,PEERS,Philosophy,208,20005
+2021,PEERS,Philosophy,174,19293
+2022,PEERS,Philosophy,203,19419
+2023,PEERS,Philosophy,169,18713
+2024,PEERS,Philosophy,148,17440
+2015,PEERS,Religious studies,126,20271
+2016,PEERS,Religious studies,109,20437
+2017,PEERS,Religious studies,130,20338
+2018,PEERS,Religious studies,102,20080
+2019,PEERS,Religious studies,113,20182
+2020,PEERS,Religious studies,86,20005
+2021,PEERS,Religious studies,85,19293
+2022,PEERS,Religious studies,71,19419
+2023,PEERS,Religious studies,60,18713
+2024,PEERS,Religious studies,49,17440
+2015,PEERS,Psychology,1626,20271
+2016,PEERS,Psychology,1610,20437
+2017,PEERS,Psychology,1650,20338
+2018,PEERS,Psychology,1427,20080
+2019,PEERS,Psychology,1518,20182
+2020,PEERS,Psychology,1547,20005
+2021,PEERS,Psychology,1491,19293
+2022,PEERS,Psychology,1591,19419
+2023,PEERS,Psychology,1600,18713
+2024,PEERS,Psychology,1526,17440
+2015,PEERS,Economics,779,20271
+2016,PEERS,Economics,764,20437
+2017,PEERS,Economics,741,20338
+2018,PEERS,Economics,763,20080
+2019,PEERS,Economics,798,20182
+2020,PEERS,Economics,800,20005
+2021,PEERS,Economics,674,19293
+2022,PEERS,Economics,710,19419
+2023,PEERS,Economics,654,18713
+2024,PEERS,Economics,560,17440
+2015,PEERS,History,554,20271
+2016,PEERS,History,464,20437
+2017,PEERS,History,459,20338
+2018,PEERS,History,409,20080
+2019,PEERS,History,446,20182
+2020,PEERS,History,398,20005
+2021,PEERS,History,379,19293
+2022,PEERS,History,388,19419
+2023,PEERS,History,404,18713
+2024,PEERS,History,379,17440
+2015,PEERS,International affairs,219,20271
+2016,PEERS,International affairs,201,20437
+2017,PEERS,International affairs,166,20338
+2018,PEERS,International affairs,177,20080
+2019,PEERS,International affairs,158,20182
+2020,PEERS,International affairs,162,20005
+2021,PEERS,International affairs,162,19293
+2022,PEERS,International affairs,151,19419
+2023,PEERS,International affairs,143,18713
+2024,PEERS,International affairs,99,17440
+2015,PEERS,Political science,769,20271
+2016,PEERS,Political science,781,20437
+2017,PEERS,Political science,776,20338
+2018,PEERS,Political science,734,20080
+2019,PEERS,Political science,800,20182
+2020,PEERS,Political science,803,20005
+2021,PEERS,Political science,796,19293
+2022,PEERS,Political science,799,19419
+2023,PEERS,Political science,733,18713
+2024,PEERS,Political science,673,17440
+2015,PEERS,Sociology & anthropology,708,20271
+2016,PEERS,Sociology & anthropology,620,20437
+2017,PEERS,Sociology & anthropology,609,20338
+2018,PEERS,Sociology & anthropology,628,20080
+2019,PEERS,Sociology & anthropology,610,20182
+2020,PEERS,Sociology & anthropology,543,20005
+2021,PEERS,Sociology & anthropology,542,19293
+2022,PEERS,Sociology & anthropology,534,19419
+2023,PEERS,Sociology & anthropology,508,18713
+2024,PEERS,Sociology & anthropology,457,17440
+2015,PEERS,Communication / rhetoric & media,576,20271
+2016,PEERS,Communication / rhetoric & media,569,20437
+2017,PEERS,Communication / rhetoric & media,553,20338
+2018,PEERS,Communication / rhetoric & media,522,20080
+2019,PEERS,Communication / rhetoric & media,479,20182
+2020,PEERS,Communication / rhetoric & media,454,20005
+2021,PEERS,Communication / rhetoric & media,480,19293
+2022,PEERS,Communication / rhetoric & media,407,19419
+2023,PEERS,Communication / rhetoric & media,329,18713
+2024,PEERS,Communication / rhetoric & media,346,17440
+2015,PEERS,Theatre,250,20271
+2016,PEERS,Theatre,214,20437
+2017,PEERS,Theatre,228,20338
+2018,PEERS,Theatre,235,20080
+2019,PEERS,Theatre,231,20182
+2020,PEERS,Theatre,201,20005
+2021,PEERS,Theatre,201,19293
+2022,PEERS,Theatre,198,19419
+2023,PEERS,Theatre,157,18713
+2024,PEERS,Theatre,159,17440
+2015,PEERS,Art & art history,415,20271
+2016,PEERS,Art & art history,362,20437
+2017,PEERS,Art & art history,397,20338
+2018,PEERS,Art & art history,331,20080
+2019,PEERS,Art & art history,356,20182
+2020,PEERS,Art & art history,349,20005
+2021,PEERS,Art & art history,297,19293
+2022,PEERS,Art & art history,331,19419
+2023,PEERS,Art & art history,296,18713
+2024,PEERS,Art & art history,299,17440
+2015,PEERS,Music,319,20271
+2016,PEERS,Music,338,20437
+2017,PEERS,Music,304,20338
+2018,PEERS,Music,293,20080
+2019,PEERS,Music,309,20182
+2020,PEERS,Music,312,20005
+2021,PEERS,Music,276,19293
+2022,PEERS,Music,273,19419
+2023,PEERS,Music,278,18713
+2024,PEERS,Music,274,17440
