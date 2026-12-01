@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Growing L&amp;C's Fields Again: Degree Projections and Peer Models</title>
+<meta name="description" content="Which of Lewis &amp; Clark's 27 degree fields trail the liberal arts college average, what the colleges that outgrew L&amp;C did, what the yield scenarios mean for each field to 2034-35, and a proposed plan to reverse the declines.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../peer.css">
+<style>
+.gp-grid { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: 16px; margin-top: 16px; align-items: start; }
+@media (max-width: 860px) { .gp-grid { grid-template-columns: 1fr; } }
+.gp-grid .card + .card { margin-top: 0; }
+.gp-sticky { position: sticky; top: 12px; }
+.gp-row { cursor: pointer; }
+.gp-row:hover .gp-hit, .gp-row:focus .gp-hit { fill: var(--zebra); }
+.gp-row.sel .gp-hit { fill: var(--grid); }
+.gp-row:focus { outline: none; }
+.gp-row:focus-visible .gp-hit { stroke: var(--focus); stroke-width: 2; }
+.gp-detail h3 { font-family: var(--f-display); font-weight: 500; font-size: 24px; line-height: 1.15; margin: 0 0 8px; }
+.gp-kv { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 0 0 12px; }
+.gp-kv div { background: var(--zebra); border-radius: 8px; padding: 8px 10px; }
+.gp-kv b { display: block; font-family: var(--f-data); font-size: 18px; font-weight: 500; }
+.gp-kv span { font-size: 12px; color: var(--muted); }
+.gp-model { border-top: 1px solid var(--rule); padding-top: 10px; margin-top: 4px; font-size: 14px; }
+.gp-model p { margin: 0 0 6px; }
+.gp-tag { display: inline-block; font-size: 12px; border: 1px solid var(--rule); border-radius: 999px; padding: 2px 10px; color: var(--muted); }
+.gp-mini { margin-top: 12px; border-top: 1px solid var(--rule); padding-top: 10px; }
+.gp-mini h4 { font-size: 13px; font-weight: 600; margin: 0 0 6px; }
+.gp-sentence { font-family: var(--f-display); font-size: 19px; line-height: 1.35; margin: 0 0 10px; }
+.gp-sentence b { font-weight: 600; }
+table.gp { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+table.gp th { text-align: left; font-weight: 600; font-size: 12.5px; color: var(--muted); border-bottom: 1px solid var(--rule); padding: 6px 8px; white-space: nowrap; }
+table.gp th button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+table.gp td { border-bottom: 1px solid var(--grid); padding: 5px 8px; vertical-align: middle; }
+table.gp td.n, table.gp th.n { text-align: right; font-family: var(--f-data); font-variant-numeric: tabular-nums; }
+table.gp tr.sel td { background: var(--zebra); }
+table.gp td a { color: var(--ink); }
+.gp-scroll { overflow-x: auto; }
+.gp-feats { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 10.5rem), 1fr)); gap: 10px; }
+.gp-feat { border: 1px solid var(--rule); border-radius: 10px; padding: 12px 14px; }
+.gp-feat b { display: block; font-size: 14px; margin-bottom: 4px; }
+.gp-feat p { margin: 0 0 6px; font-size: 13px; }
+.gp-feat .gp-fl { color: var(--muted); font-size: 12.5px; }
+.gp-num { display: inline-flex; width: 24px; height: 24px; border-radius: 50%; align-items: center; justify-content: center; background: var(--ink); color: var(--panel); font-size: 12.5px; font-weight: 600; margin-bottom: 6px; }
+.gp-plan { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 12px; }
+.gp-step { border-top: 3px solid var(--rule); padding-top: 8px; }
+.gp-step.on { border-top-color: var(--net); }
+.gp-step .when { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.gp-step b { display: block; font-family: var(--f-display); font-weight: 500; font-size: 20px; margin: 2px 0 4px; }
+.gp-step p { margin: 0; font-size: 13.5px; }
+.gp-up { fill: var(--net); } .gp-down { fill: var(--aid); } .gp-level { fill: var(--muted); }
+.gp-dir { display: inline-block; vertical-align: -2px; margin-right: 4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="crumb"><a href="../">← Peer analysis</a></p>
+  <header>
+    <div class="eyebrow">Lewis &amp; Clark and 220 liberal arts colleges · IPEDS Completions · 2015 to 2024, projected to 2035</div>
+    <h1>Growing L&amp;C's Fields Again: Degree Projections and Peer Models</h1>
+    <p class="made" role="doc-subtitle">Built with Claude Opus 5.5, December 2026. Source data, analysis and review by Dan Rasay; see the <a href="https://github.com/drasay-lc/budgetanalysis/commits/main">commit history</a>.</p>
+    <p class="find">L&amp;C already beats the liberal arts college average in 16 of its 27 fields. Higher yield is the only scenario that grows degrees, but it leaves 19 fields shrinking on L&amp;C's own trends, so the plan below pairs a yield push with program changes that grew these same fields elsewhere.</p>
+    <p class="dek">Change compares the 2014-15 to 2016-17 average of first-major bachelor's degrees with 2021-22 to 2023-24. Projections run to 2034-35 from the <a href="../degree-projections/">degree projection model</a>. Select any field to see its numbers, its model college and its projection.</p>
+  </header>
+
+  <div class="tiles" id="tiles"></div>
+
+  <div class="gp-grid">
+    <section class="card" aria-labelledby="h-gap">
+      <h2 id="h-gap">Where L&amp;C stands against the LAC average</h2>
+      <p class="note">L&amp;C's change minus the change across liberal arts colleges, in percentage points. Green: L&amp;C did better. Orange: L&amp;C trails. Select a bar for details.</p>
+      <div class="controls"><span>Sort</span><div class="seg" id="sortSeg" role="group" aria-label="Sort fields"><button data-v="gap" aria-pressed="true">By gap</button><button data-v="name" aria-pressed="false">A to Z</button><button data-v="lc" aria-pressed="false">L&amp;C degrees</button></div></div>
+      <div class="chart" id="gapChart"></div>
+    </section>
+    <section class="card gp-sticky gp-detail" aria-live="polite" id="detail"></section>
+  </div>
+
+  <section class="card" style="margin-top:16px" aria-labelledby="h-tot">
+    <h2 id="h-tot">Only higher yield grows L&amp;C's degrees by 2034-35</h2>
+    <p class="note">Total bachelor's degrees a year under the three yield scenarios. Degrees through 2028-29 come from students already enrolled, so the lines split only from 2029-30. Dashed: 436 degrees in 2023-24.</p>
+    <div class="key" id="totKey"></div>
+    <div class="chart" id="totChart" style="min-height:260px"></div>
+  </section>
+
+  <section class="card" aria-labelledby="h-mix">
+    <h2 id="h-mix">Yield sets the total; field trends set the mix</h2>
+    <p class="note">Each field's degrees in 2034-35 under the chosen yield scenario and field trend. The field trend is the ten-year change in each field's share of degrees at L&amp;C, its 33 peers or 224 liberal arts colleges, capped at 8% a year.</p>
+    <div class="controls">
+      <span>Scenario</span><div class="seg" id="scenSeg" role="group" aria-label="Yield scenario"><button data-v="trend" aria-pressed="false">10-year yield trend</button><button data-v="better" aria-pressed="true">Better yield</button><button data-v="demog" aria-pressed="false">Demographic change</button></div>
+      <span>Field trend</span><div class="seg" id="trendSeg" role="group" aria-label="Field trend"><button data-v="LC" aria-pressed="true">L&amp;C</button><button data-v="PEERS" aria-pressed="false">Peers</button><button data-v="LAC" aria-pressed="false">LACs</button></div>
+    </div>
+    <p class="gp-sentence" id="mixSentence"></p>
+    <div class="gp-scroll"><table class="gp" id="mixTable"></table></div>
+  </section>
+
+  <section class="card" aria-labelledby="h-feat">
+    <h2 id="h-feat">Five program features behind the colleges that outgrew L&amp;C</h2>
+    <p class="note">Each field's model college, grouped by the feature its program illustrates. These are features the colleges' own pages describe, not proven causes. Select a field to see its details.</p>
+    <div class="gp-feats" id="feats"></div>
+  </section>
+
+  <section class="card" aria-labelledby="h-plan">
+    <h2 id="h-plan">Proposed plan: two levers, one for the total and one for the mix</h2>
+    <p class="note">A proposal built from the two analyses, not a decision. Students who entered in fall 2026 declare majors in 2027-28 and graduate in 2029-30, the first year the scenarios differ, so pilots ready by 2027-28 reach them.</p>
+    <div class="tiles" style="margin-bottom:14px">
+      <div class="tile"><b>Lever 1</b><span>Raise yield toward 14.4%, featuring new tracks and joint majors in admissions outreach.</span></div>
+      <div class="tile"><b>Lever 2</b><span>Redesign the 11 trailing majors with the five features, starting with the six largest gaps.</span></div>
+    </div>
+    <div class="gp-plan">
+      <div class="gp-step"><span class="when">Spring 2027</span><b>Inventory</b><p>Map which of the five features each trailing major already has, and meet with the six largest-gap departments: CS &amp; mathematics, world languages, physics, economics, East Asian studies and mathematics.</p></div>
+      <div class="gp-step on"><span class="when">2027-28</span><b>Pilot</b><p>Launch a named track or joint major in CS &amp; mathematics, economics and physics; frame languages and music as second majors.</p></div>
+      <div class="gp-step"><span class="when">Fall 2028 on</span><b>Scale and track</b><p>Feature the new options in admissions, and compare degrees and yield each year with the scenarios on this page.</p></div>
+    </div>
+    <h2 style="margin-top:18px">Three measures for 2034-35</h2>
+    <div class="tiles" id="targets"></div>
+  </section>
+
+  <section class="notes" aria-label="How this was built">
+    <div><h3>Growth screen</h3><p>Bachelor's degrees, first majors only, in each of L&amp;C's 27 fields (the same CIP codes as the <a href="../field-shares-decade/">degree dashboards</a>) across 220 colleges in the 2021 Carnegie Baccalaureate Arts &amp; Sciences class. A college qualifies in a field when its degrees grew faster than both the LAC total and L&amp;C, with at least 10 degrees a year in the later period (5 where all LACs grant fewer than 400 a year); colleges under 3 a year at the start are treated as new or recoded. The military academies, Virginia Military Institute and two adult or online colleges are left out.</p></div>
+    <div><h3>Degrees if matched</h3><p>For each field where L&amp;C trails, L&amp;C's 2015-17 degrees grown at the LAC rate, minus its 2022-24 degrees.</p></div>
+    <div><h3>Projections</h3><p>Entering class = admission offers x yield; degrees = the entering class four years earlier x 80.8%; each field's share grows at the chosen ten-year trend and is rescaled to 100%. See the <a href="../degree-projections/">degree projection model</a> for every setting.</p></div>
+    <div><h3>Limits</h3><p>Program features come from the colleges' own pages and are not proven causes. Recoded programs can look like growth. Second majors are not counted. Projections are arithmetic from stated assumptions, not forecasts. The screen uses 220 LACs; the projections' LAC trend uses 224, with different exclusions.</p></div>
+    <div><h3>Sources</h3><p>U.S. Department of Education, IPEDS Completions 2014-15 to 2022-23 via the <a href="https://github.com/pbradl42/IPEDSpublic">IPEDSpublic mirror</a>, and 2023-24 via the <a href="https://educationdata.urban.org/">Urban Institute Education Data Portal</a>; IPEDS Admissions and L&amp;C Common Data Sets; WICHE, Knocking at the College Door, 11th edition (December 2024); program pages linked from each field.</p></div>
+  </section>
+
+  <p class="data-link" style="margin-top:22px"><a href="lac_growth_fields.csv" download>Download the data (CSV) →</a><span>Each field's L&amp;C and LAC change, qualifying colleges and model college.</span></p>
+  <p class="data-link" style="margin-top:6px"><a href="field_projections_2035.csv" download>field_projections_2035.csv →</a><span>Each field's projected 2034-35 degrees under all nine scenario and trend pairs.</span></p>
+  <p class="data-link" style="margin-top:6px"><a href="scenario_totals.csv" download>scenario_totals.csv →</a><span>Total degrees a year by scenario, 2023-24 to 2034-35.</span></p>
+  <p class="data-link" style="margin-top:6px"><a href="../degree-projections/">Projected degrees by field, 2025 to 2035 →</a><span>The full scenario model with sliders.</span></p>
+  <p class="data-link" style="margin-top:6px"><a href="../field-shares-decade/">Fields as a share of degrees, the last decade →</a><span>Each field's share at L&amp;C, the peers and LACs, 2015 to 2024.</span></p>
+</div>
+<script>
+const D = {"fields":[{"key":"bio","field":"Biology","lac_b":5881,"lac_e":5122,"g_lac":-13,"lc_b":41.3,"lc_e":42.0,"g_lc":2,"gap":15,"qual":47,"add":0,"model":"Kalamazoo College","model_deg":"44.3 to 51.0","what":"Majors declared in sophomore spring; one health careers office advises pre-health students in any major.","url":"https://kzoo.edu/academic","feature":2,"base":42,"p_LC_trend":35.1,"p_LC_better":41,"p_LC_demog":35.6,"p_PEERS_trend":40.1,"p_PEERS_better":46.8,"p_PEERS_demog":40.7,"p_LAC_trend":36.2,"p_LAC_better":42.3,"p_LAC_demog":36.7},{"key":"bmb","field":"Biochemistry & molecular biology","lac_b":1098,"lac_e":1209,"g_lac":10,"lc_b":17.0,"lc_e":19.0,"g_lc":12,"gap":2,"qual":27,"add":0,"model":"DePauw University","model_deg":"17.0 to 25.7","what":"A stand-alone biochemistry major with internships at Indiana drug makers.","url":"https://www.depauw.edu/academics/majors-and-minors/about-biochemistry/","feature":2,"base":19,"p_LC_trend":20.4,"p_LC_better":23.8,"p_LC_demog":20.7,"p_PEERS_trend":18.1,"p_PEERS_better":21.2,"p_PEERS_demog":18.4,"p_LAC_trend":24.3,"p_LAC_better":28.4,"p_LAC_demog":24.7},{"key":"chem","field":"Chemistry","lac_b":1590,"lac_e":1247,"g_lac":-22,"lc_b":8.7,"lc_e":6.0,"g_lc":-31,"gap":-9,"qual":22,"add":0.8,"model":"Rhodes College","model_deg":"17.7 to 25.3","what":"A Drug Design track inside chemistry, aimed at pharmacy, medicine and health careers.","url":"https://catalog.rhodes.edu/book/export/html/341","feature":2,"base":6,"p_LC_trend":2.3,"p_LC_better":2.7,"p_LC_demog":2.3,"p_PEERS_trend":4.1,"p_PEERS_better":4.8,"p_PEERS_demog":4.2,"p_LAC_trend":4.3,"p_LAC_better":5,"p_LAC_demog":4.4},{"key":"phys","field":"Physics","lac_b":983,"lac_e":887,"g_lac":-10,"lc_b":11.7,"lc_e":7.0,"g_lc":-40,"gap":-30,"qual":20,"add":3.5,"model":"Colorado College","model_deg":"8.7 to 13.0","what":"An engineering course taught by alumni engineers, and 3-2 and 4-2 engineering plans.","url":"https://cascade.coloradocollege.edu/academics/dept/physics/major-minor-information/prospective-students.html","feature":2,"base":7,"p_LC_trend":2,"p_LC_better":2.4,"p_LC_demog":2.1,"p_PEERS_trend":4.9,"p_PEERS_better":5.8,"p_PEERS_demog":5,"p_LAC_trend":6.3,"p_LAC_better":7.4,"p_LAC_demog":6.4},{"key":"math","field":"Mathematics","lac_b":1760,"lac_e":1460,"g_lac":-17,"lc_b":16.7,"lc_e":10.7,"g_lc":-36,"gap":-19,"qual":31,"add":3.2,"model":"Vassar College","model_deg":"16.0 to 34.7","what":"A mathematics and statistics major with core, applied and statistics pathways.","url":"https://www.vassar.edu/math/pathways-to-courses","feature":1,"base":10.7,"p_LC_trend":5.2,"p_LC_better":6.1,"p_LC_demog":5.3,"p_PEERS_trend":8.3,"p_PEERS_better":9.7,"p_PEERS_demog":8.4,"p_LAC_trend":8.3,"p_LAC_better":9.6,"p_LAC_demog":8.4},{"key":"cs","field":"Computer science","lac_b":1760,"lac_e":2612,"g_lac":48,"lc_b":8.3,"lc_e":12.7,"g_lc":52,"gap":4,"qual":49,"add":0,"model":"Davidson College","model_deg":"0.7 to 37.3","what":"A computer science major approved in December 2016.","url":"https://www.davidson.edu/news/2016/12/06/new-computer-science-major-liberal-arts-tomorrow","feature":1,"base":12.7,"p_LC_trend":19,"p_LC_better":22.2,"p_LC_demog":19.3,"p_PEERS_trend":31.2,"p_PEERS_better":36.4,"p_PEERS_demog":31.6,"p_LAC_trend":27.1,"p_LAC_better":31.7,"p_LAC_demog":27.5},{"key":"csmath","field":"Computer science & mathematics","lac_b":45,"lac_e":88,"g_lac":97,"lc_b":7.7,"lc_e":7.3,"g_lc":-4,"gap":-101,"qual":3,"add":7.8,"model":"Harvey Mudd College","model_deg":"23.3 to 50.0","what":"Joint majors: CS and mathematics, mathematics and physics, CS and physics.","url":"https://www.hmc.edu/admission/discover/academic/","feature":3,"base":7.3,"p_LC_trend":5.8,"p_LC_better":6.7,"p_LC_demog":5.8,"p_PEERS_trend":6.9,"p_PEERS_better":8.1,"p_PEERS_demog":7,"p_LAC_trend":6.8,"p_LAC_better":7.9,"p_LAC_demog":6.9},{"key":"env","field":"Environmental studies","lac_b":1464,"lac_e":1677,"g_lac":15,"lc_b":14.7,"lc_e":25.3,"g_lc":73,"gap":58,"qual":12,"add":0,"model":"Macalester College","model_deg":"12.3 to 25.7","what":"An interdisciplinary department with student-faculty research at a field station.","url":"https://www.macalester.edu/environmental-studies/?p=4633","feature":4,"base":25.3,"p_LC_trend":50.2,"p_LC_better":58.6,"p_LC_demog":50.9,"p_PEERS_trend":35.5,"p_PEERS_better":41.5,"p_PEERS_demog":36,"p_LAC_trend":34.9,"p_LAC_better":40.7,"p_LAC_demog":35.4},{"key":"eas","field":"East Asian studies","lac_b":223,"lac_e":124,"g_lac":-44,"lc_b":4.3,"lc_e":1.3,"g_lc":-69,"gap":-25,"qual":4,"add":1.1,"model":"Mount Holyoke College","model_deg":"8.0 to 9.7","what":"Asian studies split into four majors in 2011, language at the core, Korean added.","url":"https://wiareport.com/2011/12/mount-holyoke-expands-asian-studies-offerings/","feature":1,"base":1.3,"p_LC_trend":0.4,"p_LC_better":0.5,"p_LC_demog":0.4,"p_PEERS_trend":1.3,"p_PEERS_better":1.5,"p_PEERS_demog":1.3,"p_LAC_trend":1.2,"p_LAC_better":1.4,"p_LAC_demog":1.2},{"key":"eng","field":"English","lac_b":3266,"lac_e":2212,"g_lac":-32,"lc_b":28.7,"lc_e":26.3,"g_lc":-8,"gap":24,"qual":17,"add":0,"model":"University of Richmond","model_deg":"11.7 to 16.3","what":"A separate creative writing major beside English, with visiting writers.","url":"https://english.richmond.edu/academics/major-minor/creative-writing.html","feature":1,"base":26.3,"p_LC_trend":19.3,"p_LC_better":22.5,"p_LC_demog":19.5,"p_PEERS_trend":15.5,"p_PEERS_better":18.2,"p_PEERS_demog":15.8,"p_LAC_trend":14.9,"p_LAC_better":17.4,"p_LAC_demog":15.1},{"key":"wlang","field":"World languages (general)","lac_b":217,"lac_e":187,"g_lac":-14,"lc_b":13.3,"lc_e":5.7,"g_lc":-57,"gap":-44,"qual":9,"add":5.8,"model":"Reed College","model_deg":"9.7 to 17.7","what":"A comparative literature major, in place by fall 2015.","url":"https://reed.edu/reed-magazine/articles/2015/2015-new-majors.html","feature":1,"base":5.7,"p_LC_trend":1.6,"p_LC_better":1.9,"p_LC_demog":1.7,"p_PEERS_trend":8.3,"p_PEERS_better":9.7,"p_PEERS_demog":8.4,"p_LAC_trend":4.5,"p_LAC_better":5.2,"p_LAC_demog":4.5},{"key":"french","field":"French","lac_b":369,"lac_e":196,"g_lac":-47,"lc_b":4.0,"lc_e":1.7,"g_lc":-58,"gap":-11,"qual":7,"add":0.5,"model":"Wesleyan University","model_deg":"8.7 to 7.7","what":"Seminars in French, a Paris program, and half-credit language sessions attached to English-taught courses.","url":"https://newsletter.blogs.wesleyan.edu/2019/11/15/language-study-at-wesleyan-holds-strong-bucking-trend-of-national-declines","feature":3,"base":1.7,"p_LC_trend":0.5,"p_LC_better":0.6,"p_LC_demog":0.5,"p_PEERS_trend":1.6,"p_PEERS_better":1.8,"p_PEERS_demog":1.6,"p_LAC_trend":0.6,"p_LAC_better":0.7,"p_LAC_demog":0.6},{"key":"german","field":"German","lac_b":157,"lac_e":94,"g_lac":-40,"lc_b":3.7,"lc_e":2.3,"g_lc":-36,"gap":4,"qual":0,"add":0,"model":"Furman University (closest; under the size floor)","model_deg":"1.7 to 4.0","what":"Built as a second major: 91% of German majors had another major.","url":"https://www.furman.edu/academics/majors-minors-programs/german-studies/","feature":3,"base":2.3,"p_LC_trend":1.2,"p_LC_better":1.4,"p_LC_demog":1.2,"p_PEERS_trend":2.2,"p_PEERS_better":2.6,"p_PEERS_demog":2.2,"p_LAC_trend":2.1,"p_LAC_better":2.5,"p_LAC_demog":2.2},{"key":"spanish","field":"Hispanic studies (Spanish)","lac_b":734,"lac_e":428,"g_lac":-42,"lc_b":7.3,"lc_e":6.3,"g_lc":-14,"gap":28,"qual":3,"add":0,"model":"Gustavus Adolphus College","model_deg":"9.7 to 14.7","what":"The largest gain in Spanish; no program change was found to explain it.","url":"https://gustavus.edu/academics/majors-minors/spanish","feature":0,"base":6.3,"p_LC_trend":5.2,"p_LC_better":6.1,"p_LC_demog":5.3,"p_PEERS_trend":3.1,"p_PEERS_better":3.6,"p_PEERS_demog":3.1,"p_LAC_trend":2.7,"p_LAC_better":3.2,"p_LAC_demog":2.8},{"key":"classics","field":"Classics","lac_b":277,"lac_e":219,"g_lac":-21,"lc_b":2.7,"lc_e":2.7,"g_lc":0,"gap":21,"qual":5,"add":0,"model":"Trinity University","model_deg":"3.3 to 6.0","what":"Four majors, student research labs and a museum partnership.","url":"https://trinity.edu/academics/departments/classical-studies/classical-languages-ba","feature":4,"base":2.7,"p_LC_trend":1.7,"p_LC_better":2,"p_LC_demog":1.7,"p_PEERS_trend":2.5,"p_PEERS_better":2.9,"p_PEERS_demog":2.5,"p_LAC_trend":1.9,"p_LAC_better":2.2,"p_LAC_demog":1.9},{"key":"phil","field":"Philosophy","lac_b":765,"lac_e":670,"g_lac":-12,"lc_b":11.0,"lc_e":9.0,"g_lc":-18,"gap":-6,"qual":12,"add":0.6,"model":"Hillsdale College","model_deg":"4.3 to 12.0","what":"A required core that meets philosophy early.","url":"https://catalog.hillsdale.edu/node/2002","feature":5,"base":9,"p_LC_trend":5.2,"p_LC_better":6.1,"p_LC_demog":5.3,"p_PEERS_trend":7.9,"p_PEERS_better":9.2,"p_PEERS_demog":8,"p_LAC_trend":7.6,"p_LAC_better":8.8,"p_LAC_demog":7.7},{"key":"relig","field":"Religious studies","lac_b":598,"lac_e":325,"g_lac":-46,"lc_b":3.7,"lc_e":4.3,"g_lc":18,"gap":64,"qual":1,"add":0,"model":"Ouachita Baptist University","model_deg":"7.0 to 10.7","what":"A 30-hour Christian foundations co-major (fall 2022) built to pair with other majors.","url":"https://obu.edu/stories/news/2022/04/pre-counseling-major-among-curriculum-revisions-approved.php","feature":3,"base":4.3,"p_LC_trend":4.9,"p_LC_better":5.8,"p_LC_demog":5,"p_PEERS_trend":1.6,"p_PEERS_better":1.8,"p_PEERS_demog":1.6,"p_LAC_trend":1.6,"p_LAC_better":1.9,"p_LAC_demog":1.7},{"key":"psych","field":"Psychology","lac_b":6230,"lac_e":5807,"g_lac":-7,"lc_b":66.7,"lc_e":69.7,"g_lc":4,"gap":11,"qual":51,"add":0,"model":"Oberlin College","model_deg":"30.7 to 46.0","what":"Over 80% of majors do research outside class; BA or BS.","url":"https://www.oberlin.edu/node/3366","feature":4,"base":69.7,"p_LC_trend":68.8,"p_LC_better":80.4,"p_LC_demog":69.8,"p_PEERS_trend":74.1,"p_PEERS_better":86.5,"p_PEERS_demog":75.1,"p_LAC_trend":68.5,"p_LAC_better":80,"p_LAC_demog":69.5},{"key":"econ","field":"Economics","lac_b":4641,"lac_e":4105,"g_lac":-12,"lc_b":23.7,"lc_e":15.0,"g_lc":-37,"gap":-25,"qual":40,"add":5.9,"model":"Claremont McKenna College","model_deg":"68.3 to 97.3","what":"A school of economics and finance with accounting and financial economics options.","url":"https://cmc.edu/robert-day-school/discover","feature":2,"base":15,"p_LC_trend":7.2,"p_LC_better":8.4,"p_LC_demog":7.3,"p_PEERS_trend":12,"p_PEERS_better":14,"p_PEERS_demog":12.1,"p_LAC_trend":13.1,"p_LAC_better":15.3,"p_LAC_demog":13.3},{"key":"hist","field":"History","lac_b":2481,"lac_e":1861,"g_lac":-25,"lc_b":22.3,"lc_e":17.7,"g_lc":-21,"gap":4,"qual":36,"add":0,"model":"Barnard College","model_deg":"22.3 to 33.3","what":"Oral and digital history capstones and hands-on courses.","url":"https://barnard.edu/magazine/summer-2019/understanding-present-through-past","feature":4,"base":17.7,"p_LC_trend":10.3,"p_LC_better":12,"p_LC_demog":10.4,"p_PEERS_trend":13.1,"p_PEERS_better":15.3,"p_PEERS_demog":13.3,"p_LAC_trend":11.8,"p_LAC_better":13.8,"p_LAC_demog":12},{"key":"ia","field":"International affairs","lac_b":942,"lac_e":736,"g_lac":-22,"lc_b":37.3,"lc_e":34.3,"g_lc":-8,"gap":14,"qual":7,"add":0,"model":"Middlebury College","model_deg":"29.7 to 46.7","what":"Advanced language study and a semester abroad are required.","url":"https://www.middlebury.edu/college/academics/international-global-studies","feature":5,"base":34.3,"p_LC_trend":24.8,"p_LC_better":29,"p_LC_demog":25.2,"p_PEERS_trend":18.2,"p_PEERS_better":21.3,"p_PEERS_demog":18.5,"p_LAC_trend":24.1,"p_LAC_better":28.2,"p_LAC_demog":24.5},{"key":"polisci","field":"Political science","lac_b":3477,"lac_e":3287,"g_lac":-5,"lc_b":13.0,"lc_e":15.3,"g_lc":18,"gap":23,"qual":31,"add":0,"model":"Bucknell University","model_deg":"46.7 to 68.7","what":"Paid summer research fellows at a public policy institute.","url":"https://www.bucknell.edu/PoliticalScience","feature":4,"base":15.3,"p_LC_trend":16.7,"p_LC_better":19.5,"p_LC_demog":16.9,"p_PEERS_trend":15.7,"p_PEERS_better":18.4,"p_PEERS_demog":16,"p_LAC_trend":15.1,"p_LAC_better":17.6,"p_LAC_demog":15.3},{"key":"socanth","field":"Sociology & anthropology","lac_b":2664,"lac_e":2090,"g_lac":-22,"lc_b":32.7,"lc_e":32.3,"g_lc":-1,"gap":21,"qual":27,"add":0,"model":"Wellesley College","model_deg":"19.7 to 28.3","what":"Research internships at the Wellesley Centers for Women.","url":"https://www.wellesley.edu/sociology","feature":4,"base":32.3,"p_LC_trend":37.8,"p_LC_better":44.1,"p_LC_demog":38.3,"p_PEERS_trend":22.3,"p_PEERS_better":26.1,"p_PEERS_demog":22.6,"p_LAC_trend":23.3,"p_LAC_better":27.2,"p_LAC_demog":23.6},{"key":"comm","field":"Communication / rhetoric & media","lac_b":2061,"lac_e":1693,"g_lac":-18,"lc_b":28.0,"lc_e":21.7,"g_lc":-23,"gap":-5,"qual":35,"add":1.3,"model":"St. Lawrence University","model_deg":"31.3 to 44.7","what":"One major joins rhetoric and communication with theatre; 86% complete an internship.","url":"https://www.stlawu.edu/academics/programs/performance-and-communication-arts","feature":1,"base":21.7,"p_LC_trend":15.5,"p_LC_better":18.1,"p_LC_demog":15.7,"p_PEERS_trend":11.5,"p_PEERS_better":13.4,"p_PEERS_demog":11.6,"p_LAC_trend":16.9,"p_LAC_better":19.8,"p_LAC_demog":17.2},{"key":"theatre","field":"Theatre","lac_b":947,"lac_e":816,"g_lac":-14,"lc_b":10.7,"lc_e":11.7,"g_lc":9,"gap":23,"qual":6,"add":0,"model":"Muhlenberg College","model_deg":"59.7 to 74.3","what":"A nationally ranked program open to double majors.","url":"https://www.muhlenberg.edu/news/2018/theprincetonreviewnamesmuhlenbergcollegetheatreprogramoneofthenation.html","feature":3,"base":11.7,"p_LC_trend":8.3,"p_LC_better":9.7,"p_LC_demog":8.4,"p_PEERS_trend":7.5,"p_PEERS_better":8.8,"p_PEERS_demog":7.6,"p_LAC_trend":9.7,"p_LAC_better":11.3,"p_LAC_demog":9.8},{"key":"art","field":"Art & art history","lac_b":1964,"lac_e":1559,"g_lac":-21,"lc_b":20.0,"lc_e":16.7,"g_lc":-17,"gap":4,"qual":30,"add":0,"model":"Hamilton College","model_deg":"19.7 to 23.0","what":"A studio for each senior, a two-semester senior project and a museum exhibition.","url":"https://my.hamilton.edu/academics/departments/Art","feature":4,"base":16.7,"p_LC_trend":11.8,"p_LC_better":13.7,"p_LC_demog":11.9,"p_PEERS_trend":12.4,"p_PEERS_better":14.5,"p_PEERS_demog":12.5,"p_LAC_trend":12.1,"p_LAC_better":14.2,"p_LAC_demog":12.3},{"key":"music","field":"Music","lac_b":1073,"lac_e":927,"g_lac":-14,"lc_b":6.7,"lc_e":4.7,"g_lc":-30,"gap":-16,"qual":9,"add":1.1,"model":"St. Olaf College","model_deg":"32.3 to 38.0","what":"18 ensembles, BA and BM degrees and a Music for Social Impact major.","url":"https://wp.stolaf.edu/admissions/majors-and-programs/music","feature":5,"base":4.7,"p_LC_trend":2.8,"p_LC_better":3.3,"p_LC_demog":2.8,"p_PEERS_trend":4.1,"p_PEERS_better":4.7,"p_PEERS_demog":4.1,"p_LAC_trend":3.8,"p_LAC_better":4.5,"p_LAC_demog":3.9}],"totals":{"trend":{"2024":436,"2025":547,"2026":506,"2027":447,"2028":390,"2029":418,"2030":411,"2031":404,"2032":397,"2033":391,"2034":384,"2035":384},"better":{"2024":436,"2025":547,"2026":506,"2027":447,"2028":390,"2029":418,"2030":425,"2031":432,"2032":439,"2033":446,"2034":452,"2035":448},"demog":{"2024":436,"2025":547,"2026":506,"2027":447,"2028":390,"2029":418,"2030":412,"2031":407,"2032":402,"2033":397,"2034":392,"2035":389}},"features":{"1":"New or reframed major","2":"Career track inside a major","3":"Built to pair with another major","4":"Research built into the major","5":"Campus identity that feeds the field"}};
+const F = D.fields, FEAT = D.features;
+const byKey = Object.fromEntries(F.map(f => [f.key, f]));
+const short = n => n.replace(' / rhetoric & media', '').replace('Hispanic studies (Spanish)', 'Spanish').replace(' (general)', '').replace('Computer science & mathematics', 'CS & mathematics').replace('Biochemistry & molecular biology', 'Biochemistry & mol. bio.');
+const sgn = v => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v);
+const n1 = v => (Math.round(v * 10) / 10).toFixed(1);
+const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
+const SCEN = { trend: '10-year yield trend', better: 'Better yield', demog: 'Demographic change' };
+const SCOL = { trend: 'var(--aid)', better: 'var(--net)', demog: 'var(--endow)' };
+const TREND = { LC: "L&C's own trend", PEERS: "the peers' trend", LAC: "the LAC trend" };
+const NS = 'http://www.w3.org/2000/svg';
+function el(tag, attrs, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.append(e); return e; }
+function dir(b, e) { const d = e - b; return (n1(b) === n1(e) || Math.abs(d) < 0.25) ? 'level' : (d > 0 ? 'up' : 'down'); }
+function arrow(d) {
+  const s = `<svg class="gp-dir" width="10" height="14" viewBox="0 0 20 28" role="img" aria-label="${d === 'up' ? 'More degrees' : d === 'down' ? 'Fewer degrees' : 'About level'}">`;
+  if (d === 'level') return s + '<rect class="gp-level" x="1" y="11" width="18" height="6"/></svg>';
+  return s + (d === 'up' ? '<path class="gp-up" d="M10 1 L19 13 H13 V27 H7 V13 H1 Z"/>' : '<path class="gp-down" d="M10 27 L19 15 H13 V1 H7 V15 H1 Z"/>') + '</svg>';
+}
+// state in the URL hash
+const S = Object.assign({ f: 'csmath', s: 'better', t: 'LC', sort: 'gap', ms: 'chg' }, Object.fromEntries(new URLSearchParams(location.hash.slice(1))));
+if (!byKey[S.f]) S.f = 'csmath';
+function save() { history.replaceState(null, '', '#' + new URLSearchParams(S).toString()); }
+function segs() {
+  for (const [id, key] of [['sortSeg', 'sort'], ['scenSeg', 's'], ['trendSeg', 't']])
+    document.querySelectorAll('#' + id + ' button').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === S[key]));
+}
+for (const [id, key] of [['sortSeg', 'sort'], ['scenSeg', 's'], ['trendSeg', 't']])
+  document.querySelectorAll('#' + id + ' button').forEach(b => b.addEventListener('click', () => { S[key] = b.dataset.v; render(); }));
+function select(k) { S.f = k; render(); }
+const pkey = (t, s) => 'p_' + t + '_' + s;
+const ahead = F.filter(f => f.gap > 0).length, behind = F.filter(f => f.gap < 0).length;
+const addTotal = F.reduce((a, f) => a + f.add, 0);
+const shrink = (t, s) => F.filter(f => dir(f.base, f[pkey(t, s)]) === 'down').length;
+
+function tiles() {
+  const T = D.totals;
+  document.getElementById('tiles').innerHTML = [
+    [`${ahead} of 27`, 'fields where L&amp;C beat the LAC change, 2015-17 to 2022-24'],
+    [`${behind}`, 'fields where L&amp;C trails the LAC change'],
+    [`+${Math.round(addTotal)}`, 'degrees a year if those fields had matched the LAC change'],
+    [`${T.better['2035']} vs ${T.demog['2035']}`, 'degrees in 2034-35 with better yield vs demographic change'],
+    [`${shrink('LC', 'better')} of 27`, "fields still shrink with better yield on L&amp;C's own trends"]
+  ].map(([b, s]) => `<div class="tile"><b>${b}</b><span>${s}</span></div>`).join('');
+  document.getElementById('targets').innerHTML = [
+    [`${T.better['2035']}`, `degrees in 2034-35, the better-yield path, against ${T.demog['2035']} under demographic change`],
+    [`+${Math.round(addTotal)}`, 'degrees a year in the 11 trailing fields, matching the LAC change'],
+    [`${shrink('PEERS', 'better')} or fewer`, `fields shrinking, the result if L&amp;C's fields moved like its peers', against ${shrink('LC', 'better')}`]
+  ].map(([b, s]) => `<div class="tile"><b>${b}</b><span>${s}</span></div>`).join('');
+}
+
+function gapChart() {
+  const box = document.getElementById('gapChart'); box.innerHTML = '';
+  const rows = F.slice().sort(S.sort === 'name' ? (a, b) => a.field.localeCompare(b.field) : S.sort === 'lc' ? (a, b) => b.lc_e - a.lc_e : (a, b) => b.gap - a.gap);
+  const W = 620, rh = 22, top = 22, H = top + rows.length * rh + 8, L = 190, R = W - 70;
+  const mn = Math.min(...F.map(f => f.gap)), mx = Math.max(...F.map(f => f.gap));
+  const x = v => L + (v - mn) / (mx - mn) * (R - L);
+  const svg = el('svg', { viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': `L&C change minus LAC change by field; L&C did better in ${ahead} of 27 fields` }, box);
+  for (const t of [-100, -50, 0, 50]) { if (t < mn - 5 || t > mx + 5) continue; el('line', { x1: x(t), x2: x(t), y1: top - 6, y2: H - 4, stroke: t === 0 ? 'var(--ink)' : 'var(--grid)', 'stroke-width': t === 0 ? 1 : 1 }, svg); const tx = el('text', { x: x(t), y: 12, 'text-anchor': 'middle', class: 'lbl' }, svg); tx.textContent = (t > 0 ? '+' : t < 0 ? '−' : '') + Math.abs(t) + (t === 0 ? '' : ' pts'); }
+  rows.forEach((f, i) => {
+    const y = top + i * rh;
+    const g = el('g', { class: 'gp-row' + (f.key === S.f ? ' sel' : ''), tabindex: 0, role: 'button', 'aria-label': `${f.field}: L&C ${sgn(f.g_lc)}%, LACs ${sgn(f.g_lac)}%` }, svg);
+    el('rect', { class: 'gp-hit', x: 0, y, width: W, height: rh, fill: 'transparent', rx: 4 }, g);
+    const nm = el('text', { x: L - 10, y: y + 15, 'text-anchor': 'end', class: 'nm' + (f.key === S.f ? ' lc' : '') }, g); nm.textContent = short(f.field);
+    const x0 = x(0), x1 = x(f.gap);
+    el('rect', { x: Math.min(x0, x1), y: y + 5, width: Math.max(2, Math.abs(x1 - x0)), height: rh - 10, rx: 2, fill: f.gap >= 0 ? 'var(--net)' : 'var(--aid)' }, g);
+    const v = el('text', { x: f.gap >= 0 ? x1 + 5 : x1 - 5, y: y + 15, 'text-anchor': f.gap >= 0 ? 'start' : 'end', class: 'lbl' }, g); v.textContent = sgn(f.gap);
+    if (f.gap < 0 && x1 - 5 - 30 < L) { v.setAttribute('x', x0 + 5); v.setAttribute('text-anchor', 'start'); }
+    const tt = el('title', {}, g); tt.textContent = `${f.field}: L&C ${n1(f.lc_b)} to ${n1(f.lc_e)} degrees a year (${sgn(f.g_lc)}%); LACs ${sgn(f.g_lac)}%`;
+    g.addEventListener('click', () => select(f.key));
+    g.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); select(f.key); } });
+  });
+}
+
+function detail() {
+  const f = byKey[S.f];
+  const t = S.t;
+  const ps = ['trend', 'better', 'demog'].map(s => [s, f[pkey(t, s)]]);
+  const mx = Math.max(f.base, ...ps.map(p => p[1])) || 1;
+  const bar = (lab, v, col) => `<div style="display:grid;grid-template-columns:9.5rem 1fr 3.2rem;gap:8px;align-items:center;font-size:13px;margin:3px 0"><span>${lab}</span><span style="background:var(--grid);border-radius:3px;height:12px"><span style="display:block;height:12px;border-radius:3px;width:${(v / mx * 100).toFixed(1)}%;background:${col}"></span></span><span style="text-align:right;font-family:var(--f-data)">${n1(v)}</span></div>`;
+  const feat = FEAT[f.feature];
+  document.getElementById('detail').innerHTML = `
+    <div class="eyebrow">Selected field</div>
+    <h3>${esc(f.field)}</h3>
+    <div class="gp-kv">
+      <div><b>${sgn(f.g_lc)}%</b><span>L&amp;C, ${n1(f.lc_b)} to ${n1(f.lc_e)} a year</span></div>
+      <div><b>${sgn(f.g_lac)}%</b><span>All LACs, ${f.lac_b.toLocaleString()} to ${f.lac_e.toLocaleString()}</span></div>
+      <div><b>${sgn(f.gap)}</b><span>Gap in points</span></div>
+    </div>
+    <p style="margin:0 0 8px;font-size:14px">${f.gap >= 0 ? `L&amp;C did better than the LAC average here.` : `If L&amp;C had matched the LAC change, it would grant about <b>${n1(f.add)}</b> more degrees a year in this field.`} ${f.qual} ${f.qual === 1 ? 'college' : 'colleges'} outgrew both.</p>
+    <div class="gp-model">
+      <p><span class="gp-tag">${feat ? esc(feat) : 'No program change found'}</span></p>
+      <p><b>Model: <a href="${f.url}" target="_blank" rel="noopener">${esc(f.model)}</a></b>, ${esc(f.model_deg)} degrees a year</p>
+      <p>${esc(f.what)}</p>
+    </div>
+    <div class="gp-mini">
+      <h4>L&amp;C degrees a year in 2034-35, ${TREND[t]}</h4>
+      ${bar('2021-22 to 2023-24', f.base, 'var(--other)')}
+      ${ps.map(([s, v]) => bar(SCEN[s], v, SCOL[s])).join('')}
+      <p class="note" style="margin:6px 0 0">Change the field trend in the table below.</p>
+    </div>`;
+}
+
+function totChart() {
+  const box = document.getElementById('totChart'); box.innerHTML = '';
+  const T = D.totals, yrs = Object.keys(T.trend).map(Number);
+  const W = 900, H = 270, L = 46, R = W - 205, top = 14, bot = H - 30;
+  const vals = ['trend', 'better', 'demog'].flatMap(s => yrs.map(y => T[s][y]));
+  const y0 = 360, y1 = 560;
+  const x = y => L + (y - yrs[0]) / (yrs[yrs.length - 1] - yrs[0]) * (R - L), yy = v => bot - (v - y0) / (y1 - y0) * (bot - top);
+  const svg = el('svg', { viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': `Total degrees by scenario: ${T.better['2035']} in 2034-35 with better yield, ${T.demog['2035']} under demographic change, ${T.trend['2035']} on the yield trend` }, box);
+  el('rect', { x: x(2025), y: top, width: x(2029) - x(2025), height: bot - top, fill: 'var(--zebra)' }, svg);
+  const lt = el('text', { x: x(2025) + 6, y: bot - 8, class: 'lbl' }, svg); lt.textContent = 'already enrolled';
+  for (const v of [400, 450, 500, 550]) { el('line', { x1: L, x2: R, y1: yy(v), y2: yy(v), stroke: 'var(--grid)' }, svg); const t = el('text', { x: L - 6, y: yy(v) + 4, 'text-anchor': 'end', class: 'lbl' }, svg); t.textContent = v; }
+  el('line', { x1: L, x2: R, y1: yy(436), y2: yy(436), stroke: 'var(--ink)', 'stroke-dasharray': '4 4', 'stroke-width': 1 }, svg);
+  for (const y of yrs) if ((y - 2024) % 2 === 0) { const t = el('text', { x: x(y), y: H - 10, 'text-anchor': 'middle', class: 'lbl' }, svg); t.textContent = (y - 1) + '-' + String(y).slice(2); }
+  const ends = [];
+  for (const s of ['trend', 'demog', 'better']) {
+    el('path', { d: yrs.map((y, i) => (i ? 'L' : 'M') + x(y) + ' ' + yy(T[s][y])).join(' '), fill: 'none', stroke: SCOL[s], 'stroke-width': s === 'better' ? 3 : 2 }, svg);
+    ends.push([s, yy(T[s][2035])]);
+  }
+  ends.sort((a, b) => a[1] - b[1]);
+  for (let i = 1; i < ends.length; i++) if (ends[i][1] - ends[i - 1][1] < 16) ends[i][1] = ends[i - 1][1] + 16;
+  for (const [s, py] of ends) { const t = el('text', { x: R + 8, y: py + 4, class: 'end', fill: SCOL[s] }, svg); t.textContent = `${T[s][2035]} ${SCEN[s]}`; }
+  document.getElementById('totKey').innerHTML = ['better', 'demog', 'trend'].map(s => `<span><i style="background:${SCOL[s]}"></i>${SCEN[s]}</span>`).join('') + '<span><i class="ref"></i>436 in 2023-24</span>';
+}
+
+function mixTable() {
+  const s = S.s, t = S.t, k = pkey(t, s);
+  const n = shrink(t, s), up = F.filter(f => dir(f.base, f[k]) === 'up').length;
+  document.getElementById('mixSentence').innerHTML = `Under <b>${SCEN[s].toLowerCase()}</b> and <b>${TREND[t]}</b>, <b>${n} of 27</b> fields have fewer degrees in 2034-35 than today and <b>${up}</b> have more; L&amp;C grants <b>${D.totals[s]['2035']}</b> degrees in all.`;
+  const rows = F.slice();
+  const sorters = { field: (a, b) => a.field.localeCompare(b.field), base: (a, b) => b.base - a.base, p: (a, b) => b[k] - a[k], chg: (a, b) => (a[k] - a.base) - (b[k] - b.base), gap: (a, b) => a.gap - b.gap };
+  rows.sort(sorters[S.ms] || sorters.chg);
+  const th = (key, lab, num) => `<th class="${num ? 'n' : ''}" aria-sort="${S.ms === key ? 'descending' : 'none'}"><button data-k="${key}">${lab}${S.ms === key ? ' ▾' : ''}</button></th>`;
+  document.getElementById('mixTable').innerHTML = `<thead><tr>${th('field', 'Field')}${th('base', '2022-24', 1)}${th('p', '2034-35', 1)}${th('chg', 'Change', 1)}${th('gap', 'Gap vs LACs', 1)}<th>Model college</th></tr></thead><tbody>` +
+    rows.map(f => { const d = f[k] - f.base, dd = dir(f.base, f[k]); return `<tr class="${f.key === S.f ? 'sel' : ''}"><td><a href="#" data-f="${f.key}">${esc(short(f.field))}</a></td><td class="n">${n1(f.base)}</td><td class="n">${n1(f[k])}</td><td class="n">${arrow(dd)}${(Math.abs(d) < 0.05 ? '' : d > 0 ? '+' : '−') + n1(Math.abs(d))}</td><td class="n">${sgn(f.gap)}</td><td>${esc(f.model.replace(' (closest; under the size floor)', '*'))}</td></tr>`; }).join('') + '</tbody>';
+  document.querySelectorAll('#mixTable th button').forEach(b => b.addEventListener('click', () => { S.ms = b.dataset.k; render(); }));
+  document.querySelectorAll('#mixTable a[data-f]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); select(a.dataset.f); document.getElementById('detail').scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }));
+}
+
+function feats() {
+  const desc = { 1: 'A major launched or rebuilt where student demand was rising.', 2: 'A named path to a career inside a traditional major.', 3: 'A major designed to be taken with another, or built from two.', 4: 'Research, fieldwork or a senior project as part of the major.', 5: 'A campus-wide program or requirement that brings students to the field.' };
+  document.getElementById('feats').innerHTML = [1, 2, 3, 4, 5].map(i => {
+    const fs = F.filter(f => f.feature === i).sort((a, b) => a.gap - b.gap);
+    return `<div class="gp-feat"><span class="gp-num">${i}</span><b>${FEAT[i]}</b><p>${desc[i]}</p><p class="gp-fl">${fs.map(f => `<a href="#" data-f="${f.key}" style="color:${f.gap < 0 ? 'var(--aid)' : 'var(--net)'}">${esc(short(f.field))}</a> (${esc(f.model.replace(' (closest; under the size floor)', ''))})`).join(', ')}</p></div>`;
+  }).join('');
+  document.querySelectorAll('#feats a[data-f]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); select(a.dataset.f); document.getElementById('detail').scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }));
+}
+
+function render() { segs(); gapChart(); detail(); mixTable(); save(); }
+tiles(); totChart(); feats(); render();
+</script>
+</body>
+</html>
