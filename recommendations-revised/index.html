@@ -1,0 +1,639 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Four Recommendations, Revised for Closure Risk and Degree Trends</title>
+<meta name="description" content="The four recommendations for Lewis & Clark's undergraduate differentiation and yield, rewritten against the closure-risk model, the decade of degree trends by field and the degree projections to 2035.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../peer-analysis/peer.css">
+<style>
+:root { --band: #EDF0F4; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --band: #1D2632; } }
+:root[data-theme="dark"] { --band: #1D2632; }
+.find { margin-top: 6px; }
+@media (min-width: 760px) { .tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.tile b { font-size: 28px; }
+.recs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15.5rem), 1fr)); gap: 12px; margin: 0 0 26px; }
+a.rcard { display: grid; grid-template-rows: auto auto 1fr auto; gap: 6px; background: var(--panel); border: 1px solid var(--rule); border-top: 4px solid var(--gross); border-radius: 10px; padding: 14px 16px 12px; color: inherit; text-decoration: none; transition: border-color .15s; }
+a.rcard:hover { border-color: var(--muted); border-top-color: var(--gross); }
+.rcard .n { font-family: var(--f-data); font-size: 12px; color: var(--muted); }
+.rcard h2 { font-family: var(--f-display); font-weight: 500; font-size: 21px; line-height: 1.2; margin: 0; text-wrap: balance; }
+.rcard p { margin: 0; font-size: 13.5px; color: var(--muted); }
+.rcard .was { font-size: 12.5px; color: var(--muted); font-style: italic; }
+.rcard .go { font-family: var(--f-data); font-size: 12.5px; color: var(--ink); margin-top: 4px; }
+.band-h { font-family: var(--f-display); font-weight: 500; font-size: clamp(22px, 3vw, 28px); line-height: 1.2; margin: 34px 0 4px; }
+.band-p { color: var(--muted); max-width: 72ch; margin: 0 0 14px; }
+.band-p a { color: inherit; }
+.card h3 { font-size: 16px; font-weight: 600; margin: 0 0 4px; }
+.card .cap { font-size: 13.5px; margin: 10px 0 0; max-width: 76ch; }
+.chart .dl { font-family: var(--f-body); font-size: 12px; fill: var(--ink); paint-order: stroke; stroke: var(--panel); stroke-width: 4px; stroke-linejoin: round; }
+.chart .dl.b { font-weight: 600; }
+.chart .ax { font-family: var(--f-data); font-size: 11px; fill: var(--muted); }
+.chart .axt { font-family: var(--f-body); font-size: 12px; fill: var(--muted); }
+.chart .val { font-family: var(--f-data); font-size: 11.5px; fill: var(--ink); }
+.key i.dotk { width: 10px; height: 10px; border-radius: 50%; }
+.key i.ring { width: 10px; height: 10px; border-radius: 50%; background: var(--panel) !important; border: 2px solid var(--muted); }
+.key i.bandk { width: 18px; height: 10px; border-radius: 2px; background: var(--band); border: 1px solid var(--rule); }
+.key i.tick { width: 3px; height: 12px; border-radius: 1px; background: var(--ink); }
+details.tv { margin-top: 10px; font-size: 13px; }
+details.tv summary { cursor: pointer; color: var(--muted); width: fit-content; }
+details.tv summary:hover { color: var(--ink); }
+details.tv .tbox { margin-top: 8px; max-height: 22rem; }
+.pool { margin-top: 4px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr)); gap: 12px; }
+.pool > div { background: var(--panel); border: 1px solid var(--rule); border-left: 4px solid var(--aid); border-radius: 10px; padding: 14px 18px 16px; }
+.pool h3 { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); font-weight: 600; margin: 0 0 8px; }
+.pool ul { margin: 0; padding-left: 1.15em; display: grid; gap: 6px; font-size: 14px; }
+.pool li::marker { color: var(--muted); }
+table.cross td:first-child { white-space: nowrap; font-family: var(--f-data); color: var(--muted); }
+table.cross td { vertical-align: top; }
+table.cross td b { font-weight: 600; }
+section.rec { margin-top: 44px; padding-top: 24px; border-top: 1px solid var(--rule); scroll-margin-top: 10px; }
+.rec-head { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 2px 18px; align-items: start; margin-bottom: 16px; }
+.rec-head .num { font-family: var(--f-display); font-weight: 500; font-size: clamp(44px, 7vw, 64px); line-height: .9; color: var(--gross); grid-row: 1 / span 4; }
+.rec-head .was { margin: 0; font-size: 13px; color: var(--muted); }
+.rec-head h2 { font-family: var(--f-display); font-weight: 500; font-size: clamp(24px, 3.4vw, 32px); line-height: 1.15; margin: 0; text-wrap: balance; }
+.rec-head .lede { margin: 4px 0 0; font-size: 16px; max-width: 66ch; }
+.rec-head .strength { margin: 6px 0 0; font-size: 13px; color: var(--muted); max-width: 72ch; }
+.rec-head .strength b { color: var(--ink); font-weight: 600; }
+.ev h3, .act h3 { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); font-weight: 600; margin: 0 0 8px; }
+.ev ul { margin: 0; padding-left: 1.15em; max-width: 80ch; display: grid; gap: 7px; }
+.ev li::marker, .act li::marker { color: var(--muted); }
+.ev + .ev { margin-top: 18px; }
+.shift { margin: 16px 0 0; background: var(--panel); border: 1px solid var(--rule); border-left: 4px solid var(--net); border-radius: 10px; padding: 12px 18px 14px; max-width: 86ch; }
+.shift h3 { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); font-weight: 600; margin: 0 0 6px; }
+.shift p { margin: 0; }
+.act { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1px; margin-top: 16px; background: var(--panel); border: 1px solid var(--rule); border-radius: 10px; overflow: hidden; }
+.act > div { padding: 14px 18px 16px; box-shadow: 0 0 0 1px var(--rule); }
+.act ul { margin: 0; padding-left: 1.15em; display: grid; gap: 7px; font-size: 14px; }
+.src { font-size: 13px; color: var(--muted); margin: 12px 2px 0; max-width: 90ch; }
+.src a { color: inherit; }
+.need { margin-top: 16px; }
+.need p { margin: 0; max-width: 80ch; }
+.need p + p { margin-top: 8px; }
+table.score td:first-child { font-weight: 600; min-width: 13rem; }
+table.score td.r { color: var(--muted); }
+@media (max-width: 640px) {
+  table.score, table.cross { min-width: 0 !important; }
+  table.score thead, table.cross thead { display: none; }
+  table.score tr, table.cross tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 10px; padding: 10px 12px; border-bottom: 1px solid var(--rule); }
+  table.score td, table.cross td { display: block; padding: 0; border: 0; }
+  table.score td:first-child { min-width: 0; }
+  table.score td:nth-child(2), table.score td.r { grid-column: 1 / -1; }
+  table.score td.n:last-child { grid-column: 2; grid-row: 1; color: var(--muted); }
+  table.cross td { grid-column: 1 / -1; }
+}
+@page { margin: 0.6in; }
+@media print {
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  :root, :root[data-theme="dark"], :root:not([data-theme="light"]) { --bg: #fff; --panel: #fff; --ink: #000; --muted: #444; --rule: #bbb; --grid: #ddd; --zebra: #f4f4f4; --gross: #2f3f9e; --net: #0b6b59; --aid: #a35f0a; --endow: #7d3277; --other: #9aa3ad; --band: #eee; color-scheme: light; }
+  body { font-size: 11.5pt; }
+  .rcard .go, details.tv summary { display: none !important; }
+  .card, .act, .tile, a.rcard, .ev li, .pool > div, .shift { break-inside: avoid; }
+  .band-h, .band-p, .rec-head, .ev h3, .card h3 { break-after: avoid; }
+  section.rec { margin-top: 22px; padding-top: 14px; }
+  a { color: inherit; text-decoration: none; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="crumb"><a href="../">← Budget analysis</a></p>
+  <header>
+    <div class="eyebrow">Lewis &amp; Clark College · College of Arts and Sciences · revised December 2026</div>
+    <h1>Four Recommendations, Revised for Closure Risk and Degree Trends</h1>
+    <p class="made" role="doc-subtitle">Built with Claude Opus 5.5, December 2026, from the analysis on this site and the closure-risk model. Source data, analysis and review by Dan Rasay; see the <a href="https://github.com/drasay-lc/budgetanalysis/commits/main">commit history</a>.</p>
+    <p class="dek">The first version of these recommendations asked how Lewis &amp; Clark could differentiate itself and raise undergraduate yield. Two analyses since then sharpen the question. The closure-risk model shows what a smaller class would do to the college's finances, and ten years of degrees by field show which subjects students are choosing at Lewis &amp; Clark and which they are leaving. This page keeps the four themes (price, the class, the offer, the programs) and rewrites each one against that evidence.</p>
+    <p class="find">Lewis &amp; Clark is not at risk today, but it is exposed: a smaller class against fixed costs would move it to fifth of 34 schools on the closure model. Only higher yield grows its graduating classes, and the fields that draw students are not the rare ones the first version led with.</p>
+  </header>
+
+  <div class="tiles">
+    <div class="tile"><b>0.06%</b><span>Three-year closure score, FY2023 data: the 11th percentile of private nonprofit four-year colleges (national median 0.71%)</span></div>
+    <div class="tile"><b>5th of 34</b><span>Lewis &amp; Clark's rank (tied with Clark) among itself and 33 peers by 2031 if enrollment falls 15% and half of costs are fixed</span></div>
+    <div class="tile"><b>68%</b><span>Tuition as a share of revenue, FY2023, tied for third highest of the 34</span></div>
+    <div class="tile"><b>12.5%</b><span>Yield, fall 2025; 14.4% is what Lewis &amp; Clark's admit rate predicts across 34 schools</span></div>
+    <div class="tile"><b>390</b><span>Bachelor's degrees projected for 2027-28, already set by the fall 2024 class (436 in 2023-24)</span></div>
+    <div class="tile"><b>448 vs 389</b><span>Degrees in 2034-35 if yield reaches 14.4% by fall 2030, against yield held at 12.5%</span></div>
+    <div class="tile"><b>+73%</b><span>Environmental studies degrees at Lewis &amp; Clark, 2015-17 to 2022-24; liberal arts colleges grew 15%</span></div>
+    <div class="tile"><b>136 → 90</b><span>Degrees a year in the 11 fields where Lewis &amp; Clark trails liberal arts colleges; the other 16 grew from 330 to 339</span></div>
+  </div>
+
+  <nav class="recs" aria-label="The four revised recommendations">
+    <a class="rcard" href="#rec-1"><span class="n">Recommendation 1 · price</span><h2>Price for net tuition, not for yield</h2><p>Tuition is 68% of revenue, and the closure model's risk comes from a smaller class against fixed costs. Judge every aid dollar by the net tuition a class brings in over four years.</p><span class="was">Was: Stop paying for yield with price</span><span class="go">See the evidence ↓</span></a>
+    <a class="rcard" href="#rec-2"><span class="n">Recommendation 2 · the class</span><h2>Win commitment early, state by state</h2><p>Higher yield is the only scenario that grows the graduating class. Aim for 14.4% by fall 2030 through early commitment and a funnel tracked by home state, not more offers.</p><span class="was">Was: Admit for fit, not volume</span><span class="go">See the evidence ↓</span></a>
+    <a class="rcard" href="#rec-3"><span class="n">Recommendation 3 · the offer</span><h2>Lead with the fields students already choose here</h2><p>Environmental studies, psychology, political science and international affairs outgrew liberal arts colleges. Join each to a law or graduate route and put it first.</p><span class="was">Was: Lead with what peers cannot match</span><span class="go">See the evidence ↓</span></a>
+    <a class="rcard" href="#rec-4"><span class="n">Recommendation 4 · the programs</span><h2>Rebuild the slipping fields as pairings</h2><p>Eleven fields account for all of the decline in degrees. Join economics, mathematics, physics and computing to the new data science major and minors as named tracks.</p><span class="was">Was: Turn requirements into promises</span><span class="go">See the evidence ↓</span></a>
+  </nav>
+
+  <h2 class="band-h" id="changed">What changed since the first version</h2>
+  <p class="band-p">The <a href="../yield-recommendations/">first version</a> drew on the discount, peer and catalog pages, and <a href="../recommendations-shrinking-pool/">a second</a> added the shrinking pool of high school graduates. Four pieces of evidence have arrived since.</p>
+  <div class="pool">
+    <div>
+      <h3>Closure risk</h3>
+      <ul>
+        <li>A replication of the Philadelphia Fed closure model scores Lewis &amp; Clark at 0.06% for closure within three years, the 11th percentile. Its 2025 percentile, about 8, is its lowest since 2004.</li>
+        <li>The exposure is structural: tuition is 68% of revenue, the FY2023 operating margin was −2.9% and plant debt was $153M.</li>
+        <li>A 15% enrollment decline by 2031 with half of costs fixed raises the score to 0.27%, still below the national median for that scenario (0.91%).</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Degrees by field</h3>
+      <ul>
+        <li>From 2015-17 to 2022-24, Lewis &amp; Clark beat the liberal arts college trend in 16 of its 27 fields.</li>
+        <li>The 11 it trails fell from 136 degrees a year to 90. The other 16 grew from 330 to 339, so the whole decline came from the 11.</li>
+        <li>The two majors the first version named as rare, computer science and mathematics and world languages, are among the 11.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Degree projections</h3>
+      <ul>
+        <li>Classes already enrolled set degrees through 2028-29: about 547, 506, 447, 390 and 418 a year, from 436 in 2023-24.</li>
+        <li>From 2029-30 on, only higher yield grows the total. In 2034-35: 384 on the yield trend, 389 with yield held at 12.5%, 448 with yield at 14.4%.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>The college's own moves, 2025-26</h3>
+      <ul>
+        <li>Undergraduate enrollment ran more than 100 students below budget in FY2025 (about $5M short) and 70 below in fall 2025, at a projected 1,970.</li>
+        <li>A data science major and minors in law and policy, education, AI and cybersecurity were approved. Pathways to the law and graduate schools are a strategic initiative.</li>
+        <li>Law school applications rose 8.8% for fall 2026; federal Grad PLUS loans ended for new graduate borrowers.</li>
+      </ul>
+    </div>
+  </div>
+
+  <section class="card" aria-labelledby="h-cross" style="margin-top:16px">
+    <h3 id="h-cross">From the first version to this one</h3>
+    <div class="tbox" style="max-height:none">
+      <table class="cross">
+        <thead><tr><th>#</th><th>First version</th><th>Revised</th><th>What changed it</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>Stop paying for yield with price</td><td><b>Price for net tuition, not for yield</b></td><td>The closure model puts the risk in revenue against fixed costs, so the test of aid is net tuition per class, not the yield ratio.</td></tr>
+          <tr><td>2</td><td>Admit for fit, not volume</td><td><b>Win commitment early, state by state</b></td><td>The degree projections show only higher yield grows graduating classes, and give a target (14.4% by fall 2030). The residency rule moves here, as a risk for Oregon admits.</td></tr>
+          <tr><td>3</td><td>Lead with what peers cannot match</td><td><b>Lead with the fields students already choose here</b></td><td>The rare majors are shrinking; the fields that outgrew liberal arts colleges are ones peers also offer. The language requirement moves here, as part of the international route.</td></tr>
+          <tr><td>4</td><td>Turn requirements into promises</td><td><b>Rebuild the slipping fields as pairings</b></td><td>Eleven fields account for the decline in degrees, and the college has new programs to join them to. The requirements now sit in recommendations 2 and 3.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ===================== 1 ===================== -->
+  <section class="rec" id="rec-1" aria-labelledby="h-rec-1">
+    <div class="rec-head">
+      <div class="num" aria-hidden="true">1</div>
+      <p class="was">Was: Stop paying for yield with price</p>
+      <h2 id="h-rec-1">Price for net tuition, not for yield</h2>
+      <p class="lede">Judge every aid dollar by the net tuition an entering class brings in over four years, set a goal for it beside class size, and report yield next to those numbers rather than above them.</p>
+      <p class="strength"><b>How strong is the evidence?</b> Strong on exposure: the figures are audited or federal. The 2031 scores are a model's arithmetic under stated assumptions, not forecasts, and the model has missed every closure at a college spending more than about $30M a year.</p>
+    </div>
+    <div class="ev">
+      <h3>The evidence</h3>
+      <ul>
+        <li>Tuition was 68% of Lewis &amp; Clark's revenue in FY2023, tied for third highest of the 34 schools. The operating margin was −2.9% and plant debt $153M, tied for sixth highest.</li>
+        <li>On the closure model, a gradual 15% enrollment decline by 2031 moves Lewis &amp; Clark's three-year score from 0.07% to 0.12%. With half of costs fixed it moves to 0.27%, tied for fifth of 34. Only Sarah Lawrence, Drew and Redlands rise more when costs are fixed.</li>
+        <li>Discounting has already cut revenue. The undergraduate discount rose from 58.0% in FY2024 to 63.1% in FY2026, and undergraduate net tuition fell from $57.1M to $49.8M. Aid per entering student went from $22,614 to $50,811 between fall 2015 and fall 2025 while yield went from 14.1% to 12.5%.</li>
+        <li>Four-year net tuition per entering student fell from $100,477 for the fall 2015 class to $77,013 for the fall 2022 class, in FY2025 dollars.</li>
+        <li>The college's finance office reported FY2025 undergraduate enrollment of 2,120, more than 100 below budget and about $5M short, then a fall 2025 projection of 1,970, 70 below budget, with net tuition per incoming student still falling.</li>
+      </ul>
+    </div>
+    <section class="card" aria-labelledby="h-close" style="margin-top:16px">
+      <h3 id="h-close">A smaller class with fixed costs moves Lewis &amp; Clark up the list</h3>
+      <p class="note">Three-year closure score in 2031, in percent, if enrollment falls 15% gradually and half of costs are fixed (bar), against flat enrollment (tick). Lewis &amp; Clark and 33 peers.</p>
+      <div class="key"><span><i class="sq" style="background:var(--gross)"></i>Lewis &amp; Clark</span><span><i class="sq" style="background:var(--other)"></i>Peers</span><span><i class="tick"></i>Flat enrollment</span></div>
+      <div class="chart" id="c-close"></div>
+      <details class="tv"><summary>View as table</summary><div class="tbox" id="t-close"></div></details>
+    </section>
+    <div class="shift">
+      <h3>What the new evidence changes</h3>
+      <p>The first version asked new aid to show that it moved yield. The closure model makes the test the money. A deeper discount can raise yield and still lower net tuition, and a smaller class costs the college most where its costs do not shrink with it. The goal is a class of a planned size at a planned net tuition; yield is how to get there, not the score.</p>
+    </div>
+    <div class="act">
+      <div>
+        <h3>What to do</h3>
+        <ul>
+          <li>Set goals each fall for class size, net tuition per entering student and four-year net tuition per class.</li>
+          <li>Stop raising aid per entering student by default, and keep need-based grants apart from merit awards to students without need ($5.0M for the fall 2025 class).</li>
+          <li>Run each new award as a test against a comparison group, and keep it only if the net tuition it brings in over four years rises.</li>
+          <li>Budget on the classes already enrolled: the 2027-28 graduating class is set at about 390 degrees.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>How to tell if it is working</h3>
+        <ul>
+          <li>Undergraduate net tuition ($49.8M in FY2026) stops falling.</li>
+          <li>Four-year net tuition per entering student ($77,013 for the fall 2022 class) rises.</li>
+          <li>Merit awards to students without need: average $35,287, to 27% of the class, fall 2025.</li>
+          <li>The closure score and percentile each year (0.06%, 11th percentile, on FY2023 data).</li>
+        </ul>
+      </div>
+      <div>
+        <h3>What the data cannot show</h3>
+        <ul>
+          <li>Whether aid kept yield from falling further. Student records with a comparison group can; totals cannot.</li>
+          <li>Whether the college's costs are half fixed. The scenario assumes it.</li>
+          <li>A low score is a screen, not a clean bill of health. The model flagged 3 of 17 closures at colleges like Lewis &amp; Clark, all spending under $30M a year, and missed Mills, Birmingham-Southern and Hampshire.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="src">Drawn from <a href="../peer-analysis/closure-risk/">Closure Risk: Lewis &amp; Clark and Peers</a> (code at <a href="https://github.com/drasay-lc/closure-risk">drasay-lc/closure-risk</a>), <a href="../discount-since-2015/">What the Discount Bought</a>, <a href="../discount-trends/">Discount Rate Trends by School</a> and <a href="../recommendations-shrinking-pool/">Four Recommendations for the Demographic Decline</a>. Enrollment against budget is from the college's <a href="https://law.lclark.edu/live/news/56806">Finance Division Fall 2025 Update</a>.</p>
+  </section>
+
+  <!-- ===================== 2 ===================== -->
+  <section class="rec" id="rec-2" aria-labelledby="h-rec-2">
+    <div class="rec-head">
+      <div class="num" aria-hidden="true">2</div>
+      <p class="was">Was: Admit for fit, not volume</p>
+      <h2 id="h-rec-2">Win commitment early, state by state</h2>
+      <p class="lede">Aim for yield of about 14.4% by fall 2030, reached by enrolling more students who choose Lewis &amp; Clark early and by following the funnel by home state, not by making more offers.</p>
+      <p class="strength"><b>How strong is the evidence?</b> The arithmetic is clear: graduating classes follow entering classes. The 14.4% target comes from a loose pattern across 34 schools, and the projections assume applications move with high school graduates.</p>
+    </div>
+    <div class="ev">
+      <h3>The evidence</h3>
+      <ul>
+        <li>Degrees through 2028-29 come from students already enrolled: about 547, 506, 447, 390 and 418 a year for 2024-25 to 2028-29. The fall 2024 class of 482 graduates in 2027-28.</li>
+        <li>From 2029-30 the total depends on yield from fall 2026 on. In 2034-35 the model gives 384 degrees if yield keeps its ten-year trend, 389 if it holds at 12.5% while offers shrink with the West's graduates, and 448 if it reaches 14.4% by fall 2030.</li>
+        <li>Volume stopped working before the pool began to shrink. Offers grew from 1,970 for fall 2001 to 4,967 for fall 2024 while the class went from 416 to 482. For fall 2025 the college made 836 fewer offers and enrolled 35 more students.</li>
+        <li>Early commitment is small: 73 early decision admits for fall 2025, at most 14% of the class.</li>
+        <li>The class leans more on Oregon: 22% of U.S. first-year students in fall 2025, against 9% to 12% through fall 2021. Oregon's graduating class is projected to be 8% smaller by 2030, and all ten Oregon and Washington peers require four semesters on campus to Lewis &amp; Clark's six.</li>
+      </ul>
+    </div>
+    <section class="card" aria-labelledby="h-deg" style="margin-top:16px">
+      <h3 id="h-deg">Only higher yield grows the graduating class</h3>
+      <p class="note">Bachelor's degrees a year at Lewis &amp; Clark under three yield scenarios. Classes already enrolled set every degree through 2028-29 (shaded), so the lines split from 2029-30.</p>
+      <div class="key"><span><i style="background:var(--net)"></i>Yield to 14.4% by fall 2030</span><span><i style="background:var(--gross)"></i>Yield held at 12.5%</span><span><i style="background:var(--aid)"></i>Yield on its ten-year trend</span><span><i class="bandk"></i>Already enrolled</span></div>
+      <div class="chart" id="c-deg"></div>
+      <details class="tv"><summary>View as table</summary><div class="tbox" id="t-deg"></div></details>
+    </section>
+    <div class="shift">
+      <h3>What the new evidence changes</h3>
+      <p>The first version warned against raising yield by shrinking the admit pool for its own sake. The degree model gives yield a number with a reason behind it: reaching 14.4% by fall 2030 is worth about 59 more graduates a year by 2034-35 than holding at 12.5%. It also shows the deadline. Students entering in fall 2026 graduate in 2029-30, the first year the scenarios differ, so the next four entering classes decide the 2030s.</p>
+    </div>
+    <div class="act">
+      <div>
+        <h3>What to do</h3>
+        <ul>
+          <li>Adopt a yield goal of about 14.4% by fall 2030, tied to the class-size and net tuition goals in recommendation 1 so the ratio is never raised by shrinking the class.</li>
+          <li>Set and report a goal for the share of the class from early decision and other firm early commitments (at most 14.1% for fall 2025).</li>
+          <li>Report applications, offers and yield by home state every fall, and aim recruiting where the pool holds: Texas is about level to 2041, and WICHE projects private high school graduates in the West about level.</li>
+          <li>Before students apply, state what the third required year on campus includes and costs. Oregon admits can compare it directly with every regional peer.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>How to tell if it is working</h3>
+        <ul>
+          <li>Yield (12.5% for fall 2025) moving toward 14.4% while class size and net tuition hold.</li>
+          <li>Early decision admits as a share of the class.</li>
+          <li>Offers per enrolled student (8.0 for fall 2025; 7.0 at the median peer, fall 2023).</li>
+          <li>Yield among Oregon and Washington admits, and first-year students from other states (about 380 for fall 2025).</li>
+          <li>Second-year retention (83.0% for the fall 2024 class).</li>
+        </ul>
+      </div>
+      <div>
+        <h3>What the data cannot show</h3>
+        <ul>
+          <li>Whether 14.4% is reachable. It is what Lewis &amp; Clark's admit rate predicts across 34 schools; selective schools have high yield because more students want them.</li>
+          <li>The model holds degrees per entering student at 80.8% and ignores changes in retention or transfer.</li>
+          <li>Why fewer students come from other states. Funnel data by state are in the college's records, not public.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="src">Drawn from <a href="../peer-analysis/degree-projections/">Projected Bachelor's Degrees by Field, 2025 to 2035</a>, <a href="../peer-analysis/lac-growth-plan/">Growing L&amp;C's Fields Again</a>, <a href="../recommendations-shrinking-pool/">Four Recommendations for the Demographic Decline</a> and <a href="../college-age-demographics/">The Shrinking Pool</a>. Early decision counts are from item C21 of the Common Data Sets.</p>
+  </section>
+
+  <!-- ===================== 3 ===================== -->
+  <section class="rec" id="rec-3" aria-labelledby="h-rec-3">
+    <div class="rec-head">
+      <div class="num" aria-hidden="true">3</div>
+      <p class="was">Was: Lead with what peers cannot match</p>
+      <h2 id="h-rec-3">Lead with the fields students already choose here</h2>
+      <p class="lede">Rare is not the same as wanted. Put first the fields where Lewis &amp; Clark has outgrown liberal arts colleges, each joined to a route into the law school or the graduate school, which most peers cannot offer.</p>
+      <p class="strength"><b>How strong is the evidence?</b> Clear in a decade of federal degree counts, though single fields rest on small numbers. Degrees show what students chose four years after they enrolled; they do not show what admitted students want now.</p>
+    </div>
+    <div class="ev">
+      <h3>The evidence</h3>
+      <ul>
+        <li>The rare majors are shrinking. Computer science and mathematics, offered by 2 of 33 peers, went from 7.7 to 7.3 degrees a year while the field nearly doubled at liberal arts colleges from a small base. World languages, offered by 6 of 33, fell 57% against 14% at liberal arts colleges.</li>
+        <li>Environmental studies grew 73% (14.7 to 25.3 degrees a year) against 15% at liberal arts colleges, from 3.1% to 5.9% of Lewis &amp; Clark's degrees. It is the fastest gain of any field.</li>
+        <li>Psychology, the largest major at 16.3% of degrees, grew 4% while liberal arts colleges fell 7%. Political science grew 18% against a 5% fall. Sociology and anthropology held level while liberal arts colleges fell 22%.</li>
+        <li>International affairs, the signature major, fell 8% against 22% at liberal arts colleges and is about 8% of Lewis &amp; Clark's degrees, against about 1% at liberal arts colleges.</li>
+        <li>Each of these fields sits next to a school peers mostly lack. Net tuition at the law and graduate schools rose 7.3% from FY2024 to FY2026, to $33.6M, and the law school drew 1,247 applications for fall 2026, up 8.8%, and enrolled 208 first-year students.</li>
+      </ul>
+    </div>
+    <section class="card" aria-labelledby="h-fields" style="margin-top:16px">
+      <h3 id="h-fields">Where Lewis &amp; Clark gained on liberal arts colleges, and where it lost</h3>
+      <p class="note">Change in bachelor's degrees a year, 2015-17 average to 2022-24 average, by field. Sorted by how far Lewis &amp; Clark's change ran ahead of the liberal arts college change. Changes above +100% are drawn at the edge.</p>
+      <div class="key"><span><i class="dotk" style="background:var(--net)"></i>Lewis &amp; Clark, ahead</span><span><i class="dotk" style="background:var(--aid)"></i>Lewis &amp; Clark, behind</span><span><i class="ring"></i>Liberal arts colleges</span></div>
+      <div class="chart" id="c-fields"></div>
+      <details class="tv"><summary>View as table</summary><div class="tbox" id="t-fields"></div></details>
+    </section>
+    <div class="shift">
+      <h3>What the new evidence changes</h3>
+      <p>The first version led with what peers cannot match and named the rare majors. The degree data point the other way: the fields that draw students are ones most peers also offer, and Lewis &amp; Clark's difference is what it can join them to. Environmental studies sits beside an environmental law program; political science and international affairs beside the law school; psychology beside a graduate school that trains counselors and therapists. The language requirement belongs here too: Middlebury, the model college for international affairs, requires advanced language study and a semester abroad.</p>
+    </div>
+    <div class="act">
+      <div>
+        <h3>What to do</h3>
+        <ul>
+          <li>Make environment and law the first thing a prospective student sees, above all in other states: the BA and Master of Studies in Law in as little as four years, and the new Environmental Innovation Center.</li>
+          <li>Join political science and international affairs to the new law and policy minor, with its law school courses and clinics, and the six-year BA and JD.</li>
+          <li>Test a named route from psychology into the graduate school's counseling, therapy and school psychology programs. None appears in the 4-5-6 Commitment today.</li>
+          <li>Present the language requirement, international affairs and overseas study as one promise, with a place overseas for every student who wants one.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>How to tell if it is working</h3>
+        <ul>
+          <li>Applications and yield among admits who name one of the routes.</li>
+          <li>Students entering each joint route every year, by home state.</li>
+          <li>Degrees in environmental studies (5.9% of the total), psychology, political science and international affairs.</li>
+          <li>First-year students from other states (about 380 for fall 2025).</li>
+        </ul>
+      </div>
+      <div>
+        <h3>What the data cannot show</h3>
+        <ul>
+          <li>Whether admitted students know about these routes or would choose Lewis &amp; Clark for them.</li>
+          <li>One graduate is about a quarter point of Lewis &amp; Clark's degrees, so small fields swing.</li>
+          <li>Graduate routes now cost students more to finance: federal Grad PLUS loans ended for new borrowers, and the graduate school started a scholarship to make up part of the gap. Master's enrollment fell 3.7% nationally in preliminary fall 2026 counts.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="src">Drawn from <a href="../peer-analysis/field-shares-decade/">Fields as a Share of Degrees, the Last Decade</a>, <a href="../peer-analysis/lac-growth-plan/">Growing L&amp;C's Fields Again</a>, <a href="../peer-analysis/majors-minors/">Majors and Minors Comparison</a> and <a href="../discount-trends/">Discount Rate Trends by School</a>. Routes are from the college's <a href="https://College.lclark.edu/offices/admissions/4-5-6/">4-5-6 Commitment</a>, <a href="https://docs.lclark.edu/undergraduate/lawandpolicy/">law and policy minor</a> and <a href="https://docs.lclark.edu/graduate/admissions/">graduate catalog</a> pages; law applications from <a href="https://law.lclark.edu/live/news/58788-welcoming-the-law-school-class-of-29">Welcoming the Law School Class of '29</a>; the graduate scholarship from <a href="https://www.wweek.com/news/schools/2026/02/11/lewis-clark-launches-new-graduate-school-scholarship-amid-federal-cuts/">Willamette Week</a>; master's enrollment from the National Student Clearinghouse, as on The Shrinking Pool.</p>
+  </section>
+
+  <!-- ===================== 4 ===================== -->
+  <section class="rec" id="rec-4" aria-labelledby="h-rec-4">
+    <div class="rec-head">
+      <div class="num" aria-hidden="true">4</div>
+      <p class="was">Was: Turn requirements into promises</p>
+      <h2 id="h-rec-4">Rebuild the slipping fields as pairings</h2>
+      <p class="lede">Join the quantitative fields that are losing students to the new data science major and the AI and cybersecurity minors as named tracks and joint majors, pilot them by 2027-28, and feature them in admissions.</p>
+      <p class="strength"><b>How strong is the evidence?</b> Clear on where degrees fell. The program features come from the colleges' own pages and are not proven causes, and new programs cost money that this analysis does not count.</p>
+    </div>
+    <div class="ev">
+      <h3>The evidence</h3>
+      <ul>
+        <li>Lewis &amp; Clark trails the liberal arts college trend in 11 of 27 fields. Together they fell from 136 degrees a year to 90 while the other 16 fields grew.</li>
+        <li>The largest losses are quantitative: economics fell from 23.7 to 15.0 degrees a year (−37%, against −12% at liberal arts colleges), mathematics −36% (−17%), physics −40% (−10%), and computer science and mathematics held while the field nearly doubled elsewhere.</li>
+        <li>On Lewis &amp; Clark's own ten-year trends with yield held at 12.5%, economics falls to about 7 degrees a year by 2034-35 and physics to about 2. On the liberal arts college trends they would be about 13 and 6.</li>
+        <li>Colleges that grew these fields built pairings and career tracks: Harvey Mudd's joint majors in computer science, mathematics and physics; Colorado College's engineering course and 3-2 and 4-2 engineering plans; Vassar's mathematics and statistics pathways; Claremont McKenna's economics and finance options.</li>
+        <li>Lewis &amp; Clark has the pieces: a new data science major, new minors in AI and cybersecurity, a cybersecurity concentration in computer science since 2021, and 3-2 engineering and 4-2 BA and MBA programs in its catalog.</li>
+      </ul>
+    </div>
+    <section class="card" aria-labelledby="h-proj" style="margin-top:16px">
+      <h3 id="h-proj">The trailing fields keep shrinking on their own trends</h3>
+      <p class="note">Degrees a year in the 11 fields where Lewis &amp; Clark trails: the 2022-24 average, and 2034-35 with yield held at 12.5% if each field follows Lewis &amp; Clark's own ten-year trend or the liberal arts college trend.</p>
+      <div class="key"><span><i class="ring"></i>2022-24 average</span><span><i class="dotk" style="background:var(--aid)"></i>2034-35, Lewis &amp; Clark trend</span><span><i class="dotk" style="background:var(--gross)"></i>2034-35, liberal arts college trend</span></div>
+      <div class="chart" id="c-proj"></div>
+      <details class="tv"><summary>View as table</summary><div class="tbox" id="t-proj"></div></details>
+    </section>
+    <div class="shift">
+      <h3>What the new evidence changes</h3>
+      <p>The first version's fourth recommendation was about presenting the language and residency requirements. Across 34 schools neither requirement moves with yield, and both now sit where they matter more: residency in recommendation 2, for Oregon admits, and language in recommendation 3, with international affairs. The degree data point to programs instead. The decline in Lewis &amp; Clark's degrees is concentrated in a few fields, and the college has just added programs that could feed them if they are built as pairings rather than stand-alone options.</p>
+    </div>
+    <div class="act">
+      <div>
+        <h3>What to do</h3>
+        <ul>
+          <li>Pair rather than add: data science with economics and mathematics; computer science, mathematics and physics as joint majors; physics with the 3-2 engineering plan as a named track; economics with law and policy or a finance track.</li>
+          <li>Pilot by 2027-28, when students who entered in fall 2026 declare majors; they graduate in 2029-30, the first year the scenarios differ.</li>
+          <li>Feature the new tracks in admissions and record intended major at application, so yield can be read by track.</li>
+          <li>Test demand before adding cost, given that tuition is 68% of revenue.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>How to tell if it is working</h3>
+        <ul>
+          <li>Degrees in the 11 trailing fields (90 a year, 2022-24).</li>
+          <li>Students declaring each new track or joint major (the college's records).</li>
+          <li>Yield among admits who name a quantitative field or a new track.</li>
+          <li>Computer science's share of degrees, 3.0% at Lewis &amp; Clark against 3.9% at liberal arts colleges, 2022-24.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>What the data cannot show</h3>
+        <ul>
+          <li>Whether the model colleges grew because of these features. They are what the colleges describe, not tested causes.</li>
+          <li>Second majors, which these counts leave out and which pairings would create.</li>
+          <li>What the new programs cost and what they replace.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="src">Drawn from <a href="../peer-analysis/lac-growth-plan/">Growing L&amp;C's Fields Again</a> and <a href="../peer-analysis/degree-projections/">Projected Bachelor's Degrees by Field</a>. New programs are from the president's message <a href="https://www.lclark.edu/live/news/58180-take-a-moment-to-celebrate">Take a Moment to Celebrate</a> (April 29, 2026) and the college's <a href="https://www.lclark.edu/live/news/45382-computer-sciences-new-concentration-cybersecurity">cybersecurity concentration</a> announcement; the 3-2 and 4-2 programs from the <a href="https://docs.lclark.edu/undergraduate/about/collegeprofile/">undergraduate catalog</a>.</p>
+  </section>
+
+  <h2 class="band-h" id="scorecard">Eleven numbers to report every fall</h2>
+  <p class="band-p">The measures named above, with where each stands today. The last row is the gap: the records that would show which recommendation is working are held by the college and are not public.</p>
+  <section class="card" aria-labelledby="scorecard">
+    <div class="tbox" style="max-height:none">
+      <table class="score">
+        <thead><tr><th>Measure</th><th>Latest</th><th>For comparison</th><th class="n">Rec.</th></tr></thead>
+        <tbody>
+          <tr><td>Undergraduate net tuition</td><td>$49.8M, FY2026</td><td class="r">$57.1M in FY2024</td><td class="n">1</td></tr>
+          <tr><td>Four-year net tuition per entering student</td><td>$77,013, fall 2022 class</td><td class="r">$100,477 for the fall 2015 class (FY2025 dollars)</td><td class="n">1</td></tr>
+          <tr><td>Merit awards to students without need</td><td>$35,287 average, to 27% of the class, fall 2025</td><td class="r">$15,836 average, to 33%, in fall 2015</td><td class="n">1</td></tr>
+          <tr><td>Three-year closure score</td><td>0.06%, 11th percentile, FY2023 data</td><td class="r">0.27% in 2031 if enrollment falls 15% with half of costs fixed</td><td class="n">1</td></tr>
+          <tr><td>Yield</td><td>12.5%, fall 2025</td><td class="r">14.4% predicted by the admit rate; goal for fall 2030</td><td class="n">2</td></tr>
+          <tr><td>Early decision admits as a share of the class</td><td>At most 14.1%, fall 2025</td><td class="r">Between 6.9% and 14.5% since fall 2015</td><td class="n">2</td></tr>
+          <tr><td>U.S. first-year students from Oregon</td><td>22%, fall 2025</td><td class="r">9% to 12% from fall 2015 to fall 2021</td><td class="n">2</td></tr>
+          <tr><td>Bachelor's degrees</td><td>436, 2023-24</td><td class="r">About 390 set for 2027-28; 448 in 2034-35 at 14.4% yield</td><td class="n">2</td></tr>
+          <tr><td>Environmental studies share of degrees</td><td>5.9%, 2022-24</td><td class="r">3.1% in 2015-17; 2.5% at liberal arts colleges</td><td class="n">3</td></tr>
+          <tr><td>Net tuition at the law and graduate schools</td><td>$33.6M, FY2026</td><td class="r">$31.3M in FY2024</td><td class="n">3</td></tr>
+          <tr><td>Degrees in the 11 trailing fields</td><td>90 a year, 2022-24</td><td class="r">136 a year in 2015-17</td><td class="n">4</td></tr>
+          <tr><td>Not public</td><td>Yield and net tuition by aid offer, by home state and by intended program; students entering each route and track; reasons admitted students enroll elsewhere</td><td class="r">Held by the college</td><td class="n">All</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="card need" aria-labelledby="h-need">
+    <h3 id="h-need">What all four depend on</h3>
+    <p>Each recommendation is a reading of public totals: classes, schools, fields and years. None can say which students respond to what. The college already holds the records that can: who applied, what each was offered, what each said they wanted to study, who enrolled, who stayed and what each paid. The most useful step is to analyze those records by student, and to try each change on part of a class before applying it to all of it.</p>
+    <p>The calendar is short. Students who enter in fall 2026 graduate in 2029-30, the first year the degree scenarios differ, and the West's graduating class is projected to be 6% smaller in 2030 than in 2025.</p>
+  </section>
+
+  <p class="data-link"><a href="closure_scenarios_2031.csv" download>Closure scenarios, 2031 (CSV) →</a><span>One row per school: three-year closure score under flat enrollment, a gradual 15% decline, and the decline with half of costs fixed.</span></p>
+  <p class="data-link" style="margin-top:6px"><a href="closure_metrics_2023.csv" download>Closure model inputs, FY2023 (CSV) →</a><span>One row per school: enrollment, operating margin, tuition share of revenue, days of cash, endowment and plant debt.</span></p>
+  <p class="data-link" style="margin-top:6px"><a href="degree_scenarios.csv" download>Degree scenarios (CSV) →</a><span>Total bachelor's degrees a year, 2023-24 to 2034-35, under the three yield scenarios.</span></p>
+  <p class="data-link" style="margin-top:6px"><a href="field_change_vs_lacs.csv" download>Fields against liberal arts colleges (CSV) →</a><span>One row per field: Lewis &amp; Clark and liberal arts college degrees, 2015-17 and 2022-24, the gap, and the model college with what it did.</span></p>
+  <p class="data-link" style="margin-top:6px"><a href="field_projections_2035.csv" download>Field projections, 2034-35 (CSV) →</a><span>Each field's projected degrees under every scenario and trend.</span></p>
+  <p class="data-link" style="margin-top:6px"><a href="../data/">Data tables and sources for the whole site →</a><span>Every charted value with its citation.</span></p>
+
+  <div class="notes">
+    <div>
+      <h3>What this page is</h3>
+      <p>A reading of the public data collected on this site and in the closure-risk model, with a few figures added from the college's own announcements. It is not a statement by Lewis &amp; Clark College, and it is not a forecast. The recommendations are hypotheses to test.</p>
+      <p>It revises <a href="../yield-recommendations/">Four Recommendations for Differentiation and Yield</a> and <a href="../recommendations-shrinking-pool/">Four Recommendations for the Demographic Decline</a>. Both are kept as they were.</p>
+    </div>
+    <div>
+      <h3>Where the figures come from</h3>
+      <ul>
+        <li><b>Closure risk:</b> a replication of Kelchen, Ritter and Webber (2024), <a href="https://www.philadelphiafed.org/consumer-finance/education-finance/predicting-college-closures-and-financial-distress">Predicting College Closures and Financial Distress</a>, on IPEDS data for 2002 to 2023, model F (XGBoost with all controls). Scores are for Lewis &amp; Clark and the 33 peers on this site.</li>
+        <li><b>Degrees by field:</b> IPEDS Completions, first majors, 2014-15 to 2023-24, in Lewis &amp; Clark's 27 fields; liberal arts colleges are the 2021 Carnegie Baccalaureate Arts &amp; Sciences class, 220 colleges in the growth screen.</li>
+        <li><b>Projections:</b> entering class = offers × yield; degrees = the entering class four years earlier × 80.8%; offers shrink with WICHE's projected high school graduates in the West.</li>
+        <li><b>Price, aid and the class:</b> IPEDS, the audited statements and the Common Data Sets, as on the earlier recommendations pages.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Cautions</h3>
+      <ul>
+        <li>The closure model omits some controls whose sources were unreachable, uses a proxy for days of cash and counts investment return in margins. Its scores are screens.</li>
+        <li>The 2031 scenarios and the degree projections are arithmetic from stated assumptions.</li>
+        <li>Degree counts are three-year averages; single fields at Lewis &amp; Clark rest on a few graduates. Recoded programs can look like growth or decline.</li>
+        <li>Thirty-four schools is a small set, and the 14.4% yield figure comes from a loose relationship (correlation −0.48).</li>
+        <li>The college's enrollment-against-budget figures are its own reported projections at the time.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<script type="application/json" id="data">{"close":[{"college":"Drew","group":"Group 2","base":0.67,"grad":1.19,"fixed":0.99},{"college":"Sarah Lawrence","group":"Group 1","base":0.22,"grad":0.3,"fixed":0.58},{"college":"Pacific Lutheran","group":"Group 3","base":0.52,"grad":0.8,"fixed":0.47},{"college":"Redlands","group":"Group 3","base":0.11,"grad":0.16,"fixed":0.32},{"college":"Lewis & Clark","group":"Lewis & Clark","base":0.07,"grad":0.12,"fixed":0.27},{"college":"Clark","group":"Group 2","base":0.19,"grad":0.28,"fixed":0.27},{"college":"Seattle Pacific","group":"Group 2","base":0.19,"grad":0.29,"fixed":0.23},{"college":"Pacific University","group":"Group 2","base":0.08,"grad":0.11,"fixed":0.22},{"college":"Lynchburg","group":"Group 2","base":0.17,"grad":0.22,"fixed":0.21},{"college":"Saint Mary's CA","group":"Group 3","base":0.16,"grad":0.29,"fixed":0.19},{"college":"Kalamazoo","group":"Group 1","base":0.1,"grad":0.16,"fixed":0.16},{"college":"Willamette","group":"Group 1","base":0.13,"grad":0.19,"fixed":0.15},{"college":"Loyola New Orleans","group":"Group 2","base":0.04,"grad":0.06,"fixed":0.12},{"college":"Goucher","group":"Group 3","base":0.08,"grad":0.17,"fixed":0.12},{"college":"Gonzaga","group":"Group 1","base":0.04,"grad":0.05,"fixed":0.12},{"college":"Roger Williams","group":"Group 3","base":0.04,"grad":0.05,"fixed":0.11},{"college":"U of Portland","group":"Group 1","base":0.04,"grad":0.06,"fixed":0.11},{"college":"La Verne","group":"Group 3","base":0.04,"grad":0.05,"fixed":0.07},{"college":"Gettysburg","group":"Group 1","base":0.03,"grad":0.04,"fixed":0.07},{"college":"Capital","group":"Group 3","base":0.02,"grad":0.03,"fixed":0.06},{"college":"Hamline","group":"Group 3","base":0.04,"grad":0.05,"fixed":0.06},{"college":"John Carroll","group":"Group 3","base":0.04,"grad":0.05,"fixed":0.06},{"college":"Whitman","group":"Group 1","base":0.04,"grad":0.08,"fixed":0.06},{"college":"Union","group":"Group 1","base":0.03,"grad":0.03,"fixed":0.05},{"college":"Ohio Northern","group":"Group 3","base":0.02,"grad":0.03,"fixed":0.05},{"college":"Seattle University","group":"Group 2","base":0.03,"grad":0.04,"fixed":0.05},{"college":"Stetson","group":"Group 2","base":0.02,"grad":0.02,"fixed":0.04},{"college":"Skidmore","group":"Group 1","base":0.02,"grad":0.02,"fixed":0.04},{"college":"Reed","group":"Group 1","base":0.03,"grad":0.05,"fixed":0.04},{"college":"Occidental","group":"Group 1","base":0.02,"grad":0.03,"fixed":0.03},{"college":"Puget Sound","group":"Group 1","base":0.02,"grad":0.03,"fixed":0.03},{"college":"Rhodes","group":"Group 1","base":0.02,"grad":0.02,"fixed":0.03},{"college":"Kenyon","group":"Group 1","base":0.02,"grad":0.02,"fixed":0.02},{"college":"St. Olaf","group":"Group 1","base":0.02,"grad":0.02,"fixed":0.02}],"deg":[{"year":"2023-24","trend":436,"better":436,"demog":436},{"year":"2024-25","trend":547,"better":547,"demog":547},{"year":"2025-26","trend":506,"better":506,"demog":506},{"year":"2026-27","trend":447,"better":447,"demog":447},{"year":"2027-28","trend":390,"better":390,"demog":390},{"year":"2028-29","trend":418,"better":418,"demog":418},{"year":"2029-30","trend":411,"better":425,"demog":412},{"year":"2030-31","trend":404,"better":432,"demog":407},{"year":"2031-32","trend":397,"better":439,"demog":402},{"year":"2032-33","trend":391,"better":446,"demog":397},{"year":"2033-34","trend":384,"better":452,"demog":392},{"year":"2034-35","trend":384,"better":448,"demog":389}],"fields":[{"field":"Biology","short":"Biology","lc0":41.3,"lc1":42.0,"lc":2,"lac":-13,"gap":15},{"field":"Biochemistry & molecular biology","short":"Biochemistry","lc0":17.0,"lc1":19.0,"lc":12,"lac":10,"gap":2},{"field":"Chemistry","short":"Chemistry","lc0":8.7,"lc1":6.0,"lc":-31,"lac":-22,"gap":-9},{"field":"Physics","short":"Physics","lc0":11.7,"lc1":7.0,"lc":-40,"lac":-10,"gap":-30},{"field":"Mathematics","short":"Mathematics","lc0":16.7,"lc1":10.7,"lc":-36,"lac":-17,"gap":-19},{"field":"Computer science","short":"Computer science","lc0":8.3,"lc1":12.7,"lc":52,"lac":48,"gap":4},{"field":"Computer science & mathematics","short":"CS & mathematics","lc0":7.7,"lc1":7.3,"lc":-4,"lac":97,"gap":-101},{"field":"Environmental studies","short":"Environmental st.","lc0":14.7,"lc1":25.3,"lc":73,"lac":15,"gap":58},{"field":"East Asian studies","short":"East Asian st.","lc0":4.3,"lc1":1.3,"lc":-69,"lac":-44,"gap":-25},{"field":"English","short":"English","lc0":28.7,"lc1":26.3,"lc":-8,"lac":-32,"gap":24},{"field":"World languages (general)","short":"World languages","lc0":13.3,"lc1":5.7,"lc":-57,"lac":-14,"gap":-44},{"field":"French","short":"French","lc0":4.0,"lc1":1.7,"lc":-58,"lac":-47,"gap":-11},{"field":"German","short":"German","lc0":3.7,"lc1":2.3,"lc":-36,"lac":-40,"gap":4},{"field":"Hispanic studies (Spanish)","short":"Hispanic studies","lc0":7.3,"lc1":6.3,"lc":-14,"lac":-42,"gap":28},{"field":"Classics","short":"Classics","lc0":2.7,"lc1":2.7,"lc":0,"lac":-21,"gap":21},{"field":"Philosophy","short":"Philosophy","lc0":11.0,"lc1":9.0,"lc":-18,"lac":-12,"gap":-6},{"field":"Religious studies","short":"Religious st.","lc0":3.7,"lc1":4.3,"lc":18,"lac":-46,"gap":64},{"field":"Psychology","short":"Psychology","lc0":66.7,"lc1":69.7,"lc":4,"lac":-7,"gap":11},{"field":"Economics","short":"Economics","lc0":23.7,"lc1":15.0,"lc":-37,"lac":-12,"gap":-25},{"field":"History","short":"History","lc0":22.3,"lc1":17.7,"lc":-21,"lac":-25,"gap":4},{"field":"International affairs","short":"International aff.","lc0":37.3,"lc1":34.3,"lc":-8,"lac":-22,"gap":14},{"field":"Political science","short":"Political sci.","lc0":13.0,"lc1":15.3,"lc":18,"lac":-5,"gap":23},{"field":"Sociology & anthropology","short":"Sociology & anth.","lc0":32.7,"lc1":32.3,"lc":-1,"lac":-22,"gap":21},{"field":"Communication / rhetoric & media","short":"Communication","lc0":28.0,"lc1":21.7,"lc":-23,"lac":-18,"gap":-5},{"field":"Theatre","short":"Theatre","lc0":10.7,"lc1":11.7,"lc":9,"lac":-14,"gap":23},{"field":"Art & art history","short":"Art & art history","lc0":20.0,"lc1":16.7,"lc":-17,"lac":-21,"gap":4},{"field":"Music","short":"Music","lc0":6.7,"lc1":4.7,"lc":-30,"lac":-14,"gap":-16}],"proj":[{"field":"Chemistry","short":"Chemistry","now":6.0,"lc":2.3,"lac":4.4},{"field":"Communication / rhetoric & media","short":"Communication","now":21.7,"lc":15.7,"lac":17.2},{"field":"Computer science & mathematics","short":"CS & mathematics","now":7.3,"lc":5.8,"lac":6.9},{"field":"East Asian studies","short":"East Asian st.","now":1.3,"lc":0.4,"lac":1.2},{"field":"Economics","short":"Economics","now":15.0,"lc":7.3,"lac":13.3},{"field":"French","short":"French","now":1.7,"lc":0.5,"lac":0.6},{"field":"Mathematics","short":"Mathematics","now":10.7,"lc":5.3,"lac":8.4},{"field":"Music","short":"Music","now":4.7,"lc":2.8,"lac":3.9},{"field":"Philosophy","short":"Philosophy","now":9.0,"lc":5.3,"lac":7.7},{"field":"Physics","short":"Physics","now":7.0,"lc":2.1,"lac":6.4},{"field":"World languages (general)","short":"World languages","now":5.7,"lc":1.7,"lac":4.5}]}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script>
+(function () {
+  const D = JSON.parse(document.getElementById("data").textContent);
+  const f1 = d3.format(".1f"), f2 = d3.format(".2f"), f0 = d3.format(",.0f");
+  const sgnp = (v) => (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v) + "%";
+  const LC = "Lewis & Clark";
+
+  function table(host, cols, rows) {
+    const t = d3.select(host).append("table");
+    t.append("thead").append("tr").selectAll("th").data(cols).join("th").attr("class", (c) => (c.n ? "n" : null)).text((c) => c.h);
+    t.append("tbody").selectAll("tr").data(rows).join("tr").selectAll("td")
+      .data((r) => cols.map((c) => ({ v: c.f(r), n: c.n }))).join("td").attr("class", (d) => (d.n ? "n" : null)).text((d) => d.v);
+  }
+  function width(el) { return Math.max(300, el.getBoundingClientRect().width); }
+
+  // ---------- closure ----------
+  function drawClose() {
+    const el = document.getElementById("c-close"); el.innerHTML = "";
+    const rows = D.close.slice().sort((a, b) => b.fixed - a.fixed || (a.college === LC ? -1 : 1));
+    const W = width(el), narrow = W < 520, rh = 18, m = { t: 6, r: 44, b: 30, l: narrow ? 118 : 150 };
+    const H = m.t + m.b + rows.length * rh;
+    const x = d3.scaleLinear().domain([0, 1.05]).range([m.l, W - m.r]);
+    const y = d3.scaleBand().domain(rows.map((d) => d.college)).range([m.t, H - m.b]).padding(0.25);
+    const svg = d3.select(el).append("svg").attr("width", W).attr("height", H).attr("role", "img")
+      .attr("aria-label", "Closure score in 2031 under a 15% enrollment decline with half of costs fixed. Lewis & Clark is tied for fifth of 34 at 0.27%.");
+    svg.append("g").selectAll("line").data(x.ticks(narrow ? 3 : 5)).join("line").attr("x1", x).attr("x2", x).attr("y1", m.t).attr("y2", H - m.b).attr("stroke", "var(--grid)");
+    svg.append("g").selectAll("text").data(x.ticks(narrow ? 3 : 5)).join("text").attr("class", "ax").attr("x", x).attr("y", H - m.b + 14).attr("text-anchor", "middle").text((d) => f1(d) + "%");
+    svg.append("text").attr("class", "axt").attr("x", W - m.r).attr("y", H - 2).attr("text-anchor", "end").text("Three-year closure score, 2031");
+    const g = svg.append("g").selectAll("g").data(rows).join("g");
+    g.append("rect").attr("x", x(0)).attr("y", (d) => y(d.college)).attr("height", y.bandwidth()).attr("width", (d) => x(d.fixed) - x(0)).attr("rx", 2)
+      .attr("fill", (d) => (d.college === LC ? "var(--gross)" : "var(--other)"));
+    g.append("rect").attr("x", (d) => x(d.base) - 1.5).attr("y", (d) => y(d.college) - 2).attr("width", 3).attr("height", y.bandwidth() + 4).attr("fill", "var(--ink)");
+    g.append("text").attr("class", (d) => "dl" + (d.college === LC ? " b" : "")).attr("x", m.l - 8).attr("y", (d) => y(d.college) + y.bandwidth() / 2 + 4).attr("text-anchor", "end").text((d) => d.college);
+    g.filter((d, i) => i < 5 || d.college === LC).append("text").attr("class", "val").attr("x", (d) => x(Math.max(d.fixed, d.base)) + 5).attr("y", (d) => y(d.college) + y.bandwidth() / 2 + 4).text((d) => f2(d.fixed) + "%");
+  }
+  table("#t-close", [
+    { h: "School", f: (d) => d.college }, { h: "Group", f: (d) => d.group },
+    { h: "Flat enrollment", n: 1, f: (d) => f2(d.base) + "%" }, { h: "15% decline", n: 1, f: (d) => f2(d.grad) + "%" },
+    { h: "15% decline, half of costs fixed", n: 1, f: (d) => f2(d.fixed) + "%" }
+  ], D.close.slice().sort((a, b) => b.fixed - a.fixed));
+
+  // ---------- degrees ----------
+  function drawDeg() {
+    const el = document.getElementById("c-deg"); el.innerHTML = "";
+    const rows = D.deg, W = width(el), H = 300, m = { t: 14, r: W < 520 ? 44 : 150, b: 34, l: 44 };
+    const x = d3.scalePoint().domain(rows.map((d) => d.year)).range([m.l, W - m.r]);
+    const y = d3.scaleLinear().domain([300, 600]).range([H - m.b, m.t]);
+    const svg = d3.select(el).append("svg").attr("width", W).attr("height", H).attr("role", "img")
+      .attr("aria-label", "Bachelor's degrees a year to 2034-35. All scenarios match through 2028-29; in 2034-35 they reach 448 with yield at 14.4%, 389 with yield at 12.5% and 384 on the yield trend.");
+    const xb = x("2024-25"), xe = x("2028-29");
+    svg.append("rect").attr("x", xb - 6).attr("width", xe - xb + 12).attr("y", m.t).attr("height", H - m.b - m.t).attr("fill", "var(--band)");
+    svg.append("text").attr("class", "axt").attr("x", (xb + xe) / 2).attr("y", m.t + 14).attr("text-anchor", "middle").text("Already enrolled");
+    svg.append("g").selectAll("line").data(y.ticks(6)).join("line").attr("x1", m.l).attr("x2", W - m.r).attr("y1", y).attr("y2", y).attr("stroke", "var(--grid)");
+    svg.append("g").selectAll("text").data(y.ticks(6)).join("text").attr("class", "ax").attr("x", m.l - 6).attr("y", (d) => y(d) + 4).attr("text-anchor", "end").text(f0);
+    const step = W < 560 ? 3 : 1;
+    svg.append("g").selectAll("text").data(rows.filter((d, i) => i % step === 0 || i === rows.length - 1)).join("text").attr("class", "ax").attr("x", (d) => x(d.year)).attr("y", H - m.b + 16).attr("text-anchor", "middle").text((d) => d.year);
+    const S = [
+      { k: "better", c: "var(--net)", l: "Yield to 14.4%" },
+      { k: "demog", c: "var(--gross)", l: "Yield at 12.5%" },
+      { k: "trend", c: "var(--aid)", l: "Yield trend" }
+    ];
+    const last = rows[rows.length - 1];
+    const ends = S.map((s) => ({ s, v: last[s.k] })).sort((a, b) => b.v - a.v);
+    let prev = -Infinity; ends.forEach((e) => { let yy = y(e.v); if (yy - prev < 14) yy = prev + 14; e.y = yy; prev = yy; });
+    S.forEach((s) => {
+      svg.append("path").datum(rows).attr("fill", "none").attr("stroke", s.c).attr("stroke-width", 2.5)
+        .attr("d", d3.line().x((d) => x(d.year)).y((d) => y(d[s.k])));
+    });
+    svg.append("g").selectAll("circle").data(rows.slice(0, 6)).join("circle").attr("cx", (d) => x(d.year)).attr("cy", (d) => y(d.demog)).attr("r", 3.5).attr("fill", "var(--ink)");
+    svg.append("text").attr("class", "val").attr("x", x(rows[0].year)).attr("y", y(rows[0].demog) + 18).attr("text-anchor", "start").text(rows[0].demog);
+    svg.append("text").attr("class", "val").attr("x", x("2027-28")).attr("y", y(390) + 18).attr("text-anchor", "middle").text("390");
+    ends.forEach((e) => {
+      svg.append("text").attr("class", "dl b").attr("x", W - m.r + 6).attr("y", e.y + 4).attr("fill", e.s.c)
+        .text(W < 520 ? e.v : e.v + "  " + e.s.l);
+    });
+  }
+  table("#t-deg", [
+    { h: "Academic year", f: (d) => d.year }, { h: "Yield to 14.4%", n: 1, f: (d) => d.better },
+    { h: "Yield at 12.5%", n: 1, f: (d) => d.demog }, { h: "Yield trend", n: 1, f: (d) => d.trend }
+  ], D.deg);
+
+  // ---------- fields ----------
+  function drawFields() {
+    const el = document.getElementById("c-fields"); el.innerHTML = "";
+    const rows = D.fields.slice().sort((a, b) => b.gap - a.gap);
+    const W = width(el), narrow = W < 560, rh = 21, m = { t: 22, r: 16, b: 30, l: narrow ? 128 : 200 };
+    const H = m.t + m.b + rows.length * rh;
+    const lo = -80, hi = 100, cl = (v) => Math.max(lo, Math.min(hi, v));
+    const x = d3.scaleLinear().domain([lo, hi]).range([m.l, W - m.r]);
+    const y = d3.scaleBand().domain(rows.map((d) => d.field)).range([m.t, H - m.b]).padding(0.3);
+    const svg = d3.select(el).append("svg").attr("width", W).attr("height", H).attr("role", "img")
+      .attr("aria-label", "Change in degrees by field, Lewis & Clark against liberal arts colleges. Lewis & Clark is ahead in 16 fields, led by religious studies, environmental studies and Hispanic studies, and behind in 11, led by computer science and mathematics, world languages and physics.");
+    svg.append("g").selectAll("line").data([-75, -50, -25, 0, 25, 50, 75, 100]).join("line").attr("x1", x).attr("x2", x).attr("y1", m.t).attr("y2", H - m.b)
+      .attr("stroke", (d) => (d === 0 ? "var(--muted)" : "var(--grid)"));
+    svg.append("g").selectAll("text").data(narrow ? [-50, 0, 50, 100] : [-75, -50, -25, 0, 25, 50, 75, 100]).join("text").attr("class", "ax").attr("x", x).attr("y", H - m.b + 14).attr("text-anchor", "middle").text((d) => (d > 0 ? "+" : d < 0 ? "−" : "") + Math.abs(d) + "%");
+    svg.append("text").attr("class", "axt").attr("x", x(lo)).attr("y", 12).text("Lost degrees");
+    svg.append("text").attr("class", "axt").attr("x", x(hi)).attr("y", 12).attr("text-anchor", "end").text("Gained degrees");
+    const g = svg.append("g").selectAll("g").data(rows).join("g").attr("transform", (d) => `translate(0,${y(d.field) + y.bandwidth() / 2})`);
+    g.append("line").attr("x1", (d) => x(cl(d.lac))).attr("x2", (d) => x(cl(d.lc))).attr("stroke", "var(--rule)").attr("stroke-width", 3);
+    g.append("circle").attr("cx", (d) => x(cl(d.lac))).attr("r", 4.5).attr("fill", "var(--panel)").attr("stroke", "var(--muted)").attr("stroke-width", 2);
+    g.append("circle").attr("cx", (d) => x(cl(d.lc))).attr("r", 5.5).attr("fill", (d) => (d.gap > 0 ? "var(--net)" : "var(--aid)"));
+    g.append("text").attr("class", "dl").attr("x", m.l - 8).attr("y", 4).attr("text-anchor", "end").text((d) => (narrow ? d.short : d.field));
+    const sepY = y(rows.find((d) => d.gap < 0).field) - (y.step() * y.padding()) / 2 - 1;
+    svg.append("line").attr("x1", 4).attr("x2", W - m.r).attr("y1", sepY).attr("y2", sepY).attr("stroke", "var(--muted)").attr("stroke-dasharray", "3 3");
+  }
+  table("#t-fields", [
+    { h: "Field", f: (d) => d.field },
+    { h: "L&C degrees a year, 2015-17", n: 1, f: (d) => f1(d.lc0) }, { h: "2022-24", n: 1, f: (d) => f1(d.lc1) },
+    { h: "L&C change", n: 1, f: (d) => sgnp(d.lc) }, { h: "LAC change", n: 1, f: (d) => sgnp(d.lac) },
+    { h: "Gap, points", n: 1, f: (d) => (d.gap > 0 ? "+" : d.gap < 0 ? "−" : "") + Math.abs(d.gap) }
+  ], D.fields.slice().sort((a, b) => b.gap - a.gap));
+
+  // ---------- trailing projections ----------
+  function drawProj() {
+    const el = document.getElementById("c-proj"); el.innerHTML = "";
+    const rows = D.proj.slice().sort((a, b) => b.now - a.now);
+    const W = width(el), narrow = W < 560, rh = 26, m = { t: 8, r: 20, b: 30, l: narrow ? 128 : 200 };
+    const H = m.t + m.b + rows.length * rh;
+    const x = d3.scaleLinear().domain([0, 25]).range([m.l, W - m.r]);
+    const y = d3.scaleBand().domain(rows.map((d) => d.field)).range([m.t, H - m.b]).padding(0.3);
+    const svg = d3.select(el).append("svg").attr("width", W).attr("height", H).attr("role", "img")
+      .attr("aria-label", "Degrees a year in 11 trailing fields, now and in 2034-35 under Lewis & Clark's trend and the liberal arts college trend. Economics falls from 15 to about 7 on Lewis & Clark's trend and about 13 on the liberal arts college trend.");
+    svg.append("g").selectAll("line").data(x.ticks(5)).join("line").attr("x1", x).attr("x2", x).attr("y1", m.t).attr("y2", H - m.b).attr("stroke", "var(--grid)");
+    svg.append("g").selectAll("text").data(x.ticks(5)).join("text").attr("class", "ax").attr("x", x).attr("y", H - m.b + 14).attr("text-anchor", "middle").text(f0);
+    svg.append("text").attr("class", "axt").attr("x", W - m.r).attr("y", H - 2).attr("text-anchor", "end").text("Degrees a year");
+    const g = svg.append("g").selectAll("g").data(rows).join("g").attr("transform", (d) => `translate(0,${y(d.field) + y.bandwidth() / 2})`);
+    g.append("line").attr("x1", (d) => x(Math.min(d.now, d.lc, d.lac))).attr("x2", (d) => x(Math.max(d.now, d.lc, d.lac))).attr("stroke", "var(--rule)").attr("stroke-width", 3);
+    g.append("circle").attr("cx", (d) => x(d.lac)).attr("r", 5).attr("fill", "var(--gross)");
+    g.append("circle").attr("cx", (d) => x(d.lc)).attr("r", 5).attr("fill", "var(--aid)");
+    g.append("circle").attr("cx", (d) => x(d.now)).attr("r", 5).attr("fill", "var(--panel)").attr("stroke", "var(--muted)").attr("stroke-width", 2);
+    g.append("text").attr("class", "dl").attr("x", m.l - 8).attr("y", 4).attr("text-anchor", "end").text((d) => (narrow ? d.short : d.field));
+  }
+  table("#t-proj", [
+    { h: "Field", f: (d) => d.field }, { h: "2022-24 average", n: 1, f: (d) => f1(d.now) },
+    { h: "2034-35, L&C trend", n: 1, f: (d) => f1(d.lc) }, { h: "2034-35, LAC trend", n: 1, f: (d) => f1(d.lac) }
+  ], D.proj.slice().sort((a, b) => b.now - a.now));
+
+  const all = () => { drawClose(); drawDeg(); drawFields(); drawProj(); };
+  all();
+  let w0 = window.innerWidth;
+  window.addEventListener("resize", () => { if (Math.abs(window.innerWidth - w0) > 30) { w0 = window.innerWidth; all(); } });
+  window.addEventListener("beforeprint", all);
+})();
+</script>
+</body>
+</html>
