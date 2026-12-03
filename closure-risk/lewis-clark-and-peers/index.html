@@ -75,6 +75,29 @@ td.heat { font-family: var(--f-data); text-align: right; white-space: nowrap; }
     <p class="tnote" id="n-sys"></p>
   </section>
 
+  <section class="card" aria-labelledby="h-lc">
+    <h2 id="h-lc">Lewis &amp; Clark's own entering classes, and a narrower cash measure</h2>
+    <p class="note">Added December 2026, from public inputs only. Lewis &amp; Clark's entering classes through fall 2025 come from its Common Data Sets; from fall 2026 every class is held at a hypothetical 517 (the fall 2025 class), 450 or 375. Undergraduates are 0.923 times the last four entering classes (the fall 2025 ratio), giving 1,909, 1,661 or 1,384 by fall 2031; law and graduate enrollment is held at its 2023 level. The <b>audited</b> rows replace the model's cash proxy for Lewis &amp; Clark (unrestricted net assets, $145.2M or about 425 days in FY2023, which counts buildings and board-designated funds) with the audited statements' financial assets available for general spending within one year ($66.2M at May 31, 2023, about 194 days; $69.8M at May 31, 2026), and then let the model's own drawdown run. Other colleges keep the proxy, so those rows are a stress test for Lewis &amp; Clark. Scores are for closure within three years, model F; rank is among Lewis &amp; Clark and the 34 colleges above, and percentile among all private nonprofit four-year colleges, each cell giving the result with the rest of the sector shrinking 15%, then holding flat.</p>
+    <div class="tbox flat">
+      <table style="min-width:48rem">
+        <thead><tr><th scope="col" style="min-width:11rem">Entering classes from fall 2026</th><th scope="col">Costs</th><th scope="col">Cash measure</th><th scope="col" class="n">Score, 2028</th><th scope="col" class="n">Score, 2031</th><th scope="col" class="n">Rank of 35, 2031</th><th scope="col" class="n">Percentile, 2031</th></tr></thead>
+        <tbody>
+          <tr><td>2023 enrollment held</td><td>scale</td><td>proxy</td><td class="n">0.08%</td><td class="n">0.07%</td><td class="n">15th / 14th</td><td class="n">14th / 20th</td></tr>
+          <tr><td>2023 enrollment held</td><td>scale</td><td>audited</td><td class="n">0.11%</td><td class="n">0.10%</td><td class="n">14th / 12th</td><td class="n">20th / 26th</td></tr>
+          <tr><td>517 (fall 2025 held)</td><td>half fixed</td><td>proxy</td><td class="n">0.16%</td><td class="n">0.12%</td><td class="n">15th / 10th</td><td class="n">18th / 29th</td></tr>
+          <tr><td>517 (fall 2025 held)</td><td>half fixed</td><td>audited</td><td class="n">0.19%</td><td class="n">0.13%</td><td class="n">13th / 9th</td><td class="n">19th / 30th</td></tr>
+          <tr><td>450</td><td>scale</td><td>proxy</td><td class="n">0.13%</td><td class="n">0.12%</td><td class="n">13th / 10th</td><td class="n">23rd / 30th</td></tr>
+          <tr><td>450</td><td>half fixed</td><td>proxy</td><td class="n">0.18%</td><td class="n">0.31%</td><td class="n">6th / 4th</td><td class="n">34th / 43rd</td></tr>
+          <tr><td>450</td><td>half fixed</td><td>audited</td><td class="n">0.22%</td><td class="n">0.35%</td><td class="n">5th / 4th</td><td class="n">35th / 46th</td></tr>
+          <tr><td>375</td><td>scale</td><td>proxy</td><td class="n">0.19%</td><td class="n">0.19%</td><td class="n">9th / 6th</td><td class="n">30th / 37th</td></tr>
+          <tr><td>375</td><td>half fixed</td><td>proxy</td><td class="n">0.23%</td><td class="n">0.41%</td><td class="n">5th / 4th</td><td class="n">37th / 49th</td></tr>
+          <tr><td>375</td><td>half fixed</td><td>audited</td><td class="n">0.29%</td><td class="n">0.77%</td><td class="n">3rd / 2nd</td><td class="n">48th / 60th</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="tnote">Holding the class near 517 keeps the score close to where it is. Smaller classes trip the enrollment-down-10% warning sign by the 2028 score, and with half of costs fixed the score keeps rising as losses use up unrestricted net assets. On the audited measure that drawdown matters much more: at 375 a year the cash input falls from about 169 days in the FY2026 data to about 57 in the FY2029 data, and Lewis &amp; Clark comes close to the national median (0.91% with the sector shrinking) or passes it if other colleges hold steady (0.43%). Code: <a href="https://github.com/drasay-lc/closure-risk/blob/main/src/lc_scenarios.py">src/lc_scenarios.py</a>.</p>
+  </section>
+
   <section class="card" aria-labelledby="h-met">
     <h2 id="h-met">The 2023 figures behind the scores</h2>
     <p class="note">Fall 2023 enrollment and FY2023 finance from IPEDS, sorted by margin. Margin uses total revenue including investment return. Days cash is a proxy (unrestricted net assets over daily cash expenses) because IPEDS has no cash line.</p>
@@ -106,6 +129,7 @@ td.heat { font-family: var(--f-data); text-align: right; white-space: nowrap; }
 
   <p class="data-link"><a href="current_risk.csv" download>Download the current scores (CSV) →</a><span>One row per school: three-year and one-year closure score and percentile.</span></p>
   <p class="data-link" style="margin-top:6px"><a href="scenarios_2031.csv" download>Download the scenario results (CSV) →</a><span>2031 score under each of five enrollment scenarios.</span></p>
+  <p class="data-link" style="margin-top:6px"><a href="lc_scenarios.csv" download>Download Lewis &amp; Clark's entering-class scenarios (CSV) →</a><span>Score, percentile, peer rank and cash input in 2028 and 2031 for each entering-class path, cost case, cash measure and sector case.</span></p>
   <p class="data-link" style="margin-top:6px"><a href="distress_outlook.csv" download>Download the warning-sign odds (CSV) →</a><span>The other tables are in the same folder: risk_history, metrics_2023, model_check and later_closures_check.</span></p>
 
   <div class="notes">
@@ -126,7 +150,7 @@ td.heat { font-family: var(--f-data); text-align: right; white-space: nowrap; }
       <h3>Reading the scores with care</h3>
       <ul>
         <li>Scores are correlational. A low score means a college looks little like those that closed, not that it faces no financial pressure.</li>
-        <li>The latest data are FY2023 finance and fall 2023 enrollment. Lewis &amp; Clark's audited FY2024 to FY2026 results are not in the model.</li>
+        <li>The latest data are FY2023 finance and fall 2023 enrollment. Lewis &amp; Clark's audited FY2024 to FY2026 results are not in the model, apart from the liquidity figure used in the audited rows above.</li>
         <li>The later-closure check uses news reports of closures announced after the data end; sources are listed in the model repository.</li>
       </ul>
     </div>
