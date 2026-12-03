@@ -1,0 +1,32 @@
+field,field_name,cip_codes,lc_first_year,lc_last_year,lc_offers_now,lc_degrees_total
+bio,Biology,26.01,1984,2024,1,1295
+bmb,Biochemistry & molecular biology,"26.0202, 26.0204, 26.0210",1995,2024,1,388
+chem,Chemistry,40.05,1984,2024,1,258
+phys,Physics,40.08,1984,2024,1,282
+physoth,"Physical sciences, general/other","40.01, 40.99",1984,1996,0,80
+math,Mathematics,27.01,1984,2024,1,401
+cs,Computer science,"11.01, 11.07, 11.99",1986,2024,1,246
+csmath,Computer science & mathematics,30.08,2013,2024,1,112
+env,Environmental studies,"03.0102, 03.0103, 03.0104",1999,2024,1,449
+eas,East Asian studies,"05.0103, 05.0104",1995,2024,1,162
+eng,English,23.01,1984,2024,1,1402
+wlang,World languages (general),16.01,1984,2024,1,343
+french,French,"16.0901, 05.0124",1984,2024,1,176
+german,German,"16.0501, 05.0125",1984,2024,1,199
+spanish,Hispanic studies (Spanish),16.0905 (L&C also 05.0203 in 2012-2014),1984,2024,1,357
+classics,Classics,16.12,2013,2024,1,27
+libarts,Liberal arts & student-designed,"24.0101, 24.0199, 30.9999",1984,2018,0,156
+phil,Philosophy,38.01,1984,2024,1,293
+relig,Religious studies,38.02,1984,2024,1,265
+psych,Psychology,42 (all),1984,2024,1,2146
+econ,Economics,45.06,1984,2024,1,589
+hist,History,"45.08, 54.01",1984,2024,1,931
+ia,International affairs,45.09,1984,2024,1,1495
+polisci,Political science,45.10,1984,2024,1,600
+socanth,Sociology & anthropology,"45.02, 45.11, 45.13",1984,2024,1,1202
+comm,Communication / rhetoric & media,09.01,1984,2024,1,1005
+theatre,Theatre,50.05,1984,2024,1,290
+art,Art & art history,50.07,1984,2024,1,826
+music,Music,50.09,1984,2024,1,303
+bus,Business,06 and 52 (all),1984,2007,0,807
+educ,Education,13 (all),1984,2003,0,125

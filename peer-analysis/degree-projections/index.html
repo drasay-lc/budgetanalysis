@@ -1,0 +1,801 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Projected Bachelor's Degrees by Field at Lewis &amp; Clark, 2025 to 2035</title>
+<meta name="description" content="A scenario model of Lewis &amp; Clark's bachelor's degrees by field to 2034-35 from yield, admission offers, WICHE high school graduate projections and ten-year field trends at L&amp;C, 33 peers and liberal arts colleges.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../peer.css">
+<link rel="stylesheet" href="../dash-lite.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script>window.DASH = {"datasets": {"entering": "lc_entering_classes.csv", "degrees": "lc_degrees.csv", "wiche": "wiche_hs_graduates.csv", "byfield": "decade_byfield.csv"}, "params": {"ymode": "trend", "y2030": 12.5, "demog": false, "admit_adj": 0, "ratio_adj": 0, "method": "LC"}};</script>
+<script src="../dash-lite.js"></script>
+</head>
+<body>
+<div class="wrap">
+  <p class="crumb"><a href="../">← Peer analysis</a></p>
+  <div class="eyebrow" style="margin-bottom:6px">Lewis &amp; Clark · yield, WICHE and IPEDS Completions · projected to 2035</div>
+<style>
+.dg { font-family: var(--font-anthropic-sans); color: var(--color-fg); display: flex; flex-direction: column; gap: var(--cds-gap-lg); }
+.dg h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0 0 var(--cds-gap-sm); line-height: 1.2; }
+.dg h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-xs); }
+.dg h3 { font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); margin: var(--cds-gap-md) 0 var(--cds-gap-xs); }
+.dg p { margin: 0 0 var(--cds-gap-sm); line-height: 1.5; }
+.dg-dek, .dg-note { color: var(--color-fg-muted); }
+.dg-note { font-size: var(--cds-font-size-caption); }
+.dg-take { font-size: var(--cds-font-size-body); }
+.dg-take b, .dg-tile b { font-variant-numeric: tabular-nums; }
+.dg-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; }
+.dg-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: var(--cds-gap-md); }
+.dg-tile { display: flex; flex-direction: column; gap: var(--cds-gap-xs); }
+.dg-tile-label { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.dg-tile-num { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; min-height: 1.3em; }
+.dg-tile-sub { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); font-variant-numeric: tabular-nums; }
+.dg-controls { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm); align-items: center; margin: var(--cds-gap-sm) 0; }
+.dg-seg { display: inline-flex; border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); overflow: hidden; flex-wrap: wrap; }
+.dg-seg button { font: inherit; font-size: var(--cds-font-size-caption); background: transparent; color: var(--color-fg-muted); border: 0; padding: 6px 10px; cursor: pointer; }
+.dg-seg button[aria-pressed="true"] { background: var(--color-bg); color: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
+.dg-chip { font: inherit; font-size: var(--cds-font-size-caption); border: 1px solid var(--color-border-line); border-radius: 999px; padding: 4px 10px; background: transparent; color: var(--color-fg-muted); cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+.dg-chip[aria-pressed="true"] { color: var(--color-fg); background: var(--color-bg); }
+.dg-chip i { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+.dg-chip[aria-pressed="false"] i { opacity: .25; }
+.dg-chip.c0 i { background: var(--dg-c0); } .dg-chip.c1 i { background: var(--dg-c1); } .dg-chip.c2 i { background: var(--dg-c2); } .dg-chip.c3 i { background: var(--dg-c3); }
+.dg-chip.c4 i { background: var(--dg-c4); } .dg-chip.c5 i { background: var(--dg-c5); } .dg-chip.c6 i { background: var(--dg-c6); }
+.dg-chart { position: relative; min-height: 320px; width: 100%; }
+.dg-chart.tall { min-height: 560px; }
+.dg-chart svg { display: block; overflow: visible; }
+.dg-chart .axis text { fill: var(--cds-text-secondary); font-size: var(--cds-font-size-caption); font-family: var(--font-anthropic-sans); }
+.dg-chart .axis path, .dg-chart .axis line { stroke: var(--cds-chart-axis); }
+.dg-chart .grid line { stroke: var(--cds-chart-grid); }
+.dg-chart .grid path { stroke: none; }
+.dg-chart .ref { stroke: var(--cds-chart-reference); stroke-dasharray: 3 3; }
+.dg-chart .lab { fill: var(--cds-text-secondary); font-size: var(--cds-font-size-caption); }
+.dg-chart .flab { fill: var(--color-fg); font-size: var(--cds-font-size-caption); }
+.dg-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: 8px 10px; font-size: var(--cds-font-size-caption); line-height: 1.45; min-width: 150px; z-index: 5; }
+.dg-tip .r { display: flex; justify-content: space-between; gap: 12px; font-variant-numeric: tabular-nums; }
+.dg-tip .h { color: var(--cds-text-secondary); margin-bottom: 2px; }
+.dg-tablewrap { overflow-x: auto; }
+.dg table { border-collapse: collapse; width: 100%; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+.dg th, .dg td { text-align: right; padding: 6px 8px; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+.dg th:first-child, .dg td:first-child, .dg th.l, .dg td.l { text-align: left; }
+.dg th { color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); cursor: pointer; }
+.dg th[colspan] { text-align: center; cursor: default; }
+.dg tr.lc td { font-weight: var(--cds-font-weight-medium); background: var(--color-bg); }
+.dg-cites ol { margin: 0; padding-left: 1.4em; display: flex; flex-direction: column; gap: var(--cds-gap-sm); line-height: 1.5; }
+.dg-cites a, .dg-notes a { color: inherit; }
+.dg details summary { cursor: pointer; font-weight: var(--cds-font-weight-medium); }
+.dg details > summary + * { margin-top: var(--cds-gap-sm); }
+.dg-notes ul { margin: var(--cds-gap-sm) 0 0; padding-left: 1.2em; line-height: 1.5; display: flex; flex-direction: column; gap: 6px; }
+.dg-err { color: var(--color-bad); font-size: var(--cds-font-size-caption); }
+@media print { .dg-controls { display: none; } }
+</style>
+
+<style>
+.dg-ctl { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: var(--cds-gap-md) var(--cds-gap-lg); margin-top: var(--cds-gap-sm); }
+.dg-ctl label, .dg-ctl .lbl { display: block; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin-bottom: 4px; }
+.dg-ctl input[type=range] { width: 100%; }
+.dg-val { font-variant-numeric: tabular-nums; color: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
+.dg-check { display: flex; gap: 8px; align-items: center; font-size: var(--cds-font-size-caption); }
+.dg-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--cds-gap-lg); }
+.dg-chart.short { min-height: 240px; }
+.dg-scen { font-weight: var(--cds-font-weight-medium); }
+.dg { --dg-up: #0B8770; --dg-down: #C8760F; }
+.dg-ico { display: inline-block; vertical-align: middle; margin-left: 8px; overflow: visible; }
+.dg-fieldlist .dg-ico { margin: 0 8px 0 0; }
+.dg-eq { font-size: var(--cds-font-size-caption); line-height: 1.55; margin-top: var(--cds-gap-sm); }
+.dg-eq .f { font-family: var(--font-mono, ui-monospace, Menlo, Consolas, monospace); background: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: 6px 10px; margin: 4px 0 8px; display: block; white-space: normal; overflow-wrap: anywhere; color: var(--color-fg); }
+.dg-eq p { margin: 0 0 4px; }
+.dg-fieldlist { list-style: none; margin: var(--cds-gap-sm) 0 0; padding: 0; columns: 2 340px; column-gap: var(--cds-gap-lg); }
+.dg-fieldlist li { break-inside: avoid; font-size: var(--cds-font-size-caption); line-height: 1.5; margin: 0 0 10px; color: var(--color-fg-muted); }
+.dg-fieldlist a { color: var(--color-fg); font-weight: var(--cds-font-weight-medium); text-decoration: underline; text-underline-offset: 2px; cursor: pointer; }
+.dg-fieldlist li.sel a { text-decoration-thickness: 2px; }
+</style>
+<div class="dg" id="model">
+  <header id="top">
+    <h1>Projected bachelor's degrees by field at Lewis &amp; Clark, 2025 to 2035</h1>
+    <p class="made" role="doc-subtitle">Built with Claude Opus 5.5, November 2026. Source data, analysis and review by Dan Rasay; see the <a href="https://github.com/drasay-lc/budgetanalysis/commits/main">commit history</a>.</p>
+    <p class="dg-dek">A forward model of L&amp;C's bachelor's degrees by field. The size of each graduating class follows the entering class four years earlier, which follows admission offers and yield; the field mix follows the last ten years' trend in each field's share of degrees at L&amp;C, at the 33 peers or at liberal arts colleges. Change the scenario below; every figure on the page updates.</p>
+    <p class="dg-take" id="takeaway">Under the <span class="dg-scen" data-draw="scen-name"></span> scenario, L&amp;C would grant about <b class="dg-skeleton" data-draw="t-2030" data-source="proj" data-field="degrees" data-where="year=2030"></b> bachelor's degrees in 2029-30 and <b class="dg-skeleton" data-draw="t-2035" data-source="proj" data-field="degrees" data-where="year=2035"></b> in 2034-35, against <b class="dg-skeleton" data-draw="t-2024" data-source="proj" data-field="degrees" data-where="year=2024"></b> in 2023-24. The graduating classes through 2028-29 have already enrolled, so they are the same in every scenario: <b class="dg-skeleton" data-draw="t-2028" data-source="proj" data-field="degrees" data-where="year=2028"></b> degrees in 2027-28, from the fall 2024 class of 482.</p>
+  </header>
+
+  <section class="dg-card" id="scenario">
+    <h2 id="scenario-h">Scenario</h2>
+    <div class="dg-controls">
+      <div class="dg-seg" role="group" aria-label="Scenario" id="preset-ctl">
+        <button type="button" data-preset="trend" aria-pressed="false">10-year yield trend</button>
+        <button type="button" data-preset="better" aria-pressed="false">Better than expected yield</button>
+        <button type="button" data-preset="demog" aria-pressed="false">Expected under demographic change</button>
+      </div>
+    </div>
+    <p class="dg-note"><b>10-year yield trend:</b> yield keeps falling along its fall 2015 to fall 2025 trend line (<span data-draw="slope" data-source="trend" data-field="slope_pts" data-row="0"></span> points a year), reaching <span data-draw="trend2030" data-source="trend" data-field="yield_2030" data-row="0"></span> in fall 2030; admission offers stay at the fall 2025 level. <b>Better than expected:</b> yield climbs to 14.4% by fall 2030, the yield L&amp;C's admit rate predicts across the 34 schools in the budget analysis, while offers shrink with the West's high school graduates. <b>Expected under demographic change:</b> yield stays at fall 2025's 12.5% and offers shrink with the West's high school graduates (WICHE), the arithmetic of the earlier demographics review.</p>
+    <div class="dg-ctl">
+      <div>
+        <label for="y2030">Yield in fall 2030: <span class="dg-val" data-draw="yv"></span></label>
+        <input type="range" id="y2030" min="8" max="20" step="0.1" value="12.5" aria-label="Yield in fall 2030, percent">
+        <span class="dg-note">Moves in a straight line from fall 2025's 12.5%, then holds.</span>
+      </div>
+      <div>
+        <label for="admit">Admission offers, apart from demographics: <span class="dg-val" data-draw="av"></span></label>
+        <input type="range" id="admit" min="-25" max="25" step="1" value="0" aria-label="Change in admission offers, percent">
+        <label class="dg-check" style="margin-top:8px"><input type="checkbox" id="demog"> Shrink offers with the West's high school graduates</label>
+      </div>
+      <div>
+        <label for="ratio">Degrees per entering student four years earlier: <span class="dg-val" data-draw="rv"></span></label>
+        <input type="range" id="ratio" min="-10" max="10" step="0.5" value="0" aria-label="Adjustment to degrees per entering student, points">
+        <span class="dg-note">Default is the 2018-19 to 2023-24 average, <span data-draw="calib" data-source="calib" data-field="ratio_pct" data-row="0"></span>; it folds in graduation, transfers and five- and six-year finishers.</span>
+      </div>
+      <div>
+        <span class="lbl">Field mix follows the ten-year share trend at</span>
+        <div class="dg-seg" role="group" aria-label="Field trend" id="method-ctl">
+          <button type="button" data-method="LC" aria-pressed="true">Lewis &amp; Clark</button>
+          <button type="button" data-method="PEERS" aria-pressed="false">33 peers</button>
+          <button type="button" data-method="LAC" aria-pressed="false">Liberal arts colleges</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="dg-tiles" id="tiles" aria-label="Scenario results">
+    <div class="dg-card dg-tile" id="tile-class">
+      <span class="dg-tile-label">Entering class, fall 2030</span>
+      <span class="dg-tile-num dg-skeleton" data-draw="k-class" data-source="classes" data-field="enrolled" data-where="fall=2030"></span>
+      <span class="dg-tile-sub">Fall 2025: <span data-draw="k-class25" data-source="classes" data-field="enrolled" data-where="fall=2025"></span></span>
+    </div>
+    <div class="dg-card dg-tile" id="tile-yield">
+      <span class="dg-tile-label">Yield, fall 2030</span>
+      <span class="dg-tile-num dg-skeleton" data-draw="k-yield" data-source="classes" data-field="yield_pct" data-where="fall=2030"></span>
+      <span class="dg-tile-sub">Offers: <span data-draw="k-admits" data-source="classes" data-field="admits" data-where="fall=2030"></span></span>
+    </div>
+    <div class="dg-card dg-tile" id="tile-2030">
+      <span class="dg-tile-label">Bachelor's degrees, 2029-30</span>
+      <span class="dg-tile-num dg-skeleton" data-draw="k-2030" data-source="proj" data-field="degrees" data-where="year=2030"></span>
+      <span class="dg-tile-sub">2023-24 actual: <span data-draw="k-2024" data-source="proj" data-field="degrees" data-where="year=2024"></span></span>
+    </div>
+    <div class="dg-card dg-tile" id="tile-2035">
+      <span class="dg-tile-label">Bachelor's degrees, 2034-35</span>
+      <span class="dg-tile-num dg-skeleton" data-draw="k-2035" data-source="proj" data-field="degrees" data-where="year=2035"></span>
+      <span class="dg-tile-sub">From the fall 2031 class</span>
+    </div>
+  </section>
+
+  <section class="dg-card" id="total-card">
+    <h2 id="total-h">Total bachelor's degrees, actual and projected</h2>
+    <p class="dg-note">Actual degrees through 2023-24, then the current settings (bold) and the three scenarios (thin). Years are academic years by their ending year.</p>
+    <div class="dg-chart" data-draw="total" data-source="proj presets"></div>
+  </section>
+
+  <div class="dg-two">
+    <section class="dg-card" id="yield-card">
+      <h2 id="yield-h">Yield</h2>
+      <p class="dg-note">First-year students enrolled as a share of admission offers, fall 2015 to fall 2025, then the current settings. The thin line is the ten-year trend.</p>
+      <div class="dg-chart short" data-draw="yieldchart" data-source="classes trend"></div>
+      <p class="dg-eq" data-draw="yield-eq" data-source="trend"></p>
+    </section>
+    <section class="dg-card" id="class-card">
+      <h2 id="class-h">Entering class</h2>
+      <p class="dg-note">First-time, first-year students, fall 2015 to fall 2025, then the current settings through fall 2031 (the class that graduates in 2034-35).</p>
+      <div class="dg-chart short" data-draw="classchart" data-source="classes"></div>
+    </section>
+  </div>
+
+  <section class="dg-card" id="fields-card">
+    <h2 id="fields-h">Degrees by field, 2022-24 average and projected 2034-35</h2>
+    <p class="dg-note">Each field's average degrees a year in 2021-22 to 2023-24 (open circle) and projected in 2034-35 (filled), under the current settings, split in two so each chart has its own scale. Hover or tap a row for 2029-30 and the trend used.</p>
+    <h3 id="fields-top-h">L&amp;C's 13 largest fields</h3>
+    <div class="dg-chart" data-draw="fd-top" data-source="fieldtable"></div>
+    <h3 id="fields-rest-h">L&amp;C's 14 smaller fields</h3>
+    <div class="dg-chart" data-draw="fd-rest" data-source="fieldtable"></div>
+  </section>
+
+  <section class="dg-card" id="changes-card">
+    <h2 id="changes-h">What changes in each field</h2>
+    <p class="dg-note">Under the current settings and the <span data-draw="method-name"></span> trend, from the 2021-22 to 2023-24 average to the 2034-35 projection, in alphabetical order. The arrow shows whether the field gains or loses degrees. Select a field to see it year by year below.</p>
+    <ul class="dg-fieldlist" data-draw="field-list" data-source="fieldtable growth"></ul>
+  </section>
+
+  <section class="dg-card" id="field-card">
+    <h2 id="field-h">One field, actual and projected under each trend</h2>
+    <p class="dg-note">Actual degrees through 2023-24, then the projection for the current enrollment settings with the field's share following the ten-year trend at L&amp;C, at the peers and at liberal arts colleges.</p>
+    <div class="dg-controls">
+      <select class="dash-select" data-draw="field-pick" aria-label="Field" data-source="growth"></select>
+    </div>
+    <div class="dg-chart" data-draw="fieldchart" data-source="fieldyears byfield"></div>
+    <div class="dg-eq" data-draw="field-eq" data-source="growth fieldtable proj"></div>
+  </section>
+
+  <details class="dg-card dg-notes" id="table-card">
+    <summary id="table-h">Projected degrees by field, table</summary>
+    <p class="dg-note">Under the current settings. Select a column heading to sort. Arrows show the change in degrees from the 2022-24 average to 2034-35 (a bar means about level). Bars show the share trend used: right for up, left for down, a full bar being the 8% a year cap.</p>
+    <div class="dg-tablewrap">
+      <table data-source="fieldtable" data-row-key="field" id="field-table">
+        <thead><tr>
+          <th data-field="field" data-sort="field" class="l">Field</th>
+          <th data-field="base_deg" data-sort="base_deg">2022-24 avg</th>
+          <th data-field="deg_2030" data-sort="deg_2030">2029-30</th>
+          <th data-field="deg_2035" data-sort="deg_2035">2034-35</th>
+          <th data-field="share_base" data-sort="share_base">Share 2022-24</th>
+          <th data-field="share_2035" data-sort="share_2035">Share 2034-35</th>
+          <th data-field="g_used" data-sort="g_used">Trend used, % a year</th>
+        </tr></thead>
+        <tbody data-draw="field-rows"></tbody>
+      </table>
+    </div>
+  </details>
+
+  <details class="dg-card dg-notes" id="growth-card">
+    <summary id="growth-h">Ten-year share trends by field</summary>
+    <p class="dg-note">Average yearly change in each field's share of all bachelor's degrees, 2014-15 to 2023-24, from a log-linear fit (so +5% means the share grows about 5% of itself a year). Trends are capped at plus or minus 8% a year. A peer or liberal arts college trend is set to 0 where that group's own share is under 0.25%, because a tiny base gives an unstable rate; these are marked "small base". Each bar runs right for a rising share and left for a falling one; a full bar is the 8% cap.</p>
+    <div class="dg-tablewrap">
+      <table data-source="growth" data-row-key="field" id="growth-table">
+        <thead><tr>
+          <th data-field="field" class="l">Field</th>
+          <th data-field="lc_share" >L&amp;C share 2022-24</th>
+          <th data-field="g_LC">L&amp;C trend</th>
+          <th data-field="g_PEERS">Peer trend</th>
+          <th data-field="g_LAC">LAC trend</th>
+        </tr></thead>
+        <tbody data-draw="growth-rows"></tbody>
+      </table>
+    </div>
+  </details>
+
+  <details class="dg-card dg-notes" id="method">
+    <summary>How the model works</summary>
+    <ul>
+      <li><b>Entering class.</b> For fall 2026 to fall 2031, entering class = admission offers x yield. Offers start from fall 2025's 4,131. With the demographic option on they shrink in step with WICHE's projected high school graduates in the West (interpolated between WICHE's 2025, 2030, 2035 and 2041 figures), as in the earlier demographics review; the offers slider adds a further change. Yield moves in a straight line from fall 2025's 12.5% to the fall 2030 setting and holds after that.</li>
+      <li><b>Degrees.</b> Bachelor's degrees in year Y = entering class of fall Y-4 x degrees per entering student. That ratio, 2018-19 to 2023-24, averages the figure shown; it is not a graduation rate, because it also counts transfer students and students who finish in five or six years. Degrees for 2024-25 to 2028-29 come from the classes that entered in fall 2021 to fall 2025 and are already enrolled, so only 2029-30 onward depends on the scenario.</li>
+      <li><b>Field mix.</b> Each field starts at its share of L&amp;C's degrees in 2021-22 to 2023-24 and grows or shrinks at its ten-year trend at the group you choose (see the trend table), counted from 2022-23. Shares are then rescaled to add up to 100% of L&amp;C's degrees, since L&amp;C grants degrees only in these 27 fields. Choosing the peers or liberal arts colleges applies their trend in each field to L&amp;C's own starting mix.</li>
+      <li><b>What it leaves out.</b> Retention, transfer and time-to-degree are held at their recent average. Applications, admit rate and discounting are folded into offers and yield. New or closed programs, recoding of programs and second majors are not modeled. The model projects arithmetic from stated assumptions; it is not a forecast.</li>
+    </ul>
+  </details>
+
+  <details class="dg-card dg-notes" id="inputs">
+    <summary>Inputs and citations</summary>
+    <ol style="margin: var(--cds-gap-sm) 0 0; padding-left: 1.4em; display: flex; flex-direction: column; gap: 6px; line-height: 1.5;">
+      <li>Lewis &amp; Clark entering classes, fall 2015 to fall 2025: applicants, admission offers, enrolled and yield, from IPEDS Admissions and L&amp;C Common Data Sets (item C1), as compiled on the budget analysis site. <a href="https://drasay-lc.github.io/budgetanalysis/yield-recommendations/lc_entering_classes.csv" rel="noopener">lc_entering_classes.csv</a></li>
+      <li>Lewis &amp; Clark bachelor's degrees and degrees by field, 2014-15 to 2023-24: IPEDS Completions, first majors, via the Urban Institute Education Data Portal and the IPEDS data files (see the companion dashboards for detail). <a href="https://nces.ed.gov/ipeds/survey-components/7" rel="noopener">nces.ed.gov/ipeds</a></li>
+      <li>Peer and liberal arts college field shares: same sources; the 33 peers from the budget analysis site and the 224 colleges in the 2021 Carnegie Baccalaureate Arts &amp; Sciences class.</li>
+      <li>WICHE, Knocking at the College Door, 11th edition (December 2024), projected high school graduates, West region, tables 4, 5 and 9, as summarized in the project's college-age demographics review. <a href="https://www.wiche.edu/wp-content/uploads/2024/12/2024-Knocking-at-the-College-Door-final.pdf" rel="noopener">wiche.edu</a></li>
+      <li>The 14.4% better-than-expected yield is the yield L&amp;C's admit rate predicts from the fall 2023 pattern across 34 schools, from the budget analysis site's recommendations page. <a href="https://drasay-lc.github.io/budgetanalysis/yield-recommendations/" rel="noopener">yield-recommendations</a></li>
+    </ol>
+  </details>
+</div>
+
+<script>
+window.DM = {
+  presets: {
+    trend: { ymode: 'trend', demog: false, admit_adj: 0, ratio_adj: 0 },
+    better: { ymode: 'set', y2030: 14.4, demog: true, admit_adj: 0, ratio_adj: 0 },
+    demog: { ymode: 'hold', demog: true, admit_adj: 0, ratio_adj: 0 },
+  },
+  names: { trend: '10-year yield trend', better: 'better than expected yield', demog: 'expected under demographic change', custom: 'custom' },
+  field: 'Psychology', sort: { key: 'deg_2035', dir: -1 },
+  colors: () => ({ cur: dash.colors[0], trend: dash.colors[1], better: dash.colors[2], demog: dash.colors[3], LC: dash.colors[0], PEERS: dash.colors[3], LAC: dash.colors[2] }),
+};
+// Shared model arithmetic, used by the calcs below (each calc shows its own steps).
+window.DM.core = {
+  westIndex(wiche, fall) {
+    const w = {}; for (const r of wiche) if (r.place === 'West region') w[+r.hs_class] = +r.graduates;
+    const pts = Object.keys(w).map(Number).sort((a, b) => a - b);
+    if (fall <= 2025) return 1;
+    for (let i = 0; i < pts.length - 1; i++) { const a = pts[i], b = pts[i + 1]; if (fall >= a && fall <= b) return (w[a] + (w[b] - w[a]) * (fall - a) / (b - a)) / w[2025]; }
+    return w[pts[pts.length - 1]] / w[2025];
+  },
+  classes(entering, wiche, trend2030, p) {
+    const e = {}; for (const r of entering) e[+r.fall_term] = r;
+    const y25 = +e[2025].yield_pct, a25 = +e[2025].admits;
+    const target = p.ymode === 'trend' ? trend2030 : (p.ymode === 'hold' ? y25 : +p.y2030);
+    const out = [];
+    for (let f = 2015; f <= 2031; f++) {
+      if (f <= 2025) { out.push({ fall: f, admits: +e[f].admits, yield_pct: +e[f].yield_pct, enrolled: +e[f].enrolled, projected: 0 }); continue; }
+      const yv = y25 + (target - y25) * Math.min(f - 2025, 5) / 5;
+      const admits = a25 * (p.demog ? DM.core.westIndex(wiche, f) : 1) * (1 + (+p.admit_adj || 0) / 100);
+      out.push({ fall: f, admits: Math.round(admits), yield_pct: Math.round(yv * 10) / 10, enrolled: Math.round(admits * yv / 100), projected: 1, exact: admits * yv / 100 });
+    }
+    return out;
+  },
+  degrees(classes, degrees, ratio, p) {
+    const c = {}; for (const r of classes) c[r.fall] = r.exact ?? r.enrolled;
+    const out = degrees.filter((r) => +r.year >= 2015).map((r) => ({ year: +r.year, degrees: +r.lc_bachelors, projected: 0 }));
+    const rr = ratio + (+p.ratio_adj || 0) / 100;
+    for (let y = 2025; y <= 2035; y++) out.push({ year: y, degrees: Math.round(c[y - 4] * rr), projected: 1, exact: c[y - 4] * rr });
+    return out;
+  },
+};
+window.DM.params = () => {
+  const p = dash.params() || {};
+  return { ymode: p.ymode ?? 'trend', y2030: p.y2030 ?? 12.5, demog: p.demog ?? false, admit_adj: p.admit_adj ?? 0, ratio_adj: p.ratio_adj ?? 0, method: p.method ?? 'LC' };
+};
+
+dash.calc('trend', {
+  title: 'Ten-year yield trend',
+  description: 'Straight-line fit of L&C\'s yield, fall 2015 to fall 2025: change a year in percentage points and the fitted yield for fall 2030.',
+  inputs: ['entering'],
+  fn: (entering) => {
+    const pts = entering.filter((r) => +r.fall_term >= 2015 && +r.fall_term <= 2025).map((r) => [+r.fall_term, +r.yield_pct]);
+    const mx = d3.mean(pts, (d) => d[0]), my = d3.mean(pts, (d) => d[1]);
+    const slope = d3.sum(pts, (d) => (d[0] - mx) * (d[1] - my)) / d3.sum(pts, (d) => (d[0] - mx) ** 2);
+    return [{ slope_pts: Math.round(slope * 100) / 100, yield_2030: Math.round((my + slope * (2030 - mx)) * 10) / 10, intercept_at_mean: my, mean_fall: mx, slope_exact: slope }];
+  }
+});
+
+dash.calc('calib', {
+  title: 'Degrees per entering student',
+  description: 'L&C bachelor\'s degrees in 2018-19 to 2023-24 divided by the first-year classes that entered four years earlier (fall 2015 to fall 2020).',
+  inputs: ['degrees', 'entering'],
+  fn: (degrees, entering) => {
+    const d = {}; for (const r of degrees) d[+r.year] = +r.lc_bachelors;
+    const e = {}; for (const r of entering) e[+r.fall_term] = +r.enrolled;
+    let n = 0, m = 0; for (let y = 2019; y <= 2024; y++) { n += d[y]; m += e[y - 4]; }
+    return [{ ratio: n / m, ratio_pct: Math.round(n / m * 1000) / 10 }];
+  }
+});
+
+dash.calc('classes', {
+  title: 'Entering classes, actual and projected',
+  description: 'Admission offers, yield and first-year students enrolled: actual for fall 2015 to fall 2025, then projected to fall 2031 from the scenario settings (yield path to fall 2030, offers from fall 2025 changed with West high school graduates and the offers setting).',
+  inputs: ['entering', 'wiche', 'trend'],
+  fn: (entering, wiche, trend) => DM.core.classes(entering, wiche, trend[0].yield_2030, DM.params())
+});
+
+dash.calc('proj', {
+  title: 'Bachelor\'s degrees, actual and projected',
+  description: 'L&C bachelor\'s degrees: actual for 2014-15 to 2023-24, then the entering class four years earlier times degrees per entering student (plus the scenario adjustment), 2024-25 to 2034-35.',
+  inputs: ['classes', 'degrees', 'calib'],
+  fn: (classes, degrees, calib) => DM.core.degrees(classes, degrees, calib[0].ratio, DM.params())
+});
+
+dash.calc('presets', {
+  title: 'Projected degrees under each scenario',
+  description: 'Bachelor\'s degrees projected for 2024-25 to 2034-35 under the three scenarios, for comparison with the current settings.',
+  inputs: ['entering', 'wiche', 'trend', 'degrees', 'calib'],
+  fn: (entering, wiche, trend, degrees, calib) => {
+    const out = [];
+    for (const [k, p] of Object.entries(DM.presets)) {
+      const c = DM.core.classes(entering, wiche, trend[0].yield_2030, p);
+      for (const r of DM.core.degrees(c, degrees, calib[0].ratio, p)) if (r.projected) out.push({ preset: k, year: r.year, degrees: r.degrees });
+    }
+    return out;
+  }
+});
+
+dash.calc('growth', {
+  title: 'Ten-year share trend by field',
+  description: 'For each L&C field, the yearly rate of change in its share of all bachelor\'s degrees, 2014-15 to 2023-24 (log-linear fit, 0.5 degree added to each year), at L&C, the 33 peers and liberal arts colleges; capped at plus or minus 8% a year, and 0 for a peer or LAC trend where that group\'s share is under 0.25%. Also L&C\'s share in 2021-22 to 2023-24, each group\'s fitted share for 2022-23 and its slope before the cap.',
+  inputs: ['byfield'],
+  fn: (byfield) => {
+    const n = {}, T = {}, fields = new Set();
+    for (const r of byfield) { n[r.segment + '|' + r.field + '|' + r.year] = +r.degrees; T[r.segment + '|' + r.year] = +r.segment_total; fields.add(r.field); }
+    const years = d3.range(2015, 2025);
+    const fit = (seg, f) => {
+      const pts = years.map((y) => [y, Math.log(((n[seg + '|' + f + '|' + y] || 0) + 0.5) / T[seg + '|' + y])]);
+      const mx = d3.mean(pts, (d) => d[0]), my = d3.mean(pts, (d) => d[1]);
+      let s = d3.sum(pts, (d) => (d[0] - mx) * (d[1] - my)) / d3.sum(pts, (d) => (d[0] - mx) ** 2);
+      const raw = s, fit23 = Math.exp(my + s * (2023 - mx));
+      const base = [2022, 2023, 2024].reduce((a, y) => a + (n[seg + '|' + f + '|' + y] || 0), 0) / [2022, 2023, 2024].reduce((a, y) => a + T[seg + '|' + y], 0);
+      let flag = '';
+      if (seg !== 'LC' && base < 0.0025) { s = 0; flag = 'small base'; }
+      if (s > 0.08) { s = 0.08; flag = 'capped'; } else if (s < -0.08) { s = -0.08; flag = 'capped'; }
+      return { g: Math.round(s * 1000) / 10, flag, base, raw: Math.round(raw * 1000) / 10, fit23: Math.round(fit23 * 10000) / 100 };
+    };
+    return [...fields].map((f) => {
+      const L = fit('LC', f), P = fit('PEERS', f), A = fit('LAC', f);
+      return { field: f, lc_share: Math.round(L.base * 10000) / 100, g_LC: L.g, g_PEERS: P.g, g_LAC: A.g, flag_LC: L.flag, flag_PEERS: P.flag, flag_LAC: A.flag,
+        raw_LC: L.raw, raw_PEERS: P.raw, raw_LAC: A.raw, fit23_LC: L.fit23, fit23_PEERS: P.fit23, fit23_LAC: A.fit23 };
+    });
+  }
+});
+
+dash.calc('fieldyears', {
+  title: 'Projected degrees by field and year',
+  description: 'Projected L&C degrees in each field for 2024-25 to 2034-35 under the current enrollment settings, with each field\'s 2021-22 to 2023-24 share grown at the ten-year trend at L&C, the peers or liberal arts colleges from 2022-23 and rescaled to 100%.',
+  inputs: ['proj', 'growth'],
+  fn: (proj, growth) => {
+    const out = [];
+    for (const m of ['LC', 'PEERS', 'LAC']) {
+      for (const r of proj.filter((q) => q.projected)) {
+        const raw = growth.map((g) => [g.field, g.lc_share * Math.exp(g['g_' + m] / 100 * (r.year - 2023))]);
+        const s = d3.sum(raw, (d) => d[1]);
+        for (const [f, v] of raw) out.push({ method: m, field: f, year: r.year, share: Math.round(v / s * 10000) / 100, degrees: Math.round(r.exact * v / s * 10) / 10 });
+      }
+    }
+    return out;
+  }
+});
+
+dash.calc('fieldtable', {
+  title: 'Projected degrees by field, current settings',
+  description: 'For each field under the chosen trend: L&C\'s average degrees a year in 2021-22 to 2023-24, projected degrees in 2029-30 and 2034-35, shares, and the trend used.',
+  inputs: ['fieldyears', 'growth', 'byfield'],
+  fn: (fieldyears, growth, byfield) => {
+    const m = DM.params().method;
+    const base = {}; for (const r of byfield) if (r.segment === 'LC' && +r.year >= 2022) base[r.field] = (base[r.field] || 0) + (+r.degrees) / 3;
+    return growth.map((g) => {
+      const at = (y) => fieldyears.find((r) => r.method === m && r.field === g.field && r.year === y) || {};
+      return { field: g.field, base_deg: Math.round(base[g.field] * 10) / 10, deg_2030: at(2030).degrees, deg_2035: at(2035).degrees, share_base: g.lc_share, share_2035: at(2035).share, g_used: g['g_' + m], flag: g['flag_' + m] };
+    });
+  }
+});
+</script>
+
+<script>
+// Text, tiles and controls
+(function () {
+  const fmtN = (v) => (v == null || !isFinite(v)) ? 'n/a' : d3.format(',.0f')(v);
+  const fmtP = (v, d) => (v == null || !isFinite(v)) ? 'n/a' : d3.format('.' + (d ?? 1) + 'f')(v) + '%';
+  window.DM.fmtN = fmtN; window.DM.fmtP = fmtP;
+  const cell = (src, key, val, field, fmt) => (el) => {
+    const k = dash.data(src);
+    if (k.status === 'loading') return;
+    el.classList.remove('dg-skeleton');
+    if (k.status !== 'ok') { el.textContent = 'n/a'; return; }
+    const row = (k.data || []).find((r) => r[key] === val);
+    el.textContent = row ? fmt(row[field]) : 'n/a';
+  };
+  for (const y of [2024, 2028, 2030, 2035]) dash.draw('t-' + y, cell('proj', 'year', y, 'degrees', fmtN));
+  dash.draw('k-2030', cell('proj', 'year', 2030, 'degrees', fmtN));
+  dash.draw('k-2035', cell('proj', 'year', 2035, 'degrees', fmtN));
+  dash.draw('k-2024', cell('proj', 'year', 2024, 'degrees', fmtN));
+  dash.draw('k-class', cell('classes', 'fall', 2030, 'enrolled', fmtN));
+  dash.draw('k-class25', cell('classes', 'fall', 2025, 'enrolled', fmtN));
+  dash.draw('k-yield', cell('classes', 'fall', 2030, 'yield_pct', (v) => fmtP(v)));
+  dash.draw('k-admits', cell('classes', 'fall', 2030, 'admits', fmtN));
+  const first = (src, field, fmt) => (el) => { const k = dash.data(src); if (k.status !== 'ok' || !k.data || !k.data[0]) { el.textContent = k.status === 'loading' ? '' : 'n/a'; return; } el.textContent = fmt(k.data[0][field]); };
+  dash.draw('slope', first('trend', 'slope_pts', (v) => d3.format('.2f')(v).replace('−', '-')));
+  dash.draw('trend2030', first('trend', 'yield_2030', (v) => fmtP(v)));
+  dash.draw('calib', first('calib', 'ratio_pct', (v) => fmtP(v)));
+
+  const which = () => {
+    const p = DM.params();
+    for (const [k, q] of Object.entries(DM.presets)) {
+      if (q.ymode === p.ymode && (q.ymode !== 'set' || +q.y2030 === +p.y2030) && q.demog === !!p.demog && +p.admit_adj === 0 && +p.ratio_adj === 0) return k;
+    }
+    return 'custom';
+  };
+  window.DM.which = which;
+  dash.draw('scen-name', (el) => { el.textContent = DM.names[which()]; });
+  const y2030val = () => {
+    const p = DM.params(), t = dash.data('trend');
+    if (p.ymode === 'trend') return t.status === 'ok' && t.data[0] ? t.data[0].yield_2030 : null;
+    if (p.ymode === 'hold') return 12.5;
+    return +p.y2030;
+  };
+  dash.draw('yv', (el) => { const v = y2030val(); el.textContent = v == null ? '' : fmtP(v); });
+  dash.draw('av', (el) => { const v = +DM.params().admit_adj; el.textContent = (v > 0 ? '+' : '') + v + '%'; });
+  dash.draw('rv', (el) => { const c = dash.data('calib'); if (c.status !== 'ok') { el.textContent = ''; return; } el.textContent = fmtP(c.data[0].ratio_pct + (+DM.params().ratio_adj)); });
+
+  const sync = () => {
+    const p = DM.params(), w = which();
+    document.querySelectorAll('#preset-ctl button').forEach((b) => b.setAttribute('aria-pressed', String(b.getAttribute('data-preset') === w)));
+    document.querySelectorAll('#method-ctl button').forEach((b) => b.setAttribute('aria-pressed', String(b.getAttribute('data-method') === p.method)));
+    const yv = y2030val();
+    document.querySelectorAll('#y2030').forEach((el) => { if (document.activeElement !== el && yv != null) el.value = yv; });
+    document.querySelectorAll('#admit').forEach((el) => { if (document.activeElement !== el) el.value = p.admit_adj; });
+    document.querySelectorAll('#ratio').forEach((el) => { if (document.activeElement !== el) el.value = p.ratio_adj; });
+    document.querySelectorAll('#demog').forEach((el) => { el.checked = !!p.demog; });
+  };
+  dash.onData(sync);
+  document.querySelectorAll('#preset-ctl button').forEach((b) => b.addEventListener('click', () => {
+    const q = DM.presets[b.getAttribute('data-preset')];
+    dash.setParams({ ymode: q.ymode, y2030: q.y2030 ?? 12.5, demog: q.demog, admit_adj: 0, ratio_adj: 0 });
+  }));
+  document.querySelectorAll('#y2030').forEach((el) => el.addEventListener('input', () => dash.setParams({ ymode: 'set', y2030: Math.round(Number(el.value) * 10) / 10 })));
+  document.querySelectorAll('#admit').forEach((el) => el.addEventListener('input', () => dash.setParams({ admit_adj: Number(el.value) })));
+  document.querySelectorAll('#ratio').forEach((el) => el.addEventListener('input', () => dash.setParams({ ratio_adj: Number(el.value) })));
+  document.querySelectorAll('#demog').forEach((el) => el.addEventListener('change', () => dash.setParams({ demog: !!el.checked })));
+  document.querySelectorAll('#method-ctl button').forEach((b) => b.addEventListener('click', () => dash.setParams({ method: b.getAttribute('data-method') })));
+  document.querySelectorAll('#field-table th[data-sort]').forEach((th) => th.addEventListener('click', () => {
+    const k = th.getAttribute('data-sort');
+    DM.sort = { key: k, dir: DM.sort.key === k ? -DM.sort.dir : (k === 'field' ? 1 : -1) };
+    dash.draw('field-rows');
+  }));
+})();
+</script>
+
+<script>
+// Line chart with optional dashed and thin series
+window.DM.lineChart = function (el, series, o) {
+  el.replaceChildren();
+  const W = Math.max(280, el.clientWidth), H = o.height || 320;
+  const all = series.flatMap((s) => s.values.filter((v) => v.y != null && isFinite(v.y)));
+  if (!all.length) { const p = document.createElement('p'); p.className = 'dg-note'; p.textContent = 'No data for this selection.'; el.append(p); return; }
+  const x = d3.scaleLinear().domain(d3.extent(all, (d) => d.x));
+  let lo = d3.min(all, (d) => d.y), hi = d3.max(all, (d) => d.y);
+  if (o.zero) lo = Math.min(0, lo);
+  const y = d3.scaleLinear().domain([lo, hi]).nice(5);
+  const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', o.aria);
+  const probe = svg.append('g').attr('class', 'axis');
+  let maxW = 0; y.ticks(5).map(o.yFmt).forEach((t) => { const n = probe.append('text').text(t); maxW = Math.max(maxW, n.node().getComputedTextLength()); });
+  probe.remove();
+  const m = { t: 10, r: 14, b: 26, l: Math.ceil(maxW) + 12 };
+  x.range([m.l, W - m.r]); y.range([H - m.b, m.t]);
+  const nx = W < 480 ? 5 : 10;
+  svg.append('g').attr('class', 'grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(W - m.l - m.r)).tickFormat(''));
+  svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(nx).tickFormat(d3.format('d')));
+  svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat(o.yFmt)).call((g) => g.select('.domain').remove());
+  if (o.split != null) svg.append('line').attr('class', 'ref').attr('x1', x(o.split)).attr('x2', x(o.split)).attr('y1', m.t).attr('y2', H - m.b);
+  const line = d3.line().defined((d) => d.y != null && isFinite(d.y)).x((d) => x(d.x)).y((d) => y(d.y));
+  for (const s of series) {
+    svg.append('path').attr('fill', 'none').style('stroke', s.color).attr('stroke-width', s.width || 2).attr('stroke-dasharray', s.dash || null).attr('d', line(s.values));
+  }
+  const tip = document.createElement('div'); tip.className = 'dg-tip'; tip.hidden = true; el.append(tip);
+  const vline = svg.append('line').style('stroke', 'var(--cds-chart-reference)').attr('y1', m.t).attr('y2', H - m.b).attr('visibility', 'hidden');
+  const dots = svg.append('g');
+  const years = Array.from(new Set(all.map((d) => d.x))).sort((a, b) => a - b);
+  const move = (ev) => {
+    const [px] = d3.pointer(ev, svg.node());
+    const yr = years.reduce((a, b) => Math.abs(x(b) - px) < Math.abs(x(a) - px) ? b : a, years[0]);
+    vline.attr('x1', x(yr)).attr('x2', x(yr)).attr('visibility', 'visible');
+    dots.selectAll('*').remove(); tip.replaceChildren();
+    const h = document.createElement('div'); h.className = 'h'; h.textContent = o.tipHead ? o.tipHead(yr) : String(yr); tip.append(h);
+    for (const s of series) {
+      if (s.noTip) continue;
+      const v = s.values.find((d) => d.x === yr);
+      if (!v || v.y == null || !isFinite(v.y)) continue;
+      dots.append('circle').attr('cx', x(yr)).attr('cy', y(v.y)).attr('r', 3.5).style('fill', s.color);
+      const r = document.createElement('div'); r.className = 'r';
+      const a = document.createElement('span'); a.textContent = s.label; a.style.color = s.color;
+      const b = document.createElement('span'); b.textContent = o.tipFmt(v, s);
+      r.append(a, b); tip.append(r);
+    }
+    tip.hidden = false;
+    const tw = tip.offsetWidth; let left = x(yr) + 12; if (left + tw > W) left = x(yr) - tw - 12;
+    tip.style.left = Math.max(0, left) + 'px'; tip.style.top = (m.t + 4) + 'px';
+  };
+  svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', W - m.l - m.r).attr('height', H - m.t - m.b).attr('fill', 'transparent')
+    .on('mousemove touchmove', move).on('mouseleave', () => { tip.hidden = true; vline.attr('visibility', 'hidden'); dots.selectAll('*').remove(); });
+};
+window.DM.wait = function (el, ...srcs) {
+  for (const s of srcs) {
+    const d = dash.data(s);
+    if (d.status === 'error') { el.replaceChildren(); const p = document.createElement('p'); p.className = 'dg-err'; p.textContent = 'This chart could not load its data.'; el.append(p); return true; }
+    if (d.status !== 'ok') { el.replaceChildren(); return true; }
+  }
+  return false;
+};
+window.DM.legend = function (el, items) {
+  const box = document.createElement('div'); box.className = 'dg-controls'; box.setAttribute('aria-hidden', 'true');
+  for (const [label, color, dash_] of items) {
+    const s = document.createElement('span'); s.className = 'dg-chip'; s.style.cursor = 'default';
+    const i = document.createElement('i'); i.style.background = color; if (dash_) i.style.opacity = '0.6';
+    s.append(i, document.createTextNode(label)); box.append(s);
+  }
+  el.prepend(box);
+};
+
+dash.draw('total', (el) => {
+  if (DM.wait(el, 'proj', 'presets')) return;
+  const C = DM.colors();
+  const proj = dash.data('proj').data, pre = dash.data('presets').data;
+  const actual = proj.filter((r) => !r.projected).map((r) => ({ x: r.year, y: r.degrees }));
+  const last = actual[actual.length - 1];
+  const cur = [last].concat(proj.filter((r) => r.projected).map((r) => ({ x: r.year, y: r.degrees })));
+  const series = [{ key: 'actual', label: 'Actual', color: C.cur, values: actual, width: 2.5 }];
+  for (const k of ['trend', 'better', 'demog']) series.push({ key: k, label: DM.names[k].replace(/^./, (c) => c.toUpperCase()), color: C[k], width: 1.25, dash: '4 3', values: [last].concat(pre.filter((r) => r.preset === k).map((r) => ({ x: r.year, y: r.degrees }))) });
+  series.push({ key: 'cur', label: 'Current settings', color: C.cur, width: 3, dash: '7 3', values: cur });
+  DM.lineChart(el, series, { zero: false, split: 2024.5, yFmt: d3.format(','), aria: 'Lewis & Clark bachelor\'s degrees, actual 2015 to 2024 and projected 2025 to 2035',
+    tipHead: (yr) => (yr - 1) + '-' + String(yr).slice(2) + (yr > 2024 ? ' (projected)' : ''), tipFmt: (v) => d3.format(',.0f')(v.y) });
+  DM.legend(el, [['Actual', C.cur], ['Current settings', C.cur, 1], ['10-year yield trend', C.trend, 1], ['Better than expected', C.better, 1], ['Demographic change', C.demog, 1]]);
+});
+
+dash.draw('yieldchart', (el) => {
+  if (DM.wait(el, 'classes', 'trend')) return;
+  const C = DM.colors(), cl = dash.data('classes').data, t = dash.data('trend').data[0];
+  const act = cl.filter((r) => !r.projected).map((r) => ({ x: r.fall, y: r.yield_pct }));
+  const proj = [act[act.length - 1]].concat(cl.filter((r) => r.projected).map((r) => ({ x: r.fall, y: r.yield_pct })));
+  const tl = d3.range(2015, 2032).map((f) => ({ x: f, y: Math.round((t.intercept_at_mean + t.slope_exact * (f - t.mean_fall)) * 100) / 100 }));
+  DM.lineChart(el, [
+    { key: 'trend', label: 'Ten-year trend', color: C.trend, width: 1.25, dash: '3 3', values: tl },
+    { key: 'a', label: 'Actual', color: C.cur, width: 2.5, values: act },
+    { key: 'p', label: 'Scenario', color: C.cur, width: 2.5, dash: '7 3', values: proj.slice(1).length ? proj : [] },
+  ], { zero: false, height: 240, split: 2025.5, yFmt: (v) => v + '%', aria: 'Lewis & Clark yield, actual fall 2015 to 2025 and scenario to fall 2031', tipHead: (yr) => 'Fall ' + yr, tipFmt: (v) => d3.format('.1f')(v.y) + '%' });
+});
+
+dash.draw('classchart', (el) => {
+  if (DM.wait(el, 'classes')) return;
+  const C = DM.colors(), cl = dash.data('classes').data;
+  const act = cl.filter((r) => !r.projected).map((r) => ({ x: r.fall, y: r.enrolled }));
+  const proj = [act[act.length - 1]].concat(cl.filter((r) => r.projected).map((r) => ({ x: r.fall, y: r.enrolled })));
+  DM.lineChart(el, [
+    { key: 'a', label: 'Actual', color: C.cur, width: 2.5, values: act },
+    { key: 'p', label: 'Scenario', color: C.cur, width: 2.5, dash: '7 3', values: proj },
+  ], { zero: true, height: 240, split: 2025.5, yFmt: d3.format(','), aria: 'Lewis & Clark entering class, actual fall 2015 to 2025 and scenario to fall 2031', tipHead: (yr) => 'Fall ' + yr, tipFmt: (v) => d3.format(',.0f')(v.y) });
+});
+
+window.DM.dumbbell = function (el, part) {
+  if (DM.wait(el, 'fieldtable')) return;
+  el.replaceChildren();
+  const C = DM.colors();
+  const rows = dash.data('fieldtable').data.slice().sort((a, b) => b.share_base - a.share_base).filter((r, i) => (part === 'top' ? i < 13 : i >= 13));
+  const W = Math.max(280, el.clientWidth), rowH = 22, m = { t: 8, r: 16, b: 26 };
+  const H = m.t + m.b + rows.length * rowH;
+  const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', 'L&C degrees by field, 2022-24 average and projected 2034-35');
+  const probe = svg.append('g'); let lw = 0;
+  rows.forEach((r) => { const t = probe.append('text').attr('class', 'flab').text(r.field); lw = Math.max(lw, t.node().getComputedTextLength()); });
+  probe.remove();
+  m.l = Math.min(Math.ceil(lw) + 10, W * 0.45);
+  const hi = d3.max(rows, (r) => Math.max(r.base_deg || 0, r.deg_2035 || 0, r.deg_2030 || 0)) || 1;
+  const x = d3.scaleLinear().domain([0, hi]).nice().range([m.l, W - m.r]);
+  const y = (i) => m.t + i * rowH + rowH / 2;
+  const nt = W < 480 ? 4 : 7;
+  svg.append('g').attr('class', 'grid').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(nt).tickSize(-(H - m.t - m.b)).tickFormat(''));
+  svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(nt).tickFormat(d3.format(',')));
+  const tip = document.createElement('div'); tip.className = 'dg-tip'; tip.hidden = true; el.append(tip);
+  rows.forEach((r, i) => {
+    const g = svg.append('g');
+    g.append('text').attr('class', 'flab').attr('x', m.l - 8).attr('y', y(i)).attr('dy', '0.32em').attr('text-anchor', 'end').text(r.field);
+    g.append('line').attr('x1', x(r.base_deg)).attr('x2', x(r.deg_2035)).attr('y1', y(i)).attr('y2', y(i)).style('stroke', C.cur).attr('stroke-width', 2).style('opacity', 0.45);
+    g.append('circle').attr('cx', x(r.base_deg)).attr('cy', y(i)).attr('r', 4.5).style('fill', 'var(--color-panel)').style('stroke', C.cur).attr('stroke-width', 1.5);
+    g.append('circle').attr('cx', x(r.deg_2035)).attr('cy', y(i)).attr('r', 5).style('fill', C.cur);
+    g.append('rect').attr('x', 0).attr('y', y(i) - rowH / 2).attr('width', W).attr('height', rowH).attr('fill', 'transparent')
+      .on('mousemove touchstart', (ev) => {
+        tip.replaceChildren();
+        const h = document.createElement('div'); h.className = 'h'; h.textContent = r.field; tip.append(h);
+        [['2022-24 average', DM.fmtN(r.base_deg)], ['2029-30', d3.format(',.0f')(r.deg_2030)], ['2034-35', d3.format(',.0f')(r.deg_2035)], ['Share 2022-24', DM.fmtP(r.share_base, 2)], ['Share 2034-35', DM.fmtP(r.share_2035, 2)], ['Trend used', (r.g_used > 0 ? '+' : '') + String(r.g_used).replace('−', '-') + '% a year' + (r.flag ? ' (' + r.flag + ')' : '')]].forEach(([a, b]) => {
+          const row = document.createElement('div'); row.className = 'r'; const s1 = document.createElement('span'); s1.textContent = a; const s2 = document.createElement('span'); s2.textContent = b; row.append(s1, s2); tip.append(row);
+        });
+        tip.hidden = false;
+        const [px] = d3.pointer(ev, svg.node()); const tw = tip.offsetWidth; let left = px + 12; if (left + tw > W) left = px - tw - 12;
+        tip.style.left = Math.max(0, left) + 'px'; tip.style.top = Math.max(0, y(i) + 10) + 'px';
+      }).on('mouseleave', () => { tip.hidden = true; });
+  });
+};
+dash.draw('fd-top', (el) => DM.dumbbell(el, 'top'));
+dash.draw('fd-rest', (el) => DM.dumbbell(el, 'rest'));
+
+dash.draw('field-pick', (sel) => {
+  const g = dash.data('growth');
+  const list = g.status === 'ok' ? g.data.map((r) => r.field).sort((a, b) => a.localeCompare(b)) : [];
+  sel.replaceChildren(...list.map((f) => new Option(f, f)));
+  if (DM.field) sel.value = DM.field;
+  sel.onchange = () => { DM.field = sel.value; dash.draw('fieldchart'); dash.draw('field-eq'); dash.draw('field-list'); };
+});
+
+dash.draw('fieldchart', (el) => {
+  if (DM.wait(el, 'fieldyears', 'byfield')) return;
+  const C = DM.colors(), fy = dash.data('fieldyears').data, bf = dash.data('byfield').data;
+  const act = bf.filter((r) => r.segment === 'LC' && r.field === DM.field).map((r) => ({ x: +r.year, y: +r.degrees })).sort((a, b) => a.x - b.x);
+  const last = act[act.length - 1];
+  const lab = { LC: 'L&C trend', PEERS: 'Peer trend', LAC: 'LAC trend' };
+  const series = [{ key: 'a', label: 'Actual', color: 'var(--color-fg)', width: 2.5, values: act }];
+  for (const m of ['LC', 'PEERS', 'LAC']) series.push({ key: m, label: lab[m], color: C[m], width: 2, dash: '6 3', values: [last].concat(fy.filter((r) => r.method === m && r.field === DM.field).map((r) => ({ x: r.year, y: r.degrees }))) });
+  DM.lineChart(el, series, { zero: true, split: 2024.5, yFmt: d3.format(','), aria: 'Degrees in the selected field at L&C, actual and projected under three trends',
+    tipHead: (yr) => (yr - 1) + '-' + String(yr).slice(2), tipFmt: (v) => d3.format(',.1f')(v.y).replace('.0', '') });
+  DM.legend(el, [['Actual', 'var(--color-fg)'], ['L&C trend', C.LC, 1], ['Peer trend', C.PEERS, 1], ['LAC trend', C.LAC, 1]]);
+});
+
+window.DM.svgEl = (tag, attrs) => { const e = document.createElementNS('http://www.w3.org/2000/svg', tag); for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v); return e; };
+window.DM.dir = (r) => {
+  const n1 = (v) => Math.abs(v) < 10 ? d3.format('.1f')(v) : d3.format(',.0f')(v);
+  const diff = r.deg_2035 - r.base_deg;
+  return (n1(r.base_deg) === n1(r.deg_2035) || Math.abs(diff) < 0.25) ? 'level' : (diff > 0 ? 'up' : 'down');
+};
+window.DM.arrow = (dir) => {
+  const s = DM.svgEl('svg', { width: 10, height: 15, viewBox: '0 0 20 30', class: 'dg-ico', role: 'img', 'aria-label': dir === 'up' ? 'More degrees' : dir === 'down' ? 'Fewer degrees' : 'About level' });
+  if (dir === 'level') s.append(DM.svgEl('rect', { x: 1, y: 12, width: 18, height: 6 }));
+  else s.append(DM.svgEl('polygon', { points: dir === 'up' ? '10,0 20,12 13.5,12 13.5,30 6.5,30 6.5,12 0,12' : '10,30 20,18 13.5,18 13.5,0 6.5,0 6.5,18 0,18' }));
+  s.style.fill = dir === 'up' ? 'var(--dg-up)' : dir === 'down' ? 'var(--dg-down)' : 'var(--color-fg-muted)';
+  return s;
+};
+window.DM.bar = (g, flag) => {
+  const H = 28, w = (flag === 'small base' || !g) ? 0 : Math.max(2, Math.round(Math.min(Math.abs(g), 8) / 8 * H));
+  const s = DM.svgEl('svg', { width: 2 * H, height: 10, viewBox: '0 0 ' + (2 * H) + ' 10', class: 'dg-ico', role: 'img', 'aria-label': w ? 'Share trend ' + (g > 0 ? 'up ' : 'down ') + Math.abs(g) + '% a year' : 'No share trend' });
+  const t = DM.svgEl('rect', { x: 0, y: 3, width: 2 * H, height: 4 }); t.style.fill = 'var(--color-border-line)'; s.append(t);
+  if (w) { const b = DM.svgEl('rect', { x: g > 0 ? H : H - w, y: 0, width: w, height: 10 }); b.style.fill = g > 0 ? 'var(--dg-up)' : 'var(--dg-down)'; s.append(b); }
+  const ax = DM.svgEl('rect', { x: H - 0.5, y: 0, width: 1, height: 10 }); ax.style.fill = 'var(--color-fg-muted)'; s.append(ax);
+  return s;
+};
+
+dash.draw('field-rows', (tb) => {
+  const p = dash.data('fieldtable');
+  tb.replaceChildren();
+  if (p.status === 'error') { const tr = tb.insertRow(); const td = tr.insertCell(); td.colSpan = 7; td.className = 'dg-err l'; td.textContent = 'The table could not load its data.'; return; }
+  if (p.status !== 'ok') return;
+  const rows = p.data.slice().sort((a, b) => { const va = a[DM.sort.key], vb = b[DM.sort.key]; return typeof va === 'string' ? DM.sort.dir * va.localeCompare(vb) : DM.sort.dir * (va - vb); });
+  for (const r of rows) {
+    const tr = tb.insertRow(); tr.setAttribute('data-key', r.field);
+    const cells = [r.field, d3.format(',.1f')(r.base_deg), d3.format(',.1f')(r.deg_2030), d3.format(',.1f')(r.deg_2035), DM.fmtP(r.share_base, 2), DM.fmtP(r.share_2035, 2), DM.signed(r.g_used) + (r.flag ? ' (' + r.flag + ')' : '')];
+    cells.forEach((c, i) => { const td = tr.insertCell(); td.textContent = c; if (i === 0) td.className = 'l'; if (i === 3) td.append(DM.arrow(DM.dir(r))); if (i === 6) td.append(DM.bar(r.g_used, r.flag)); });
+  }
+});
+
+dash.draw('growth-rows', (tb) => {
+  const p = dash.data('growth');
+  tb.replaceChildren();
+  if (p.status !== 'ok') return;
+  const f = (v, flag) => DM.signed(v) + '%' + (flag ? ' (' + flag + ')' : '');
+  for (const r of p.data.slice().sort((a, b) => b.lc_share - a.lc_share)) {
+    const tr = tb.insertRow(); tr.setAttribute('data-key', r.field);
+    const cells = [r.field, DM.fmtP(r.lc_share, 2), f(r.g_LC, r.flag_LC), f(r.g_PEERS, r.flag_PEERS), f(r.g_LAC, r.flag_LAC)];
+    const gs = [null, null, [r.g_LC, r.flag_LC], [r.g_PEERS, r.flag_PEERS], [r.g_LAC, r.flag_LAC]];
+    cells.forEach((c, i) => { const td = tr.insertCell(); td.textContent = c; if (i === 0) td.className = 'l'; if (gs[i]) td.append(DM.bar(gs[i][0], gs[i][1])); });
+  }
+});
+
+window.DM.mlab = { LC: 'L&C', PEERS: '33-peer', LAC: 'liberal arts college' };
+window.DM.mshort = { LC: 'L&C', PEERS: 'peer', LAC: 'liberal arts college' };
+window.DM.signed = (v, d) => (v > 0 ? '+' : v < 0 ? '-' : '') + d3.format('.' + (d ?? 1) + 'f')(Math.abs(v));
+window.DM.selectField = function (f) {
+  DM.field = f;
+  dash.draw('field-pick'); dash.draw('fieldchart'); dash.draw('field-eq'); dash.draw('field-list');
+  const c = document.getElementById('field-card'); if (c && c.scrollIntoView) c.scrollIntoView({ behavior: 'smooth', block: 'start' });
+};
+dash.draw('method-name', (el) => { el.textContent = DM.mlab[DM.params().method]; });
+
+dash.draw('yield-eq', (el) => {
+  const t = dash.data('trend'); el.replaceChildren();
+  if (t.status !== 'ok' || !t.data[0]) return;
+  const r = t.data[0], mid = r.mean_fall, a = r.intercept_at_mean, b = r.slope_exact;
+  const applied = DM.params().ymode === 'trend';
+  const s1 = document.createElement('span'); s1.textContent = 'Ten-year trend line, fall 2015 to fall 2025 (least squares)' + (applied ? ', applied in this scenario:' : ':');
+  const f = document.createElement('span'); f.className = 'f';
+  f.textContent = 'yield(fall) = ' + d3.format('.2f')(a) + '% ' + (b < 0 ? '- ' : '+ ') + d3.format('.3f')(Math.abs(b)) + ' x (fall - ' + mid + ')';
+  const s2 = document.createElement('span');
+  s2.textContent = 'Fall 2030: ' + d3.format('.2f')(a) + ' ' + (b < 0 ? '-' : '+') + ' ' + d3.format('.3f')(Math.abs(b)) + ' x ' + (2030 - mid) + ' = ' + d3.format('.2f')(a + b * (2030 - mid)) + '%, or ' + d3.format('.1f')(a + b * (2030 - mid)) + '% rounded.' + (applied ? ' The model moves yield in a straight line from fall 2025\'s 12.5% to that value, then holds it.' : ' The current scenario sets the fall 2030 yield instead of using this line.');
+  el.append(s1, f, s2);
+});
+
+dash.draw('field-eq', (el) => {
+  el.replaceChildren();
+  const g = dash.data('growth'), ft = dash.data('fieldtable'), pr = dash.data('proj');
+  if (g.status !== 'ok' || ft.status !== 'ok' || pr.status !== 'ok') return;
+  const m = DM.params().method, r = g.data.find((q) => q.field === DM.field), t = ft.data.find((q) => q.field === DM.field);
+  if (!r || !t) return;
+  const gv = r['g_' + m], raw = r['raw_' + m], fit = r['fit23_' + m], flag = r['flag_' + m];
+  const k = gv / 100, kf = d3.format('.3f')(Math.abs(k));
+  const tot = pr.data.find((q) => q.year === 2035);
+  const P = (txt, cls) => { const e = document.createElement(cls === 'f' ? 'span' : 'p'); if (cls) e.className = cls; e.textContent = txt; el.append(e); return e; };
+  const head = P(''); const b = document.createElement('b'); b.textContent = 'Trend applied to ' + DM.field + ': ' + DM.mlab[m] + ' trend'; head.append(b, document.createTextNode(' (change it under Field mix in the Scenario section).'));
+  P('1. Ten-year fit of the ' + DM.mshort[m] + ' share of all bachelor\'s degrees, 2014-15 to 2023-24 (least squares on the log of the share):');
+  P('ln(share) = ln(' + d3.format('.2f')(fit) + '%) ' + (raw < 0 ? '- ' : '+ ') + d3.format('.3f')(Math.abs(raw / 100)) + ' x (year - 2023)', 'f');
+  if (flag === 'capped') P('The fitted slope, ' + DM.signed(raw) + '% a year, is capped at ' + DM.signed(gv) + '% a year.');
+  if (flag === 'small base') P('The ' + DM.mshort[m] + ' share is under 0.25%, so its slope (' + DM.signed(raw) + '% a year) is not used and the trend is set to 0.');
+  P('2. That slope applied to L&C\'s own 2021-22 to 2023-24 share of ' + d3.format('.2f')(r.lc_share) + '%:');
+  P('share(year) = ' + d3.format('.2f')(r.lc_share) + '% x e^(' + (k < 0 ? '-' : '') + kf + ' x (year - 2023))', 'f');
+  P('3. All 27 fields are rescaled to add up to 100%, then degrees(year) = projected L&C degrees(year) x rescaled share. For 2034-35: ' + (tot ? d3.format(',.0f')(tot.exact ?? tot.degrees) : 'n/a') + ' x ' + d3.format('.2f')(t.share_2035) + '% = ' + d3.format(',.1f')(t.deg_2035) + ' degrees.');
+});
+
+dash.draw('field-list', (ul) => {
+  ul.replaceChildren();
+  const ft = dash.data('fieldtable');
+  if (ft.status === 'error') { const li = document.createElement('li'); li.className = 'dg-err'; li.textContent = 'This list could not load its data.'; ul.append(li); return; }
+  if (ft.status !== 'ok') return;
+  const m = DM.params().method, grp = DM.mshort[m];
+  const totUp = d3.sum(ft.data, (r) => r.deg_2035) > d3.sum(ft.data, (r) => r.base_deg);
+  const n1 = (v) => Math.abs(v) < 10 ? d3.format('.1f')(v) : d3.format(',.0f')(v);
+  for (const r of ft.data.slice().sort((a, b) => a.field.localeCompare(b.field))) {
+    const li = document.createElement('li'); if (r.field === DM.field) li.className = 'sel';
+    const a = document.createElement('a'); a.href = '#field-card'; a.textContent = r.field; a.setAttribute('data-field', r.field);
+    a.addEventListener('click', (ev) => { ev.preventDefault(); DM.selectField(r.field); });
+    const d0 = r.base_deg, d1 = r.deg_2035, diff = d1 - d0;
+    const same = n1(d0) === n1(d1) || Math.abs(diff) < 0.25;
+    let s = same ? 'about level at ' + n1(d0) + ' degrees a year' : (diff > 0 ? 'up' : 'down') + ' from ' + n1(d0) + ' to ' + n1(d1) + ' degrees a year';
+    s += ' (' + d3.format('.1f')(r.share_base) + '% to ' + d3.format('.1f')(r.share_2035) + '% of L&C degrees). ';
+    if (r.flag === 'small base') s += 'No ' + grp + ' trend is applied because the ' + grp + ' share is under 0.25%, so the field roughly tracks L&C\'s total.';
+    else if (r.g_used === 0) s += 'The ' + grp + ' trend is flat, so the field roughly tracks L&C\'s total.';
+    else {
+      s += 'The ' + grp + ' trend ' + (r.g_used > 0 ? 'grows' : 'shrinks') + ' its share ' + d3.format('.1f')(Math.abs(r.g_used)) + '% a year' + (r.flag === 'capped' ? ' (capped)' : '');
+      if (same) s += '.';
+      else if (r.g_used > 0) s += diff < 0 && !totUp ? ', but fewer total degrees outweigh that.' : '.';
+      else s += diff < 0 && !totUp ? ', on top of fewer total degrees.' : (diff > 0 && totUp ? ', but more total degrees outweigh that.' : '.');
+    }
+    li.append(DM.arrow(same ? 'level' : (diff > 0 ? 'up' : 'down')), a, document.createTextNode(': ' + s));
+    ul.append(li);
+  }
+});
+</script>
+
+  <p class="data-link" style="margin-top:22px"><a href="lc_entering_classes.csv" download>Download the data (CSV) →</a><span>L&amp;C applicants, offers, enrolled and yield, fall 2015 to 2025.</span></p>
+  <p class="data-link" style="margin-top:6px"><a href="lc_degrees.csv" download>lc_degrees.csv →</a><span>L&amp;C bachelor's degrees by year.</span></p>
+  <p class="data-link" style="margin-top:6px"><a href="wiche_hs_graduates.csv" download>wiche_hs_graduates.csv →</a><span>WICHE projected high school graduates.</span></p>
+  <p class="data-link" style="margin-top:6px"><a href="decade_byfield.csv" download>decade_byfield.csv →</a><span>Degrees and share by field, group and year, 2015 to 2024.</span></p>
+  <p class="data-link" style="margin-top:6px"><a href="../field-shares/">Fields as a share of degrees, 1984 to 2024 →</a><span>Four decades of each field's share at L&amp;C and the three groups.</span></p>
+  <p class="data-link" style="margin-top:6px"><a href="../field-shares-decade/">Fields as a share of degrees, the last decade →</a><span>The same shares for 2015 to 2024, with every peer school by school.</span></p>
+  <p class="data-link" style="margin-top:6px"><a href="../degrees-peers/">Bachelor's degrees by broad field vs. peers →</a><span>Counts and shares in ten broad fields, school by school.</span></p>
+</div>
+</body>
+</html>
