@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Pomona and Lewis &amp; Clark: Admissions, Yield and Retention</title>
+<meta name="description" content="Pomona College and Lewis & Clark compared on applications, admit rate, yield, second-year retention and six-year graduation, fall 2001 to fall 2025, from IPEDS.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../peer.css">
+<style>
+:root { --lc: var(--gross); --po: var(--aid); }
+.grid3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 21rem), 1fr)); gap: 16px; margin-top: 16px; }
+.grid3 .card + .card { margin-top: 0; }
+.chart { min-height: 230px; }
+.tiles .tile small { display: block; font-size: 12px; color: var(--muted); margin-top: 2px; }
+.tile b em { font-style: normal; font-size: 18px; color: var(--muted); }
+.find-list { margin: 0; padding-left: 1.2em; display: grid; gap: 8px; max-width: 80ch; }
+.find-list b { font-weight: 600; }
+.seg { margin-bottom: 10px; }
+#tbl th, #tbl td { white-space: nowrap; }
+.miss { color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="crumb"><a href="../">← Peer analysis</a></p>
+  <header>
+    <div class="eyebrow">Pomona College and Lewis &amp; Clark · IPEDS admissions, retention and graduation · fall 2001 to fall 2025</div>
+    <h1>Pomona and Lewis &amp; Clark: Admissions, Yield and Retention</h1>
+    <p class="made" role="doc-subtitle">Built with Claude Opus 5.5, December 2026. Source data, analysis and review by Dan Rasay; see the <a href="https://github.com/drasay-lc/budgetanalysis/commits/main">commit history</a>.</p>
+    <p class="dek">Two West Coast liberal arts colleges of similar first-year class size, followed for a quarter century on the same federal surveys. Pomona grew its applicant pool every few years, became more selective, and raised the share of admitted students who enroll. Lewis &amp; Clark's applications peaked in fall 2016, its admit rate has risen since, and its yield has roughly halved since the early 2000s. Retention and graduation gaps between the two have barely moved in twenty years.</p>
+  </header>
+
+  <div class="tiles" id="tiles"></div>
+
+  <section class="card" aria-labelledby="h-find">
+    <h2 id="h-find">What the record shows</h2>
+    <ol class="find-list">
+      <li><b>Applications diverged after 2016.</b> Both colleges more than doubled applications from 2001 to the mid 2010s. Pomona kept going, from 8,102 in fall 2016 to 12,249 in fall 2024 (+51%). Lewis &amp; Clark fell from its peak of 7,796 in fall 2016 to 5,804 in fall 2025 (−26%).</li>
+      <li><b>Selectivity went in opposite directions.</b> Pomona's admit rate fell from 29% in fall 2001 to about 7% since 2021. Lewis &amp; Clark's fell to 55% in fall 2016, then rose to about 80% in fall 2020 and 2021 and 78.5% in fall 2024 (71% in fall 2025), back to where it stood in fall 2001.</li>
+      <li><b>Yield is where the gap widened most.</b> Pomona's yield held near 40% through fall 2013 and has run 50% to 58% since fall 2016, apart from 45% in fall 2020. Lewis &amp; Clark's fell from about 21% (fall 2001 to 2004) to 11% to 15% from fall 2012 on, with a low of 9.7% in fall 2024. Lewis &amp; Clark now admits about 8 to 10 students for each one who enrolls; Pomona admits about 2.</li>
+      <li><b>Class size: steady at Pomona, volatile at Lewis &amp; Clark.</b> Pomona enrolled 374 to 451 first-years every year. Lewis &amp; Clark ranged from 416 to 677, and its class moved by 80 or more from one fall to the next six times.</li>
+      <li><b>Retention: a stable twelve-point gap.</b> Pomona returns 96% to 100% of first-years for a second year (86% for the fall 2019 class, when many took a pandemic leave). Lewis &amp; Clark has averaged 85% with no clear trend, ranging from 78.5% (fall 2019 class) to 88.8% (fall 2011 class).</li>
+      <li><b>Graduation: Lewis &amp; Clark improved, then slipped back.</b> The six-year rate rose from 64% to 71% for classes entering 1996 to 2002 to 72% to 80% for classes entering 2003 to 2011, then fell to 71% to 75% for classes entering 2014 to 2018. Pomona held 92% to 97% from the class of 1999 on.</li>
+    </ol>
+  </section>
+
+  <div class="grid3">
+    <section class="card" aria-labelledby="h-app"><h2 id="h-app">Applications</h2><p class="note">First-time, first-year applicants by entering fall.</p><div class="key" aria-hidden="true"><span><i style="background:var(--lc)"></i>Lewis &amp; Clark</span><span><i style="background:var(--po)"></i>Pomona</span></div><div class="chart" id="c-app"></div></section>
+    <section class="card" aria-labelledby="h-adm"><h2 id="h-adm">Admit rate</h2><p class="note">Admitted as a share of applicants.</p><div class="key" aria-hidden="true"><span><i style="background:var(--lc)"></i>Lewis &amp; Clark</span><span><i style="background:var(--po)"></i>Pomona</span></div><div class="chart" id="c-adm"></div></section>
+    <section class="card" aria-labelledby="h-yld"><h2 id="h-yld">Yield</h2><p class="note">Enrolled as a share of admitted.</p><div class="key" aria-hidden="true"><span><i style="background:var(--lc)"></i>Lewis &amp; Clark</span><span><i style="background:var(--po)"></i>Pomona</span></div><div class="chart" id="c-yld"></div></section>
+    <section class="card" aria-labelledby="h-ape"><h2 id="h-ape">Admits per enrolled student</h2><p class="note">How many offers it takes to fill one seat (one divided by yield).</p><div class="key" aria-hidden="true"><span><i style="background:var(--lc)"></i>Lewis &amp; Clark</span><span><i style="background:var(--po)"></i>Pomona</span></div><div class="chart" id="c-ape"></div></section>
+    <section class="card" aria-labelledby="h-ret"><h2 id="h-ret">Second-year retention</h2><p class="note">Full-time first-years who returned the next fall, by the fall they entered.</p><div class="key" aria-hidden="true"><span><i style="background:var(--lc)"></i>Lewis &amp; Clark</span><span><i style="background:var(--po)"></i>Pomona</span></div><div class="chart" id="c-ret"></div></section>
+    <section class="card" aria-labelledby="h-grd"><h2 id="h-grd">Six-year graduation rate</h2><p class="note">Share of each entering cohort that graduated within six years (150% of normal time).</p><div class="key" aria-hidden="true"><span><i style="background:var(--lc)"></i>Lewis &amp; Clark</span><span><i style="background:var(--po)"></i>Pomona</span></div><div class="chart" id="c-grd"></div></section>
+  </div>
+
+  <section class="card" aria-labelledby="h-ent" style="margin-top:16px">
+    <h2 id="h-ent">Entering class size</h2>
+    <p class="note">First-time, first-year students enrolled each fall. Pomona's class has stayed within a narrow band; Lewis &amp; Clark's has not, which makes its net tuition harder to plan.</p>
+    <div class="key" aria-hidden="true"><span><i style="background:var(--lc)"></i>Lewis &amp; Clark</span><span><i style="background:var(--po)"></i>Pomona</span></div>
+    <div class="chart" id="c-ent"></div>
+  </section>
+
+  <section class="card" aria-labelledby="h-tbl" style="margin-top:16px">
+    <h2 id="h-tbl">Every value</h2>
+    <p class="note">Rows are entering falls. Retention and graduation are shown on the row of the fall the cohort entered. Blank cells are years IPEDS does not report or that are not yet out.</p>
+    <div class="seg" role="group" aria-label="College">
+      <button type="button" data-c="Lewis &amp; Clark College" aria-pressed="true">Lewis &amp; Clark</button>
+      <button type="button" data-c="Pomona College" aria-pressed="false">Pomona</button>
+    </div>
+    <div class="tbox">
+      <table id="tbl" style="min-width:48rem">
+        <thead><tr><th scope="col">Fall</th><th scope="col" class="n">Applicants</th><th scope="col" class="n">Admitted</th><th scope="col" class="n">Enrolled</th><th scope="col" class="n">Admit rate</th><th scope="col" class="n">Yield</th><th scope="col" class="n">Retention</th><th scope="col" class="n">6-yr grad</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <p class="data-link"><a href="pomona_lc_admissions_retention.csv" download>Download the data (CSV) →</a><span>One row per college and entering fall, with counts, rates and the source of each value.</span></p>
+  <p class="data-link" style="margin-top:6px"><a href="../yield-net-tuition/">Net Tuition and Yield vs. Peers →</a><span>Lewis &amp; Clark against the 33 peers on yield and net tuition.</span></p>
+
+  <div class="notes">
+    <div>
+      <h3>Sources</h3>
+      <ul>
+        <li>IPEDS Admissions survey (applicants, admits, first-time enrollees), fall 2001 to fall 2024, unit IDs 121345 (Pomona) and 209056 (Lewis &amp; Clark). Retrieved through the <a href="https://educationdata.urban.org/documentation/colleges.html">Urban Institute Education Data API</a>, December 2026.</li>
+        <li>IPEDS Fall Enrollment retention rates, full-time first-years, cohorts entering fall 2003 to fall 2023. Counts are published from the fall 2006 cohort on; earlier years are reported as rates only.</li>
+        <li>IPEDS Graduation Rates survey, completion within 150% of normal time, cohorts entering fall 1996 to fall 2018.</li>
+        <li>Lewis &amp; Clark fall 2025 admissions: <a href="https://www.lclark.edu/live/files/37831-lc-cds2025-26pdf">Common Data Set 2025-26</a>, item C1. Fall 2024 cohort retention (400 of 482): CAS Trends factbook, AY 2025-26.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Gaps and cautions</h3>
+      <ul>
+        <li>Lewis &amp; Clark has no IPEDS admissions record for fall 2010, and its fall 2005 record repeats fall 2004 exactly, so it is left out as an imputed carry-forward.</li>
+        <li>Pomona's fall 2025 figures are not yet in IPEDS and its 2025-26 Common Data Set is published only as an interactive view. The college reported a record 12,470 applications for that class.</li>
+        <li>Pomona's fall 2014 and fall 2021 classes ran larger (450 and 451), and its fall 2019 retention dipped to 86%, both tied to deferrals and leaves around the pandemic.</li>
+        <li>These are whole-institution undergraduate figures. Lewis &amp; Clark's are the College of Arts and Sciences, the only part of the college that admits first-years.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Reading the comparison</h3>
+      <ul>
+        <li>Pomona is not a peer in resources: its endowment is many times Lewis &amp; Clark's and it meets full need without merit aid. The point of the comparison is the shape of the trends, not the levels.</li>
+        <li>Yield is shaped by early decision. A college that fills more of its class through binding early decision raises yield without any change in demand. Early decision may explain part of Pomona's jump after fall 2013; the IPEDS series here does not separate early and regular rounds.</li>
+        <li>Rising applications with flat enrollment push admit rates and yield down on their own. That is not what happened at Lewis &amp; Clark after 2016: applications fell, the admit rate rose and yield stayed flat or fell, the pattern of a college admitting more of a smaller pool to fill its class.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="tip" id="tip" role="presentation"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script>
+(function () {
+  const LC = "Lewis & Clark College", PO = "Pomona College";
+  const COL = { [LC]: "var(--lc)", [PO]: "var(--po)" };
+  const SHORT = { [LC]: "Lewis & Clark", [PO]: "Pomona" };
+  const tip = document.getElementById("tip");
+  const num = (v) => (v === "" || v == null ? NaN : +v);
+  let DATA = [];
+
+  function line(id, field, opt) {
+    const el = document.getElementById(id); el.replaceChildren();
+    const W = el.clientWidth || 360, H = opt.h || 230, m = { t: 10, r: 46, b: 24, l: 44 };
+    const rows = DATA.filter((d) => !isNaN(d[field]) && d.fall >= (opt.x0 || 2001));
+    const x = d3.scaleLinear().domain(d3.extent(rows, (d) => d.fall)).range([m.l, W - m.r]);
+    const y = d3.scaleLinear().domain(opt.y || [0, d3.max(rows, (d) => d[field]) * 1.08]).nice().range([H - m.b, m.t]);
+    const svg = d3.select(el).append("svg").attr("viewBox", `0 0 ${W} ${H}`).attr("role", "img").attr("aria-label", opt.label);
+    svg.append("g").selectAll("line").data(y.ticks(5)).join("line").attr("x1", m.l).attr("x2", W - m.r).attr("y1", y).attr("y2", y).attr("stroke", "var(--grid)");
+    svg.append("g").selectAll("text").data(y.ticks(5)).join("text").attr("class", "lbl").attr("x", m.l - 6).attr("y", (d) => y(d) + 4).attr("text-anchor", "end").text(opt.fmt);
+    svg.append("g").selectAll("text").data(x.ticks(6).filter(Number.isInteger)).join("text").attr("class", "lbl").attr("x", x).attr("y", H - 6).attr("text-anchor", "middle").text((d) => d);
+    for (const c of [LC, PO]) {
+      const s = rows.filter((d) => d.college === c);
+      const gen = d3.line().defined((d) => !isNaN(d[field])).x((d) => x(d.fall)).y((d) => y(d[field]));
+      // draw across one-year gaps as dashed segments, solid elsewhere
+      svg.append("path").datum(s).attr("d", d3.line().x((d) => x(d.fall)).y((d) => y(d[field]))).attr("fill", "none").attr("stroke", COL[c]).attr("stroke-width", 1.2).attr("stroke-dasharray", "3 3");
+      const segs = []; let cur = [];
+      s.forEach((d, i) => { if (i && d.fall - s[i - 1].fall > 1) { segs.push(cur); cur = []; } cur.push(d); }); segs.push(cur);
+      segs.forEach((g) => svg.append("path").datum(g).attr("d", gen).attr("fill", "none").attr("stroke", COL[c]).attr("stroke-width", 2.4).attr("stroke-linejoin", "round"));
+      svg.append("g").selectAll("circle").data(s).join("circle").attr("cx", (d) => x(d.fall)).attr("cy", (d) => y(d[field])).attr("r", 2.4).attr("fill", COL[c]);
+      const e = s[s.length - 1];
+      if (e) svg.append("text").attr("class", "end lbl v").attr("x", x(e.fall) + 6).attr("y", y(e[field]) + 4).attr("fill", COL[c]).style("fill", COL[c]).text(opt.fmt(e[field]));
+    }
+    const hl = svg.append("line").attr("y1", m.t).attr("y2", H - m.b).attr("stroke", "var(--muted)").attr("stroke-dasharray", "2 3").style("opacity", 0);
+    svg.append("rect").attr("x", m.l).attr("y", m.t).attr("width", W - m.l - m.r).attr("height", H - m.t - m.b).attr("fill", "transparent")
+      .on("pointermove", (ev) => {
+        const [px] = d3.pointer(ev); const yr = Math.round(x.invert(px));
+        const here = rows.filter((d) => d.fall === yr);
+        if (!here.length) { tip.style.opacity = 0; hl.style("opacity", 0); return; }
+        hl.attr("x1", x(yr)).attr("x2", x(yr)).style("opacity", 1);
+        tip.innerHTML = `<div class="h">${opt.xlab || "Entering fall"} ${yr}</div>` + [LC, PO].map((c) => { const d = here.find((r) => r.college === c); return `<div class="r"><i style="background:${COL[c]}"></i><span>${SHORT[c]}</span><b>${d ? opt.fmt(d[field]) : "n/a"}</b></div>`; }).join("");
+        const b = el.getBoundingClientRect();
+        tip.style.left = (window.scrollX + b.left + x(yr) * b.width / W + 12) + "px";
+        tip.style.top = (window.scrollY + b.top + 8) + "px";
+        tip.style.opacity = 1;
+      })
+      .on("pointerleave", () => { tip.style.opacity = 0; hl.style("opacity", 0); });
+  }
+
+  const pct = (v) => d3.format(".0f")(v) + "%";
+  const pct1 = (v) => d3.format(".1f")(v) + "%";
+  function draw() {
+    line("c-app", "applicants", { fmt: d3.format(","), label: "Applications by entering fall" });
+    line("c-adm", "admit_rate_pct", { fmt: pct, y: [0, 100], label: "Admit rate" });
+    line("c-yld", "yield_pct", { fmt: pct, y: [0, 65], label: "Yield" });
+    line("c-ape", "admits_per_enrollee", { fmt: d3.format(".1f"), y: [0, 11], label: "Admits per enrolled student" });
+    line("c-ret", "retention_pct", { fmt: pct, y: [70, 100], x0: 2003, xlab: "Cohort entering fall", label: "Second-year retention" });
+    line("c-grd", "grad_rate_6yr_pct", { fmt: pct, y: [50, 100], x0: 1996, xlab: "Cohort entering fall", label: "Six-year graduation rate" });
+    line("c-ent", "enrolled", { fmt: d3.format(","), y: [0, 720], h: 220, label: "Entering class size" });
+  }
+
+  function tiles() {
+    const g = (c, f, yr) => (DATA.find((d) => d.college === c && d.fall === yr) || {})[f];
+    const t = [
+      [`${pct(g(PO, "yield_pct", 2024))} <em>vs</em> ${pct(g(LC, "yield_pct", 2024))}`, "Yield, fall 2024", "Pomona vs Lewis & Clark"],
+      [`${pct(g(PO, "admit_rate_pct", 2024))} <em>vs</em> ${pct(g(LC, "admit_rate_pct", 2024))}`, "Admit rate, fall 2024", "Pomona vs Lewis & Clark"],
+      [`+51% <em>vs</em> −19%`, "Applications, fall 2016 to 2024", "Pomona vs Lewis & Clark"],
+      [`${pct(g(PO, "retention_pct", 2023))} <em>vs</em> ${pct(g(LC, "retention_pct", 2023))}`, "Retention, fall 2023 class", "Pomona vs Lewis & Clark"],
+      [`${pct(g(PO, "grad_rate_6yr_pct", 2018))} <em>vs</em> ${pct(g(LC, "grad_rate_6yr_pct", 2018))}`, "Six-year graduation, fall 2018 class", "Pomona vs Lewis & Clark"]
+    ];
+    document.getElementById("tiles").innerHTML = t.map(([b, s, sm]) => `<div class="tile"><b>${b}</b><span>${s}</span><small>${sm}</small></div>`).join("");
+  }
+
+  function table(c) {
+    const f = (v, fmt) => (isNaN(v) ? '<span class="miss">·</span>' : fmt(v));
+    const rows = DATA.filter((d) => d.college === c).sort((a, b) => b.fall - a.fall);
+    document.querySelector("#tbl tbody").innerHTML = rows.map((d) => `<tr><td>${d.fall}</td><td class="n">${f(d.applicants, d3.format(","))}</td><td class="n">${f(d.admitted, d3.format(","))}</td><td class="n">${f(d.enrolled, d3.format(","))}</td><td class="n">${f(d.admit_rate_pct, pct1)}</td><td class="n">${f(d.yield_pct, pct1)}</td><td class="n">${f(d.retention_pct, pct1)}</td><td class="n">${f(d.grad_rate_6yr_pct, pct1)}</td></tr>`).join("");
+    document.querySelectorAll("[data-c]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.c === c)));
+  }
+  document.querySelectorAll("[data-c]").forEach((b) => b.addEventListener("click", () => table(b.dataset.c)));
+
+  d3.csv("pomona_lc_admissions_retention.csv").then((rows) => {
+    DATA = rows.map((r) => {
+      const o = { college: r.college, fall: +r.fall };
+      for (const k of ["applicants", "admitted", "enrolled", "admit_rate_pct", "yield_pct", "admits_per_enrollee", "retention_pct", "grad_rate_6yr_pct"]) o[k] = num(r[k]);
+      return o;
+    });
+    tiles(); draw(); table(LC);
+    let w = window.innerWidth; window.addEventListener("resize", () => { if (Math.abs(window.innerWidth - w) > 40) { w = window.innerWidth; draw(); } });
+  }).catch(() => { document.getElementById("tiles").innerHTML = '<p class="fail">The data file did not load. Open the CSV link below instead.</p>'; });
+})();
+</script>
+</body>
+</html>

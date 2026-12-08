@@ -1,0 +1,60 @@
+college,fall,applicants,admitted,enrolled,admit_rate_pct,yield_pct,admits_per_enrollee,retention_cohort,retained_year2,retention_pct,grad_cohort,graduated_6yr,grad_rate_6yr_pct,sources
+Lewis & Clark College,1996,,,,,,,,,,443,283,63.9,IPEDS Graduation Rates (150%)
+Lewis & Clark College,1997,,,,,,,,,,463,327,70.6,IPEDS Graduation Rates (150%)
+Lewis & Clark College,1998,,,,,,,,,,424,282,66.5,IPEDS Graduation Rates (150%)
+Lewis & Clark College,1999,,,,,,,,,,510,362,71.0,IPEDS Graduation Rates (150%)
+Lewis & Clark College,2000,,,,,,,,,,426,297,69.7,IPEDS Graduation Rates (150%)
+Lewis & Clark College,2001,2484,1970,416,79.3,21.1,4.74,,,,415,293,70.6,IPEDS Admissions; IPEDS Graduation Rates (150%)
+Lewis & Clark College,2002,3223,2191,504,68.0,23.0,4.35,,,,503,356,70.8,IPEDS Admissions; IPEDS Graduation Rates (150%)
+Lewis & Clark College,2003,3502,2312,493,66.0,21.3,4.69,,,88.0,493,387,78.5,IPEDS Admissions; IPEDS Fall Enrollment retention; IPEDS Graduation Rates (150%)
+Lewis & Clark College,2004,3826,2468,537,64.5,21.8,4.6,,,86.0,537,408,76.0,IPEDS Admissions; IPEDS Fall Enrollment retention; IPEDS Graduation Rates (150%)
+Lewis & Clark College,2005,,,,,,,,,83.0,490,358,73.1,IPEDS Fall Enrollment retention; IPEDS Graduation Rates (150%)
+Lewis & Clark College,2006,4698,2744,510,58.4,18.6,5.38,509,450,88.4,508,387,76.2,IPEDS Admissions; IPEDS Fall Enrollment retention; IPEDS Graduation Rates (150%)
+Lewis & Clark College,2007,5351,2998,509,56.0,17.0,5.89,507,435,85.8,506,377,74.5,IPEDS Admissions; IPEDS Fall Enrollment retention; IPEDS Graduation Rates (150%)
+Lewis & Clark College,2008,5551,3227,535,58.1,16.6,6.03,533,440,82.6,534,423,79.2,IPEDS Admissions; IPEDS Fall Enrollment retention; IPEDS Graduation Rates (150%)
+Lewis & Clark College,2009,5343,3448,498,64.5,14.4,6.92,498,412,82.7,494,358,72.5,IPEDS Admissions; IPEDS Fall Enrollment retention; IPEDS Graduation Rates (150%)
+Lewis & Clark College,2010,,,,,,,492,433,88.0,491,387,78.8,IPEDS Fall Enrollment retention; IPEDS Graduation Rates (150%)
+Lewis & Clark College,2011,5950,3928,607,66.0,15.5,6.47,605,537,88.8,602,482,80.1,IPEDS Admissions; IPEDS Fall Enrollment retention; IPEDS Graduation Rates (150%)
+Lewis & Clark College,2012,6522,4187,554,64.2,13.2,7.56,552,476,86.2,552,414,75.0,IPEDS Admissions; IPEDS Fall Enrollment retention; IPEDS Graduation Rates (150%)
+Lewis & Clark College,2013,6458,4059,473,62.9,11.7,8.58,473,399,84.4,473,364,77.0,IPEDS Admissions; IPEDS Fall Enrollment retention; IPEDS Graduation Rates (150%)
+Lewis & Clark College,2014,6243,4159,563,66.6,13.5,7.39,562,468,83.3,561,413,73.6,IPEDS Admissions; IPEDS Fall Enrollment retention; IPEDS Graduation Rates (150%)
+Lewis & Clark College,2015,7368,4629,654,62.8,14.1,7.08,654,553,84.6,654,485,74.2,IPEDS Admissions; IPEDS Fall Enrollment retention; IPEDS Graduation Rates (150%)
+Lewis & Clark College,2016,7796,4284,507,55.0,11.8,8.45,506,418,82.6,505,371,73.5,IPEDS Admissions; IPEDS Fall Enrollment retention; IPEDS Graduation Rates (150%)
+Lewis & Clark College,2017,6305,4500,526,71.4,11.7,8.56,525,428,81.5,525,374,71.2,IPEDS Admissions; IPEDS Fall Enrollment retention; IPEDS Graduation Rates (150%)
+Lewis & Clark College,2018,6139,4528,562,73.8,12.4,8.06,562,483,85.9,560,422,75.4,IPEDS Admissions; IPEDS Fall Enrollment retention; IPEDS Graduation Rates (150%)
+Lewis & Clark College,2019,5863,4231,507,72.2,12.0,8.35,507,398,78.5,,,,IPEDS Admissions; IPEDS Fall Enrollment retention
+Lewis & Clark College,2020,5620,4486,512,79.8,11.4,8.76,510,440,86.3,,,,IPEDS Admissions; IPEDS Fall Enrollment retention
+Lewis & Clark College,2021,5519,4385,677,79.5,15.4,6.48,677,583,86.1,,,,IPEDS Admissions; IPEDS Fall Enrollment retention
+Lewis & Clark College,2022,6663,4570,626,68.6,13.7,7.3,623,508,81.5,,,,IPEDS Admissions; IPEDS Fall Enrollment retention
+Lewis & Clark College,2023,6334,4721,553,74.5,11.7,8.54,553,476,86.1,,,,IPEDS Admissions; IPEDS Fall Enrollment retention
+Lewis & Clark College,2024,6328,4967,482,78.5,9.7,10.3,482,400,83.0,,,,IPEDS Admissions; CAS Trends factbook 2025-26
+Lewis & Clark College,2025,5804,4131,517,71.2,12.5,7.99,,,,,,,Common Data Set 2025-26 C1
+Pomona College,1996,,,,,,,,,,396,352,88.9,IPEDS Graduation Rates (150%)
+Pomona College,1997,,,,,,,,,,393,360,91.6,IPEDS Graduation Rates (150%)
+Pomona College,1998,,,,,,,,,,396,356,89.9,IPEDS Graduation Rates (150%)
+Pomona College,1999,,,,,,,,,,390,369,94.6,IPEDS Graduation Rates (150%)
+Pomona College,2000,,,,,,,,,,398,372,93.5,IPEDS Graduation Rates (150%)
+Pomona College,2001,3712,1078,393,29.0,36.5,2.74,,,,393,368,93.6,IPEDS Admissions; IPEDS Graduation Rates (150%)
+Pomona College,2002,4230,955,374,22.6,39.2,2.55,,,,374,354,94.7,IPEDS Admissions; IPEDS Graduation Rates (150%)
+Pomona College,2003,4538,957,399,21.1,41.7,2.4,,,99.0,398,379,95.2,IPEDS Admissions; IPEDS Fall Enrollment retention; IPEDS Graduation Rates (150%)
+Pomona College,2004,4927,970,394,19.7,40.6,2.46,,,100.0,393,371,94.4,IPEDS Admissions; IPEDS Fall Enrollment retention; IPEDS Graduation Rates (150%)
+Pomona College,2005,5050,951,383,18.8,40.3,2.48,,,98.0,382,364,95.3,IPEDS Admissions; IPEDS Fall Enrollment retention; IPEDS Graduation Rates (150%)
+Pomona College,2006,5440,963,378,17.7,39.3,2.55,378,369,97.6,378,362,95.8,IPEDS Admissions; IPEDS Fall Enrollment retention; IPEDS Graduation Rates (150%)
+Pomona College,2007,5908,964,375,16.3,38.9,2.57,375,362,96.5,375,359,95.7,IPEDS Admissions; IPEDS Fall Enrollment retention; IPEDS Graduation Rates (150%)
+Pomona College,2008,6293,981,382,15.6,38.9,2.57,382,370,96.9,382,354,92.7,IPEDS Admissions; IPEDS Fall Enrollment retention; IPEDS Graduation Rates (150%)
+Pomona College,2009,6149,992,390,16.1,39.3,2.54,390,379,97.2,389,367,94.3,IPEDS Admissions; IPEDS Fall Enrollment retention; IPEDS Graduation Rates (150%)
+Pomona College,2010,6764,997,401,14.7,40.2,2.49,401,395,98.5,401,389,97.0,IPEDS Admissions; IPEDS Fall Enrollment retention; IPEDS Graduation Rates (150%)
+Pomona College,2011,7207,1011,394,14.0,39.0,2.57,394,384,97.5,394,367,93.1,IPEDS Admissions; IPEDS Fall Enrollment retention; IPEDS Graduation Rates (150%)
+Pomona College,2012,7456,966,399,13.0,41.3,2.42,399,389,97.5,399,374,93.7,IPEDS Admissions; IPEDS Fall Enrollment retention; IPEDS Graduation Rates (150%)
+Pomona College,2013,7153,996,397,13.9,39.9,2.51,396,390,98.5,397,371,93.5,IPEDS Admissions; IPEDS Fall Enrollment retention; IPEDS Graduation Rates (150%)
+Pomona College,2014,7727,942,450,12.2,47.8,2.09,450,437,97.1,449,422,94.0,IPEDS Admissions; IPEDS Fall Enrollment retention; IPEDS Graduation Rates (150%)
+Pomona College,2015,8099,834,400,10.3,48.0,2.08,400,387,96.8,399,371,93.0,IPEDS Admissions; IPEDS Fall Enrollment retention; IPEDS Graduation Rates (150%)
+Pomona College,2016,8102,765,411,9.4,53.7,1.86,411,404,98.3,410,388,94.6,IPEDS Admissions; IPEDS Fall Enrollment retention; IPEDS Graduation Rates (150%)
+Pomona College,2017,9045,756,412,8.4,54.5,1.83,411,397,96.6,411,383,93.2,IPEDS Admissions; IPEDS Fall Enrollment retention; IPEDS Graduation Rates (150%)
+Pomona College,2018,10245,780,412,7.6,52.8,1.89,412,400,97.1,412,384,93.2,IPEDS Admissions; IPEDS Fall Enrollment retention; IPEDS Graduation Rates (150%)
+Pomona College,2019,10401,770,416,7.4,54.0,1.85,416,357,85.8,,,,IPEDS Admissions; IPEDS Fall Enrollment retention
+Pomona College,2020,10388,895,399,8.6,44.6,2.24,398,381,95.7,,,,IPEDS Admissions; IPEDS Fall Enrollment retention
+Pomona College,2021,11620,771,451,6.6,58.5,1.71,451,434,96.2,,,,IPEDS Admissions; IPEDS Fall Enrollment retention
+Pomona College,2022,10666,749,413,7.0,55.1,1.81,412,395,95.9,,,,IPEDS Admissions; IPEDS Fall Enrollment retention
+Pomona College,2023,12121,819,408,6.8,49.8,2.01,408,398,97.5,,,,IPEDS Admissions; IPEDS Fall Enrollment retention
+Pomona College,2024,12249,868,436,7.1,50.2,1.99,,,,,,,IPEDS Admissions
