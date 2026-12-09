@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Pomona and Lewis &amp; Clark: Admissions, Degrees and Finances</title>
+<title>Pomona and Lewis &amp; Clark: Admissions, Degrees, Finances and Endowment</title>
 <meta name="description" content="Pomona College and Lewis & Clark compared on applications, admit rate, yield, retention, graduation, degrees by field and audited revenue and expenses, 1995 to 2026.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -34,8 +34,8 @@
 <div class="wrap">
   <p class="crumb"><a href="../">← Peer analysis</a></p>
   <header>
-    <div class="eyebrow">Pomona College and Lewis &amp; Clark · IPEDS admissions, retention, graduation and degrees; audited financial statements · 1995 to 2026</div>
-    <h1>Pomona and Lewis &amp; Clark: Admissions, Degrees and Finances</h1>
+    <div class="eyebrow">Pomona College and Lewis &amp; Clark · IPEDS admissions, retention, graduation and degrees; audited financial statements and endowment · 1995 to 2026</div>
+    <h1>Pomona and Lewis &amp; Clark: Admissions, Degrees, Finances and Endowment</h1>
     <p class="made" role="doc-subtitle">Built with Claude Opus 5.5, December 2026. Source data, analysis and review by Dan Rasay; see the <a href="https://github.com/drasay-lc/budgetanalysis/commits/main">commit history</a>.</p>
     <p class="dek">Two West Coast liberal arts colleges of similar first-year class size, followed for a quarter century on the same federal surveys. Pomona grew its applicant pool every few years, became more selective, and raised the share of admitted students who enroll. Lewis &amp; Clark's applications peaked in fall 2016, its admit rate has risen since, and its yield has roughly halved since the early 2000s. Retention and graduation gaps between the two have barely moved in twenty years, the two award about the same number of degrees from very different intakes, and Pomona's endowment payout alone is larger than Lewis &amp; Clark's net tuition.</p>
   </header>
@@ -54,6 +54,8 @@
       <li><b>Money: Pomona grew, Lewis &amp; Clark shrank after inflation.</b> From FY2015 to FY2025, Pomona's operating revenue rose 60% ($161.8M to $258.5M) and expenses 54%; after inflation that is +19% and +15%. Lewis &amp; Clark's revenue rose 24% ($117.4M to $145.1M) and expenses 19%, which is −8% and −11% after inflation.</li>
       <li><b>Where the money comes from is the real difference.</b> In FY2025, 46% of Pomona's operating revenue was endowment payout ($117.6M) and 33% came from students. At Lewis &amp; Clark, 76% came from students (net tuition plus housing and dining) and 10% from the endowment ($15.1M). Pomona's endowment payout alone exceeds Lewis &amp; Clark's net tuition and fees ($85.5M).</li>
       <li><b>Spending: Pomona spends more on nearly everything, with fewer students.</b> Pomona spent $82.5M on instruction in FY2025 against Lewis &amp; Clark's $60.7M, although Lewis &amp; Clark also runs graduate and law schools. Instruction is a larger share of Lewis &amp; Clark's budget (42% vs 34%), but since FY2015 it grew 12% at Lewis &amp; Clark ($54.0M to $60.7M), well short of inflation, against 35% at Pomona. Institutional support grew fastest at Pomona, from $28.9M in FY2015 to $53.0M.</li>
+      <li><b>Endowment: ten times larger, growing a little faster.</b> Pomona's endowment was $3.25 billion at June 30, 2025, 9.8 times Lewis &amp; Clark's $332M (May 31, 2025; $375M a year later). Since FY2015 Pomona's grew 55% and Lewis &amp; Clark's 48% (16% and 10% after inflation). Since FY2007, the last year before the financial crisis, the gap is wider: +84% against +48%.</li>
+      <li><b>Both endowments lean on private markets, Pomona's more so.</b> In FY2025, hedge funds, venture capital, private equity and real assets made up 59% of Pomona's pooled investments and 44% of Lewis &amp; Clark's pool. Venture capital is about a fifth of both. Lewis &amp; Clark keeps far more in cash and short-term holdings (15% against 2%), and Pomona far more in real assets (13% against 5%). Lewis &amp; Clark also draws a larger share of its endowment each year for operations.</li>
       <li><b>Degrees: same output from a bigger intake.</b> Lewis &amp; Clark enrolls 20% to 50% more first-years than Pomona most years, yet the two award about the same number of bachelor's degrees: 429 a year at Lewis &amp; Clark and 423 at Pomona in 2022 to 2024. Pomona's degrees rose 13% from 2005 to 2007; Lewis &amp; Clark's rose 2%. Pomona's second majors more than doubled (33 to 72 a year); Lewis &amp; Clark's held near 50.</li>
       <li><b>Both moved toward science, Pomona much further into computing.</b> Natural sciences and math rose from 20% to 29% of Pomona's degrees and from 18% to 26% of Lewis &amp; Clark's. Computer science went from 6 to 55 degrees a year at Pomona (2% to 13% of the total) and from 7 to 13 at Lewis &amp; Clark, plus about 7 a year in its newer mathematics and computer science major. Humanities fell at both, from 22% to 14% at Pomona and from 28% to 18% at Lewis &amp; Clark.</li>
     </ol>
@@ -120,6 +122,21 @@
       <div class="mix" id="emix"></div>
     </section>
   </div>
+
+  <section class="card" aria-labelledby="h-end" style="margin-top:16px">
+    <h2 id="h-end">Endowment size and asset class</h2>
+    <p class="note">Endowment net assets at each fiscal year end, from the audited statements where this page has them (Pomona FY2013 to FY2025, Lewis &amp; Clark FY2020 to FY2026) and from IPEDS for earlier years. Asset classes are the investment pool that holds each endowment, from the fair value notes.</p>
+  </section>
+  <div class="grid3">
+    <section class="card" aria-labelledby="h-eusd"><h2 id="h-eusd">Endowment</h2><p class="note">Log scale, so equal slopes mean equal growth rates despite the tenfold gap in size.</p><div class="key" aria-hidden="true"><span><i style="background:var(--lc)"></i>Lewis &amp; Clark</span><span><i style="background:var(--po)"></i>Pomona</span></div><div class="chart" id="c-eusd"></div></section>
+    <section class="card" aria-labelledby="h-eidx"><h2 id="h-eidx">Endowment growth</h2><p class="note">Indexed to FY2007 = 100, before inflation.</p><div class="key" aria-hidden="true"><span><i style="background:var(--lc)"></i>Lewis &amp; Clark</span><span><i style="background:var(--po)"></i>Pomona</span></div><div class="chart" id="c-eidx"></div></section>
+    <section class="card" aria-labelledby="h-epay"><h2 id="h-epay">Payout rate</h2><p class="note">Endowment payout for operations divided by the endowment at the end of the prior year.</p><div class="key" aria-hidden="true"><span><i style="background:var(--lc)"></i>Lewis &amp; Clark</span><span><i style="background:var(--po)"></i>Pomona</span></div><div class="chart" id="c-epay"></div></section>
+  </div>
+  <section class="card" aria-labelledby="h-amix" style="margin-top:16px">
+    <h2 id="h-amix">How the endowment is invested</h2>
+    <p class="note">Share of each college's investment pool by asset class. Pomona: pooled long-term investments, FY2015, FY2020 and FY2025. Lewis &amp; Clark: the long-term investment pool, FY2020, FY2025 and FY2026, the years on the site's <a href="../../endowment-asset-class/">endowment asset class page</a>. Hover a segment for dollars.</p>
+    <div class="mix" id="amix"></div>
+  </section>
   <section class="card" aria-labelledby="h-tbl" style="margin-top:16px">
     <h2 id="h-tbl">Every value</h2>
     <p class="note">Rows are entering falls. Retention and graduation are shown on the row of the fall the cohort entered. Blank cells are years IPEDS does not report or that are not yet out.</p>
@@ -138,6 +155,8 @@
   <p class="data-link"><a href="pomona_lc_admissions_retention.csv" download>Download the data (CSV) →</a><span>One row per college and entering fall, with counts, rates and the source of each value.</span></p>
   <p class="data-link" style="margin-top:6px"><a href="pomona_lc_degrees.csv" download>Download the degrees data (CSV) →</a><span>One row per college and academic year: first majors, second majors and the ten field groups.</span></p>
   <p class="data-link" style="margin-top:6px"><a href="pomona_lc_finances.csv" download>Download the finances data (CSV) →</a><span>One row per college and fiscal year: operating revenue, expenses, result, revenue sources and expenses by function.</span></p>
+  <p class="data-link" style="margin-top:6px"><a href="pomona_lc_endowment.csv" download>Download the endowment data (CSV) →</a><span>Endowment at each fiscal year end, Pomona FY2003 to FY2025 and Lewis &amp; Clark FY2006 to FY2026.</span></p>
+  <p class="data-link" style="margin-top:6px"><a href="pomona_lc_asset_class.csv" download>Download the asset class data (CSV) →</a><span>Investment pool by asset class, Pomona FY2014 to FY2025 and Lewis &amp; Clark FY2020 to FY2026.</span></p>
   <p class="data-link" style="margin-top:6px"><a href="../yield-net-tuition/">Net Tuition and Yield vs. Peers →</a><span>Lewis &amp; Clark against the 33 peers on yield and net tuition.</span></p>
 
   <div class="notes">
@@ -149,6 +168,7 @@
         <li>IPEDS Graduation Rates survey, completion within 150% of normal time, cohorts entering fall 1996 to fall 2018.</li>
         <li>IPEDS Completions survey, bachelor's degrees by six-digit CIP code, 1995 to 2024. Pomona pulled through the Urban Institute API in December 2026; Lewis &amp; Clark from this site's <a href="../degrees-peers/peer_bachelors_by_field.csv">peer degrees file</a> (the API pull matches it exactly for 2023 and 2024).</li>
         <li>Pomona College audited financial statements, FY2014 to FY2025 (each covers two years), from the college's <a href="https://www.pomona.edu/sites/default/files/college-financial-statements-2023.pdf">financial statements archive</a> and the <a href="https://pomonaplan.pomona.edu/sites/pamonaplan/files/2026-05/FY2024-2025%20Pomona%20College%20Financial%20Statements%20Report.pdf">FY2025 report</a>. Lewis &amp; Clark audited statements, FY2015 to FY2026, as listed on its <a href="https://www.lclark.edu/offices/business/required-reporting/">required reporting page</a>: federal single audits for FY2015 to FY2020 (each year taken from the next year's report where it was restated or reclassified) and audited statements for FY2021 on.</li>
+        <li>Endowment: IPEDS Finance survey value of endowment assets at year end (Urban Institute API) for Pomona FY2003 to FY2012 and Lewis &amp; Clark FY2006 to FY2019; audited endowment net assets after that. Where both exist they agree to the dollar. Asset classes: Pomona's investments note (pooled long-term investments), FY2015 to FY2025 statements; Lewis &amp; Clark's fair value note, FY2021 to FY2026 statements.</li>
         <li>Lewis &amp; Clark fall 2025 admissions: <a href="https://www.lclark.edu/live/files/37831-lc-cds2025-26pdf">Common Data Set 2025-26</a>, item C1. Fall 2024 cohort retention (400 of 482): CAS Trends factbook, AY 2025-26.</li>
       </ul>
     </div>
@@ -161,6 +181,7 @@
         <li>Field groups follow CIP codes, and colleges recode majors. Pomona moved its psychology major to research and experimental psychology (still psychology) and reports cognitive science and public policy analysis under interdisciplinary and public administration codes, which count as other; neuroscience counts as natural sciences.</li>
         <li>Lewis &amp; Clark's FY2015 is on its older operating basis, before donor-restricted operating gifts and endowment payout were moved into operations, and no later report restates it. FY2016 here is the restated figure (operating result +$0.7M), which differs from the −$2.4M first reported and shown elsewhere on this site.</li>
         <li>Both colleges count endowment payout in operations and report donor-restricted gifts in the operating total, so the totals compare. Pomona's operating result without donor restrictions runs far higher ($58.5M in FY2025) because restricted gifts are spent over later years. Inflation adjustments use CPI-U with the same fiscal-year factors as the rest of the site.</li>
+        <li>Asset classes are grouped to match: public equity is domestic, international and emerging markets; hedge funds are Pomona's absolute return and both of Lewis &amp; Clark's hedge fund lines; cash and short-term includes the mutual funds, bonds and Treasuries Lewis &amp; Clark holds directly. Pomona's pool ($3.43B in FY2025) is larger than its endowment because it also holds other long-term funds; Lewis &amp; Clark's pool ($340M) is likewise slightly larger than its endowment.</li>
         <li>These are whole-institution undergraduate figures. Lewis &amp; Clark's are the College of Arts and Sciences, the only part of the college that admits first-years.</li>
       </ul>
     </div>
@@ -191,10 +212,11 @@
     const W = el.clientWidth || 360, H = opt.h || 230, m = { t: 10, r: 46, b: 24, l: 44 };
     const rows = (opt.data || DATA).filter((d) => !isNaN(d[field]) && d.fall >= (opt.x0 || 2001));
     const x = d3.scaleLinear().domain(d3.extent(rows, (d) => d.fall)).range([m.l, W - m.r]);
-    const y = d3.scaleLinear().domain(opt.y || [0, d3.max(rows, (d) => d[field]) * 1.08]).nice().range([H - m.b, m.t]);
+    const y = (opt.log ? d3.scaleLog() : d3.scaleLinear()).domain(opt.y || [0, d3.max(rows, (d) => d[field]) * 1.08]).range([H - m.b, m.t]); if (!opt.log) y.nice();
+    const yt = opt.ticks || y.ticks(5);
     const svg = d3.select(el).append("svg").attr("viewBox", `0 0 ${W} ${H}`).attr("role", "img").attr("aria-label", opt.label);
-    svg.append("g").selectAll("line").data(y.ticks(5)).join("line").attr("x1", m.l).attr("x2", W - m.r).attr("y1", y).attr("y2", y).attr("stroke", "var(--grid)");
-    svg.append("g").selectAll("text").data(y.ticks(5)).join("text").attr("class", "lbl").attr("x", m.l - 6).attr("y", (d) => y(d) + 4).attr("text-anchor", "end").text(opt.fmt);
+    svg.append("g").selectAll("line").data(yt).join("line").attr("x1", m.l).attr("x2", W - m.r).attr("y1", y).attr("y2", y).attr("stroke", "var(--grid)");
+    svg.append("g").selectAll("text").data(yt).join("text").attr("class", "lbl").attr("x", m.l - 6).attr("y", (d) => y(d) + 4).attr("text-anchor", "end").text(opt.fmt);
     svg.append("g").selectAll("text").data(x.ticks(6).filter(Number.isInteger)).join("text").attr("class", "lbl").attr("x", x).attr("y", H - 6).attr("text-anchor", "middle").text((d) => d);
     let lastY = null;
     for (const c of [LC, PO]) {
@@ -238,6 +260,11 @@
     line("c-ret", "retention_pct", { fmt: pct, y: [70, 100], x0: 2003, xlab: "Cohort entering fall", label: "Second-year retention" });
     line("c-grd", "grad_rate_6yr_pct", { fmt: pct, y: [50, 100], x0: 1996, xlab: "Cohort entering fall", label: "Six-year graduation rate" });
     line("c-ent", "enrolled", { fmt: d3.format(","), y: [0, 720], h: 220, label: "Entering class size" });
+    if (END.length) {
+      line("c-eusd", "m", { data: END, log: true, y: [100, 5000], ticks: [100, 300, 1000, 3000], fmt: (v) => v >= 1000 ? "$" + d3.format(".2f")(v / 1000) + "B" : "$" + d3.format(",.0f")(v) + "M", x0: 2003, xlab: "Fiscal year", label: "Endowment, log scale" });
+      line("c-eidx", "idx", { data: END, y: [0, 200], fmt: d3.format(".0f"), x0: 2007, xlab: "Fiscal year", label: "Endowment indexed to FY2007" });
+      line("c-epay", "pay", { data: END, y: [0, 7], fmt: (v) => d3.format(".1f")(v) + "%", x0: 2013, xlab: "Fiscal year", label: "Endowment payout rate" });
+    }
     if (FIN.length) {
       line("c-frev", "rev", { data: FIN, fmt: (v) => "$" + d3.format(",.0f")(v) + "M", y: [0, 280], x0: 2013, xlab: "Fiscal year", label: "Operating revenue" });
       line("c-fexp", "exp", { data: FIN, fmt: (v) => "$" + d3.format(",.0f")(v) + "M", y: [0, 280], x0: 2013, xlab: "Fiscal year", label: "Operating expenses" });
@@ -273,14 +300,15 @@
   const FAM = [["humanities","Humanities"],["arts","Arts"],["social_sciences","Social sciences"],["psychology","Psychology"],["natural_sciences_math","Natural sciences and math"],["cs_engineering","Computer science and engineering"],["communication","Communication"],["business","Business"],["other","Other"]];
   const $fp = document.getElementById("fpick");
   $fp.innerHTML = FAM.map(([k, n]) => `<option value="${k}"${k === "cs_engineering" ? " selected" : ""}>${n}</option>`).join("");
-  let DEG = [], FIN = [], FINRAW = [];
+  let DEG = [], FIN = [], FINRAW = [], END = [], ACL = [];
+  const ACAT = [["cash_short_term", "Cash and short-term", "var(--other)"], ["fixed_income", "Fixed income", "#8E99C9"], ["public_equity", "Public equity", "var(--gross)"], ["hedge_funds", "Hedge funds", "var(--net)"], ["venture_capital", "Venture capital", "var(--endow)"], ["private_equity", "Private equity", "#C862B8"], ["real_assets", "Real assets", "var(--aid)"]];
   const RCAT = [["student_revenue_net", "Students", "var(--lc)"], ["endowment_payout", "Endowment", "var(--endow)"], ["gifts_grants_contracts", "Gifts and grants", "var(--net)"], ["other_revenue", "Other", "var(--other)"]];
   const ECAT = [["exp_instruction", "Instruction", "var(--gross)"], ["exp_academic_support", "Academic support", "#6F7FD8"], ["exp_research_public_service", "Research, public service", "#8E99C9"], ["exp_student_services", "Student services", "var(--net)"], ["exp_institutional_support", "Institutional support", "var(--aid)"], ["exp_auxiliary", "Auxiliary", "var(--other)"]];
-  function mix(id, cats, totKey) {
-    const pick = [[LC, 2016], [LC, 2025], [PO, 2016], [PO, 2025]];
+  function mix(id, cats, totKey, src, pick) {
+    src = src || FINRAW; pick = pick || [[LC, 2016], [LC, 2025], [PO, 2016], [PO, 2025]];
     const legend = `<div class="key">${cats.map(([, n, c]) => `<span><i class="sq" style="background:${c}"></i>${n}</span>`).join("")}</div>`;
     document.getElementById(id).innerHTML = legend + pick.map(([c, fy]) => {
-      const r = FINRAW.find((d) => d.college === c && +d.fiscal_year === fy); if (!r) return "";
+      const r = src.find((d) => d.college === c && +d.fiscal_year === fy); if (!r) return "";
       const tot = +r[totKey];
       const segs = cats.map(([k, n, col]) => { const v = +r[k] || 0, sh = 100 * v / tot; return `<span style="width:${sh}%;background:${col}" title="${n}: $${d3.format(",.1f")(v / 1e6)}M (${d3.format(".0f")(sh)}%)">${sh >= 7 ? d3.format(".0f")(sh) + "%" : ""}</span>`; }).join("");
       return `<div class="row"><div class="lab"><b>${SHORT[c]} FY${fy}</b><small>$${d3.format(",.1f")(tot / 1e6)}M</small></div><div class="bar" role="img" aria-label="${SHORT[c]} FY${fy}: ${cats.map(([k, n]) => n + " " + d3.format(".0f")(100 * (+r[k] || 0) / tot) + "%").join(", ")}">${segs}</div></div>`;
@@ -296,7 +324,15 @@
   }
   $fp.addEventListener("change", () => { if (DEG.length) line("c-fs", "s_" + $fp.value, { data: DEG, fmt: pct, x0: 1995, xlab: "Academic year ending", label: "Field share of bachelor's degrees" }); });
 
-  Promise.all([d3.csv("pomona_lc_admissions_retention.csv"), d3.csv("pomona_lc_degrees.csv"), d3.csv("pomona_lc_finances.csv")]).then(([rows, drows, frows]) => {
+  Promise.all([d3.csv("pomona_lc_admissions_retention.csv"), d3.csv("pomona_lc_degrees.csv"), d3.csv("pomona_lc_finances.csv"), d3.csv("pomona_lc_endowment.csv"), d3.csv("pomona_lc_asset_class.csv")]).then(([rows, drows, frows, erows, arows]) => {
+    ACL = arows;
+    END = erows.map((r) => ({ college: r.college, fall: +r.fiscal_year, m: +r.endowment_usd / 1e6 }));
+    END.forEach((d) => {
+      const base = END.find((e) => e.college === d.college && e.fall === 2007), prev = END.find((e) => e.college === d.college && e.fall === d.fall - 1);
+      const f = frows.find((r) => r.college === d.college && +r.fiscal_year === d.fall);
+      d.idx = base ? 100 * d.m / base.m : NaN;
+      d.pay = f && f.endowment_payout && prev ? 100 * (+f.endowment_payout / 1e6) / prev.m : NaN;
+    });
     FINRAW = frows;
     FIN = frows.map((r) => ({ college: r.college, fall: +r.fiscal_year, rev: +r.operating_revenue / 1e6, exp: +r.operating_expenses / 1e6, margin: 100 * +r.operating_result / +r.operating_revenue }));
     DATA = rows.map((r) => {
@@ -311,7 +347,7 @@
       o.per_entrant = ent && !isNaN(ent.enrolled) ? o.total / ent.enrolled : NaN;
       return o;
     });
-    tiles(); draw(); table(LC); fieldTable(); mix("rmix", RCAT, "operating_revenue"); mix("emix", ECAT, "operating_expenses");
+    tiles(); draw(); table(LC); fieldTable(); mix("rmix", RCAT, "operating_revenue"); mix("emix", ECAT, "operating_expenses"); mix("amix", ACAT, "pool_total", ACL, [[LC, 2020], [LC, 2025], [LC, 2026], [PO, 2015], [PO, 2020], [PO, 2025]]);
     let w = window.innerWidth; window.addEventListener("resize", () => { if (Math.abs(window.innerWidth - w) > 40) { w = window.innerWidth; draw(); } });
   }).catch(() => { document.getElementById("tiles").innerHTML = '<p class="fail">The data file did not load. Open the CSV link below instead.</p>'; });
 })();
